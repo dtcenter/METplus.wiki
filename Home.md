@@ -20,3 +20,10 @@
 * [Python Code Layout](Python Code Layout)
 * [Activity Diagrams](Activity Diagrams)
 * [Sequence Diagrams](Sequence-Diagrams)
+
+## Notes
+Requirements from Meeting with Brian Colle on October 12, 2016
+
+Initial Logging Design
+
+Series Analysis by lead time vs init time
