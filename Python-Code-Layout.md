@@ -40,9 +40,8 @@ Break up original korn shell scripts into as many independent modules and functi
 
 master_met_plus.py (needs to be renamed):
 
-    determines which scripts to invoke for series analysis by lead or series analysis by init
+ determines which scripts to invoke for series analysis by lead or series analysis by init
 
- 
 
 run_tc_pairs.py
 
