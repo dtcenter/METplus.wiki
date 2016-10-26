@@ -1,4 +1,5 @@
-
+### Sequence Diagram for Code Overview
+[Code overview diagram](Sequence Diagram Code Overview)
 ### Design Considerations:
 
 * Use Python throughout whenever possible (some MET applications such as Plot Data Plane are still employed)
