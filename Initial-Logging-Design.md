@@ -59,18 +59,13 @@ _you might not necessarily want the same level of logging as the logger._
 * create a file handler via <file handler name> = logging.FileHandler(<log path and filename>, mode='a')  
   _mode = a to append to the current log_
 * attach the file handler to the logger via: logger.addHandler(<file handler name>)  
-* to log, simply create the message by invoking the appropriate function (logger.info(), logger.debug(),  
-logger.warning(), logger.error(),etc.):            
-    
-    logger.info("INFO | [" + this_filename + " + this_function + "]" + " | Inside main")  
+* to log, simply create the message by invoking the appropriate function 
+  (logger.info(), logger.debug(), logger.warning(), logger.error(),etc.):   
+       logger.info("INFO | [" + this_filename + " + this_function + "]" + " | Inside main")  
 
-which will product the following output in the log file:
+    which will produce the following output in the log file:
 
-   2016-07-21 00:10:35,426 : INFO |  [extract_tiles.py:main] | Inside main
-
- 
-
- 
+       2016-07-21 00:10:35,426 : INFO |  [extract_tiles.py:main] | Inside main  
 
 ### Question:
 
