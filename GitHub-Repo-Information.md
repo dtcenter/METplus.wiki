@@ -23,8 +23,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
       for example: _**git clone https://bikegeek/METPlus**_
 
-    * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory  
-      I created
+    * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory I created
 
 4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
    * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
