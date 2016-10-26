@@ -8,22 +8,25 @@ Originally, four scripts are involved with performing a series analysis on model
 In addition:
 * run_tc_pairs.ksh
 
-Located on eyewall:/d1/SBU/GFS/scripts/MET-TC/
+
 **run_tc_pairs.ksh**
+
+Located on eyewall:/d1/SBU/GFS/scripts/MET-TC/
+
+creates adeck and bdeck storm track pairings
 
 
 **extract_tiles.ksh**
-pre-process storm data to reformat into adeck, then create adeck and bdeck pairings
+
+regrids storm tiles into 30 x 30 degree tiles
 
 
 **run_series_analysis.ksh**
-regrid storm track files
 
-
-**run_series_analysis.ksh**
 perform series analysis on the regridded storm track files based on init time (YYYYMMDD_hh)
 
 **run_series_analysis_by_lead.ksh**
+
 perform series analysis on the regridded storm track files created by extract_tiles.ksh
 based on lead time (forecast hour)
 
