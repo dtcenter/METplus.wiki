@@ -45,8 +45,8 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 * To incorporate any new changes from the NCAR/METPlus repo into your METPlus repo, enter the following from the   
   command line in your local working METPlus repo:  
-     *  git pull upstream master
-      _Aside: From an explanation on Stack Overflow:_  
+     *  git pull upstream master  
+       _Aside: From an explanation on Stack Overflow:_  
                     _git pull = git fetch followed by git merge_
                     _git fetch updates your remote-tracking branches under refs/remotes/<remote>/. This  _
                     _operation never changes any of your own local branches under refs/heads, and is safe to do  _
