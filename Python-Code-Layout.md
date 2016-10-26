@@ -1,33 +1,33 @@
 
 ### Design Considerations:
 
-Use Python throughout whenever possible (some MET applications such as Plot Data Plane are still employed)
+* Use Python throughout whenever possible (some MET applications such as Plot Data Plane are still employed)
 
-Python is open-source
+* Python is open-source
 
-Python is a language that is easy to read and maintain
+* Python is a language that is easy to read and maintain
 
-Python has multiple packages and modules that provide support for scientific computing, graphics, etc.
+* Python has multiple packages and modules that provide support for scientific computing, graphics, etc.
 
-Python is accepted by operational facilities such as NCEP, etc.
+* Python is accepted by operational facilities such as NCEP, etc.
 
-Avoid any dependencies on third-party Python modules or libraries whenever possible
+* Avoid any dependencies on third-party Python modules or libraries whenever possible
 
-Model directory structure after the HWRF directory structure
+* Model directory structure after the HWRF directory structure
 
-Flexible configuration:
+* Flexible configuration:
 
-Leverage the ConfigMaster.py module created in-house (RAL, Paul Prestopnik and George McCabe)
+* Leverage the ConfigMaster.py module created in-house (RAL, Paul Prestopnik and George McCabe)
 
-Permits overriding current parameter/configuration values with new values at the command line
+* Permits overriding current parameter/configuration values with new values at the command line
 
 ### Logging:
 
-Currently using Python logging to perform basic logging during development and testing
+* Currently using Python logging to perform basic logging during development and testing
 
-To Do: investigate the HWRF produtil.py module logging
+* To Do: investigate the HWRF produtil.py module logging
 
-Design code to be modular (to allow easier modifications in the future)
+* Design code to be modular (to allow easier modifications in the future)
 
 ### Future compatibility with Python 3:
 
