@@ -19,4 +19,4 @@
 * [Original Code Layout](Original Code Layout)
 * [Python Code Layout](Python Code Layout)
 * [Activity Diagrams](Activity Diagrams)
-* Sequence Diagrams
+* [Sequence Diagrams](Sequence-Diagrams)
