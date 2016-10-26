@@ -1,4 +1,4 @@
-overview
+[code overview](Sequence Diagram Code Overview)
 
 [extract_tiles](Sequence Diagram extract_tiles)
 
