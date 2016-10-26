@@ -36,7 +36,7 @@
 Diagram outlining GitHub process for developers:  
 https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
-##Summary of Process:
+###Summary of Process:
 * Keep the METPlus code in your repo in sync with the NCAR/METPlus code by doing the following:
 
 1) Log into your GitHub account
@@ -103,7 +103,7 @@ Push your change from your GitHub repo/local workspace to the upstream GitHub re
    Optional Third section (skip a few lines): Paragraph(s) of details
 
  
-##Useful Git References:
+###Useful Git References:
 
 From James McCreight (WRF-Hydro team) this is a good write-up on best practices for collaboration on GitHub:  
 https://docs.google.com/document/d/1DxsViogPdA0uObHgNx4YFKd4ClC-m9UFcX0rO-ZJTY0/edit?pli=1#heading=h.g4dgc8a6erna
