@@ -1,6 +1,7 @@
 
-Created by John Halley-Gotway
-Listed below are the basic instructions that I used to install conda, python, and jupyter notebook on my RAL desktop machine.  These instructions are extracted from the Unidata Python workshop:
+_Created by John Halley-Gotway_
+
+_Listed below are the basic instructions that I used to install conda, python, and jupyter notebook on my RAL desktop machine.  These instructions are extracted from the Unidata Python workshop:_
 
 https://unidata.github.io/unidata-python-workshop/events/fall2016.html
 
