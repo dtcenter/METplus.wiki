@@ -24,6 +24,6 @@
 ## Notes
 [Requirements from Meeting with Brian Colle on October 12, 2016](Requirements from Meeting with Brian Colle on October 12, 2016)
 
-Initial Logging Design
+[Initial Logging Design](Initial Logging Design)
 
 Series Analysis by lead time vs init time
