@@ -12,9 +12,9 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
    wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
    chmod +x Miniconda3-latest-Linux-x86_64.sh
    ./Miniconda3-latest-Linux-x86_64.sh
-   # Specify installation path
+   * Specify installation path
 
-   # Conda provides a runtime environment that works well for bash but not c-shell
+   * Conda provides a runtime environment that works well for bash but not c-shell
    bash
 
 (2) Create a new Python3 playground environment
@@ -33,7 +33,9 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
 
 (5) Launch jupyter notebook
    jupyter notebook&
-# If it doesn't launch browser, find URL similar to the following and navigate to it through browser: http://localhost:8888
+
+If it doesn't launch browser, find URL similar to the following and navigate to it through browser: http://localhost:8888
+
 (6) Clone the Unidata workshop repository:
    cd ${INSTALL_DIR}/miniconda3/envs
    git clone https://github.com/Unidata/unidata-python-workshop
