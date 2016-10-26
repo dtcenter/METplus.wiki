@@ -36,45 +36,35 @@ The log directory is the location where you want to save your log files.
  
 
 In your corresponding module do the following:
-    import util
-    get a logger via:
-        my_logger = util.getLogger(p)
-        p is the ConfigMaster
-        log your information: my_logger.info("useful log message goes here...")
+  import util
+  get a logger via:
+      my_logger = util.getLogger(p)
+      p is the ConfigMaster
+      log your information: my_logger.info("useful log message goes here...")
 
 
-    import logging
-    retrieve the logging parameters from your module's corresponding param file
-    retrieve the current filename and function via:
-
+  import logging
+  retrieve the logging parameters from your module's corresponding param file
+  retrieve the current filename and function via:
+  this_filename = sys._getframe().f_code.co_filename
+  this_function = sys._getframe().f_code.co_name
  
-    this_filename = sys._getframe().f_code.co_filename
-    this_function = sys._getframe().f_code.co_name
+ check if the logging directory exists and create it if it doesn't
+ set the formatter for the log file output: <formatter name> = logging.Formatter('%(asctime)s | %(message)s')
+ convert the time to GMTime: logging.Formatter.converter = time.gmtime
+ set the log level via logger.setLevel(<log level>)
+ (optional): for fine tuning, you can set a different log level for the file handler via  <file handler name>.setLevel(<a different log level>)  *this exists because you can have multiple handlers for a given log- a stream handler, file handler, etc. and
+you might not necessarily want the same level of logging as the logger.
+get the logger via <log_handle_name> = logging.getLogger(<log path and filename>)
+create a file handler via <file handler name> = logging.FileHandler(<log path and filename>, mode='a')  *mode = a to append to the current log
+attach the file handler to the logger via: logger.addHandler(<file handler name>)
+to log, simply create the message by invoking the appropriate function (logger.info(), logger.debug(), logger.warning(), logger.error(),etc.):          
+    
+logger.info("INFO | [" + this_filename + " + this_function + "]" + " | Inside main")  
 
- 
+which will product the following output in the log file:
 
-    check if the logging directory exists and create it if it doesn't
-    set the formatter for the log file output: <formatter name> = logging.Formatter('%(asctime)s | %(message)s')
-    convert the time to GMTime: logging.Formatter.converter = time.gmtime
-    set the log level via logger.setLevel(<log level>)
-    (optional): for fine tuning, you can set a different log level for the file handler via  <file handler name>.setLevel(<a different log level>)  *this exists because you can have multiple handlers for a given log- a stream handler, file handler, etc. and
-    you might not necessarily want the same level of logging as the logger.
-    get the logger via <log_handle_name> = logging.getLogger(<log path and filename>)
-    create a file handler via <file handler name> = logging.FileHandler(<log path and filename>, mode='a')  *mode = a to append to the current log
-    attach the file handler to the logger via: logger.addHandler(<file handler name>)
-
-    to log, simply create the message by invoking the appropriate function (logger.info(), logger.debug(), logger.warning(), logger.error(),etc.):
-                  
-
-     
-    logger.info("INFO | [" + this_filename + " + this_function + "]" + " | Inside main")
-
-     
-
-
-    which will product the following output in the log file:
-
-               2016-07-21 00:10:35,426 : INFO |  [extract_tiles.py:main] | Inside main
+   2016-07-21 00:10:35,426 : INFO |  [extract_tiles.py:main] | Inside main
 
  
 
