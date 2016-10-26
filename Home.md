@@ -22,7 +22,7 @@
 * [Sequence Diagrams](Sequence-Diagrams)
 
 ## Notes
-Requirements from Meeting with Brian Colle on October 12, 2016
+[Requirements from Meeting with Brian Colle on October 12, 2016](Requirements from Meeting with Brian Colle on October 12, 2016)
 
 Initial Logging Design
 
