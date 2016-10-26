@@ -44,4 +44,4 @@ If it doesn't launch browser, find URL similar to the following and navigate to 
    source activate unidata-python-workshop
 
  
-Conda cheatsheet (list of useful commands)
+[Conda Cheatsheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf) (list of useful commands)
