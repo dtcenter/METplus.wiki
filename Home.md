@@ -17,6 +17,6 @@
 
 ## Design Docs
 * [Original Code Layout](Original Code Layout)
-* Python Code Layout
+* [Python Code Layout](Python Code Layout)
 * Activity Diagrams
 * Sequence Diagrams
