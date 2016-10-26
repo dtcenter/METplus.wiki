@@ -17,18 +17,18 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 3) Clone your GitHub repo's METPlus code into your local host/work area:
 
-   * _mkdir_ then _cd_ to directory where you wish to store this code
+   * _**mkdir**_ then _**cd**_ to directory where you wish to store this code
 
-   * on the command line, enter '_git clone <url of your GitHub repo where METPlus exists>_'
+   * on the command line, enter '_**git clone <url of your GitHub repo where METPlus exists>**_'
 
-      for example: git clone https://bikegeek/METPlus
+      for example: _**git clone https://bikegeek/METPlus**_
 
     * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory  
       I created
 
 4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
    * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
-       _git remote -v_
+       _**git remote -v**_
 
    * you should see something like the following:  
       origin  https://github.com/bikegeek/METPlus.git (fetch)  
@@ -37,7 +37,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
  
 
-   * perform _git remote -v_ again, now you should see something like the following:  
+   * perform _**git remote -v**_ again, now you should see something like the following:  
       origin  https://github.com/bikegeek/METPlus.git (fetch)  
       origin  https://github.com/bikegeek/METPlus.git (push)  
       upstream        https://github.com/NCAR/METPlus.git (fetch)  
@@ -45,7 +45,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 * To incorporate any new changes from the NCAR/METPlus repo into your METPlus repo, enter the following from the   
   command line in your local working METPlus repo:  
-     *  _git pull upstream master_  
+     *  _**git pull upstream master**_  
 
        _**Aside: From an explanation on Stack Overflow:**_ 
 > 
@@ -58,14 +58,14 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
                     while also updating your other remote-tracking branches. 
     
 * Checking in your code to your local repo :  
-      * _git commit_ (then make comments following this convention)  
-      * _git push origin master_ (git push will suffice for subsequent pushes,   
+      * _**git commit**_ (then make comments following this convention)  
+      * _**git push origin master**_ (git push will suffice for subsequent pushes,   
         now your changes appear in your GitHub repo)
 
  
 
 Push your change from your GitHub repo/local workspace to the upstream GitHub repo (NCAR/METPlus): 
-* _git push upstream master_:    
+* _**git push upstream master**_:    
    First line is what appears in the subject line, so make this a brief description  
    Skip a few lines and the second section is more detailed.  A couple of sentences will suffice  
    Optional Third section (skip a few lines): Paragraph(s) of details
