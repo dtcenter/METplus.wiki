@@ -27,3 +27,11 @@
 [Initial Logging Design](Initial Logging Design)
 
 [Series Analysis by lead time vs init time](Series Analysis by lead time vs init time)
+
+##GitHub Repository
+1.  Fork a copy of the NCAR/METPlus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
+2.     When you want to save your work in progress, you can check into your GitHub repo.
+3.      When everything is working satisfactorily, you can do a pull request to the NCAR/METPlus repo. 
+
+Diagram 
+https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
