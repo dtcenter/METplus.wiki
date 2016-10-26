@@ -13,6 +13,10 @@
 
 # Documentation
 ##Instructions/How-To's
-[Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
+* [Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
 
 ## Design Docs
+* Original Code Layout
+* Python Code Layout
+* Activity Diagrams
+* Sequence Diagrams
