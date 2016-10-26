@@ -5,7 +5,7 @@ Originally, four scripts are involved with performing a series analysis on model
 * run_series_analysis.ksh
 * run_series_analysis_by_lead.ksh
 
-In addition, the adeck and bdeck tracks require processing:
+In addition:
 * run_tc_pairs.ksh
 
 Located on eyewall:/d1/SBU/GFS/scripts/MET-TC/
