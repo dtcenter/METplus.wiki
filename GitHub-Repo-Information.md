@@ -17,9 +17,9 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 3) Clone your GitHub repo's METPlus code into your local host/work area:
 
-   * mkdir then cd to directory where you wish to store this code
+   * _mkdir_ then _cd_ to directory where you wish to store this code
 
-   * on the command line, enter 'git clone <url of your GitHub repo where METPlus exists>'
+   * on the command line, enter '_git clone <url of your GitHub repo where METPlus exists>_'
 
       for example: git clone https://bikegeek/METPlus
 
@@ -28,7 +28,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
    * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
-       _git remote -v  _
+       _git remote -v_
 
    * you should see something like the following:  
       origin  https://github.com/bikegeek/METPlus.git (fetch)  
@@ -45,7 +45,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
 * To incorporate any new changes from the NCAR/METPlus repo into your METPlus repo, enter the following from the   
   command line in your local working METPlus repo:  
-     *  git pull upstream master  
+     *  _git pull upstream master_  
        _Aside: From an explanation on Stack Overflow:_  
                     _git pull = git fetch followed by git merge_
                     _git fetch updates your remote-tracking branches under refs/remotes/<remote>/. This  _
