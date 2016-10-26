@@ -28,4 +28,5 @@
 
 [Series Analysis by lead time vs init time](Series Analysis by lead time vs init time)
 
-## [GitHub Repo Informatin](GitHub Repo Information)
+## GitHub Repository 
+[GitHub Repo Information](GitHub Repo Information)
