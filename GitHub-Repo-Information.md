@@ -48,13 +48,10 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
      *  _git pull upstream master_  
 
        _**Aside: From an explanation on Stack Overflow:**_  
-                    _git pull = git fetch followed by git merge_  
-
-                    _git fetch updates your remote-tracking branches under refs/remotes/<remote>/. This_  
-
-                    _operation never changes any of your own local branches under refs/heads, and is safe to do_  
-
-                    _without changing your working copy._
+                    git pull = git fetch followed by git merge  
+                    git fetch updates your remote-tracking branches under refs/remotes/<remote>/. This  
+                    operation never changes any of your own local branches under refs/heads, and is safe to do  
+                    without changing your working copy._
 
                     ...
 
