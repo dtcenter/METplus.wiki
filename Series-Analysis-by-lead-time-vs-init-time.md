@@ -5,31 +5,21 @@ _(this content was originally published on Minna's Tasks)_
     series_analysis -fcst file_1...file_n | fcst file list (ASCII file containing the list of gridded fcst files)
 
                          -obs file_1...file_n | obs file list (ASCII file containing the list of gridded obs files)
-
                          -out file (netCDF  output file containing computed statistics)
-
-                        -config file SeriesAnalysisConfig file with config settings
-
-                        optional:
-
-                        -log file    outputs log messages to specified file
-
-                        -v level    overrides default level of logging (2)
-    OUT_DIR	$PROJ_DIR/series_analysis/series_F$CUR_FHR	$PROJ_DIR/series_analysis/$CUR_INIT
-     -fcst	
-
-     $FCST_FILES
-
-     $FCST_FILES = $OUT_DIR/FCST_FILES_F$CUR_FHR
-	$OUT_DIR/$CUR_STORM/FCST_TILE*.grb2
-     -obs	
-
-    $ANLY_FILES
-
-    $ANLY_FILES=  $OUT_DIR/ANLY_FILES_F$CUR_FHR
-	$OUT_DIR/$CUR_STORM/ANLY_TILE*.grb2
-    -config	SeriesAnalysisConfig_by_lead	SeriesAnalysisConfig
-    -out	$OUT_DIR/series_F$CUR_FHR_$NAME_$LEVEL.nc	$OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL.nc
+                         -config file SeriesAnalysisConfig file with config settings
+                         _optional_:
+                         -log file    outputs log messages to specified file
+                         -v level     overrides default level of logging (2)
+           Table:
+           ----------------------------------------------------------------------------------------------
+           OUT_DIR   | $PROJ_DIR/series_analysis/series_F$CUR_FHR   |   $PROJ_DIR/series_analysis/$CUR_INIT  
+           -fcst     | $FCST_FILES                                  |   $OUT_DIR/$CUR_STORM/FCST_TILE*.grb2
+                     | $FCST_FILES = $OUT_DIR/FCST_FILES_F$CUR_FHR  |
+                     |                                              |                                                 
+           -obs      | $ANLY_FILES                                  |  $OUT_DIR/$CUR_STORM/ANLY_TILE*.grb2
+                     | $ANLY_FILES=  $OUT_DIR/ANLY_FILES_F$CUR_FHR  |   
+           -config   | SeriesAnalysisConfig_by_lead	            | SeriesAnalysisConfig
+           -out	     | $OUT_DIR/series_F$CUR_FHR_$NAME_$LEVEL.nc    |  $OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL.nc
  
 
 ### Plot Data Plane:
@@ -38,11 +28,11 @@ _(this content was originally published on Minna's Tasks)_
 
             input_filename         name of the gridded file to be plotted
 
-            output_filename      name of the output PostScript file to be written
+            output_filename        name of the output PostScript file to be written
 
-            field_string              defines the data to be plotted from the input file
+            field_string           defines the data to be plotted from the input file
 
-            optional:
+           _ optional_:
 
             -color_table   color_table_name
 
@@ -53,15 +43,21 @@ _(this content was originally published on Minna's Tasks)_
             -log file
 
             -v level
-     input_filename	$NC_FILE	$OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL.nc  
 
-     output_filename	$PS_FILE	$OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL_$CUR_STATE.ps  
 
-     fieldstring	"name=series_cnt_$CUR_STAT level=(\*,\*)"	"name=series_cnt_$CUR_STAT level=(\*,\*)"  
+     Table:
+     input_filename	| $NC_FILE	| $OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL.nc  
 
-     -title	GFSF$CUR_FHR Forecasts(N=$NSERIES), $CUR_STAT for $CUR_VAR	GFS Init $CUR_INIT,  
-                storm$CUR_STORM,     $FHR_NUM Forecasts ($FHR_BEG to $FHR_END), $CUR_STAT for $CUR_VAR
-     -plot_range	$VMIN $VMAX	 
+     output_filename	| $PS_FILE	| $OUT_DIR/$CUR_STORM/series_$NAME_$LEVEL_$CUR_STATE.ps  
+
+     fieldstring        | "name=series_cnt_$CUR_STAT level=(\*,\*)"  |"name=series_cnt_$CUR_STAT level=(\*,\*)"  
+
+     -title	        | GFSF$CUR_FHR  |GFSInit$CUR_INIT,storm$CUR_STORM,$FHR_NUM                                    
+                        Forecasts(N=$NSERIES),  | Forecasts($FHR_BEG to $FHR_END),$CUR_STAT for $CUR_VAR 
+                	$CUR_STAT for $CUR_VAR  |                     
+ 
+                
+     -plot_range	|$VMIN $VMAX	 |
 
  
 
