@@ -47,14 +47,15 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
   command line in your local working METPlus repo:  
      *  _git pull upstream master_  
 
-       _**Aside: From an explanation on Stack Overflow:**_  
-                    <git pull = git fetch followed by git merge  
+       _**Aside: From an explanation on Stack Overflow:**_ 
+> 
+                    git pull = git fetch followed by git merge  
                     git fetch updates your remote-tracking branches under refs/remotes/<remote>/. This  
                     operation never changes any of your own local branches under refs/heads, and is safe to do  
                     without changing your working copy.
                     ...
                     A git pull is what you would do to bring a local branch up-to-date with its remote version,  
-                    while also updating your other remote-tracking branches.> 
+                    while also updating your other remote-tracking branches. 
     
 * Checking in your code to your local repo :  
       * _git commit_ (then make comments following this convention)  
