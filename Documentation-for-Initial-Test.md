@@ -1,15 +1,15 @@
 1.Get the tar file dakota:/d3/personal/jpresto/METPlus.tar
 
-   a. The directories of the tar file are:
-       i. METPlus/
-           1.parm/ (contains configuration/parameter files)
-           2.ush/   (contains scripts)
+    The directories of the tar file are:
+         METPlus/
+            parm/ (contains configuration/parameter files)
+            ush/   (contains scripts)
 
 2.Decide where you would like to put the tar file and copy it to that location
 3.Open up your .cshrc (or similar file) and add the following:
 
-   a.To your PYTHONPATH, add: <full path to METPlus/ush>:<full path to METPlus/parm> (replacing the text in <> with the full path)
-   b.To your path, add:<full path to METPlus/ush>
+   To your PYTHONPATH, add: <full path to METPlus/ush>:<full path to METPlus/parm> (replacing the text in <> with the full path)
+   To your path, add:<full path to METPlus/ush>
 
 4.Source your .cshrc or similar file
 5.In the METPlus/parm directory are files called constants_pdef.dakota.py and constants_pdef.eyewall.py (paths are set up to MET applications for each machine).
