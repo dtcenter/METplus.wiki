@@ -1,24 +1,24 @@
-Get the tar file dakota:/d3/personal/jpresto/METPlus.tar
+1.Get the tar file dakota:/d3/personal/jpresto/METPlus.tar
 
-    The directories of the tar file are:
-        METPlus/
-            parm/ (contains configuration/parameter files)
-            ush/   (contains scripts)
+   a. The directories of the tar file are:
+       i. METPlus/
+           1.parm/ (contains configuration/parameter files)
+           2.ush/   (contains scripts)
 
-Decide where you would like to put the tar file and copy it to that location
-Open up your .cshrc (or similar file) and add the following:
+2.Decide where you would like to put the tar file and copy it to that location
+3.Open up your .cshrc (or similar file) and add the following:
 
-    To your PYTHONPATH, add: <full path to METPlus/ush>:<full path to METPlus/parm> (replacing the text in <> with the full path)
-    To your path, add:<full path to METPlus/ush>
+   a.To your PYTHONPATH, add: <full path to METPlus/ush>:<full path to METPlus/parm> (replacing the text in <> with the full path)
+   b.To your path, add:<full path to METPlus/ush>
 
-Source your .cshrc or similar file
-In the METPlus/parm directory are files called constants_pdef.dakota.py and constants_pdef.eyewall.py (paths are set up to MET applications for each machine).
+4.Source your .cshrc or similar file
+5.In the METPlus/parm directory are files called constants_pdef.dakota.py and constants_pdef.eyewall.py (paths are set up to MET applications for each machine).
 
     If you want to run on dakota, run cp constants_pdef.dakota.py constants_pdef.py
     If you want to run on eyewall, run cp constants_pdef.eyewall.py constants_pdef.py
     You can either customize your options in constants_pdef.py since it is for your own area, or you can override the options in the constants_pdef.py file using your own config file, for example, feature_relative_config_jpresto.py.  You can view the constants_pdef.py file as the "default" and your own config file as a "special case" file or as a "non-shared" file if you're sharing constants_pdef.py with someone else.
 
-Look over the fields in the configuration file that you want to modify.  Some likely fields that you'll want to modify for the meeting on 10/20 are:
+6.Look over the fields in the configuration file that you want to modify.  Some likely fields that you'll want to modify for the meeting on 10/20 are:
 
     PROCESS_LIST - We said we'd likely only want to run through extract_tiles.py.
     OVERWRITE_TRACK - Do you want to overwrite track files if they already exist? Set to "FALSE" or "TRUE"
@@ -36,7 +36,7 @@ Look over the fields in the configuration file that you want to modify.  Some li
 
     TC_PAIRS_FORCE_OVERWRITE - Do you want to override files if they already exist? Set to False or True
 
-Running the code:
+7.Running the code:
 
     If you're only using constants_pdef.py and not your own config file you can simply run:
 
