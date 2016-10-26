@@ -1,6 +1,6 @@
 
 ## References
-Conda + Python + Jupyter Notebook Instructions
+[Conda + Python + Jupyter Notebook Instructions](Conda + Python + Jupyter Notebook Instructions)
 
 ### HWRF Python Scripting documentation:
 http://www.emc.ncep.noaa.gov/HWRF/scripts/
