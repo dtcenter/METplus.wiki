@@ -22,26 +22,37 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
    conda create -n playground python=3
 
 (3) List environments and switch to our new playground
-   conda env list
+   conda env list  
+
    source activate playground
 
 (4) Install several python packages
-   conda install numpy
-   conda config --add channels conda-forge
-   conda install metpy
-   conda install matplotlib
+   conda install numpy  
+
+   conda config --add channels conda-forge  
+
+   conda install metpy  
+
+   conda install matplotlib  
+
    conda install jupyter
 
-(5) Launch jupyter notebook
+(5) Launch jupyter notebook  
+
    jupyter notebook&
 
 If it doesn't launch browser, find URL similar to the following and navigate to it through browser: http://localhost:8888
 
-(6) Clone the Unidata workshop repository:
-   cd ${INSTALL_DIR}/miniconda3/envs
-   git clone https://github.com/Unidata/unidata-python-workshop
-   conda env list
-   source activate unidata-python-workshop
+(6) Clone the Unidata workshop repository:  
+
+   cd ${INSTALL_DIR}/miniconda3/envs  
+
+   git clone https://github.com/Unidata/unidata-python-workshop  
+
+   conda env list  
+
+   source activate unidata-python-workshop  
+
 
  
 [Conda Cheatsheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf) (list of useful commands)
