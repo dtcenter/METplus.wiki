@@ -8,11 +8,16 @@ https://unidata.github.io/unidata-python-workshop/events/fall2016.html
 (1) Install miniconda which is basically a package manager: http://conda.pydata.org/miniconda.html
 
 Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/master/presentations/conda.md
-   setenv INSTALL_DIR /d1/johnhg/util
-   cd $INSTALL_DIR
-   wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
-   chmod +x Miniconda3-latest-Linux-x86_64.sh
-   ./Miniconda3-latest-Linux-x86_64.sh
+   setenv INSTALL_DIR /d1/johnhg/util  
+
+   cd $INSTALL_DIR  
+
+   wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh  
+
+   chmod +x Miniconda3-latest-Linux-x86_64.sh  
+
+   ./Miniconda3-latest-Linux-x86_64.sh  
+
    * Specify installation path
 
    * Conda provides a runtime environment that works well for bash but not c-shell
@@ -21,12 +26,14 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
 (2) Create a new Python3 playground environment
    conda create -n playground python=3
 
-(3) List environments and switch to our new playground
+(3) List environments and switch to our new playground  
+
    conda env list  
 
    source activate playground
 
-(4) Install several python packages
+(4) Install several python packages  
+
    conda install numpy  
 
    conda config --add channels conda-forge  
@@ -41,7 +48,8 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
 
    jupyter notebook&
 
-If it doesn't launch browser, find URL similar to the following and navigate to it through browser: http://localhost:8888
+If it doesn't launch browser, find URL similar to the following and navigate to it through browser:    
+http://localhost:8888
 
 (6) Clone the Unidata workshop repository:  
 
