@@ -23,7 +23,8 @@ Workshop instructions: https://github.com/Unidata/unidata-python-workshop/blob/m
    * Conda provides a runtime environment that works well for bash but not c-shell
    bash
 
-(2) Create a new Python3 playground environment
+(2) Create a new Python3 playground environment  
+
    conda create -n playground python=3
 
 (3) List environments and switch to our new playground  
