@@ -2,6 +2,20 @@
 ##Python
 * [Conda + Python + Jupyter Notebook Instructions](https://github.com/NCAR/METPlus/wiki/Conda%20+%20Python%20+%20Jupyter%20Notebook%20Instructions)  
 
+* Set up jupyter to also run with Python 2.7:  
+  Follow instructions from above link, except after creating and activating your env, install the ipykernel:  
+    conda create -n metplus_py27 python=2.7  
+    source activate metplus_py27  
+    conda install notebook ipykernel  
+    ipython kernel install --user  
+    continue installing the other packages:  
+    conda install numpy  
+    ...etc.  
+
+  Now you should be able to select either Python2 or Python3 when creating a new notebook
+   
+
+ 
 * Accessing jupyter notebook running on 'eyewall' from your workstation, see this reference:  
 http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-notebook-running-on-remote-server  
 
