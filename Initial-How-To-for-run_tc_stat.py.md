@@ -17,4 +17,12 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
 4.  The log file will be located at /d1/SBU_util/out/logs, and will be named master_met_plus.yyyymmdd.log  
 
 
-Running run_tc_stat.py within extract_tiles.py:  
+### Running run_tc_stat.py within extract_tiles.py:  
+
+1.  
+
+2.  
+
+3.  
+
+
