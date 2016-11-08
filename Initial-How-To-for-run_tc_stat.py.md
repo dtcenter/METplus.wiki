@@ -14,7 +14,14 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
 
     By default, the OUTPUT_BASE is set to /d1/SBU_util/out and the OUT_DIR is set to $OUTPUT_BASE/series_analysis.
   
-4.  The log file will be located at /d1/SBU_util/out/logs, and will be named master_met_plus.yyyymmdd.log  
+4.  The log file will be located at /d1/SBU_util/out/logs, and will be named master_met_plus.yyyymmdd.log    
+
+5.  If you plan on running extract_tiles.py and don't want to run TC-STAT again, set the overwrite flag:  
+
+    OVERWRITE_TRACK = False
+    but if you wish to run TC_STAT again, then set OVERWRITE_TRACK = True  
+
+
 
 
 ### Running run_tc_stat.py within extract_tiles.py:  
