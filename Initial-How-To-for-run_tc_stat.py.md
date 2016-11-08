@@ -1,5 +1,6 @@
 The latest code is set up on 'eyewall', in the /d1/SBU_util directory.  
 Running run_tc_stat.py stand-alone:
+
 1.  Update the constants_pdef.py file for the following: 
  
     EXTRACT_TILES_FILTER_OPTS="<fill in your args here>"
