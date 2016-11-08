@@ -1,6 +1,12 @@
 The latest code is set up on 'eyewall', in the /d1/SBU_util directory.  
-
+Running run_tc_stat.py stand-alone:
 1.  Update the constants_pdef.py file for the following:  
-    EXTRACT_TILES_FILTER_OPTS   
+    EXTRACT_TILES_FILTER_OPTS="<fill in your args here>"   
     **NOTE**:  _SERIES_ANALYSIS_FILTER_OPTS is not fully implemented, so you can currently only use   _
-           _EXTRACT_TILES_FILTER_OPTS_ 
+           _EXTRACT_TILES_FILTER_OPTS_   
+2.  Indicate your initial times in the constants_pdef.py file to include the dates of the data of interest.  
+3.  If you wish to define a different output directory, then update the OUTPUT_BASE and OUT_DIR values.  
+    By default, the OUTPUT_BASE is set to /d1/SBU_util/out and the OUT_DIR is set to $OUTPUT_BASE/series_analysis.  
+4.  The log file will be located at /d1/SBU_util/out/logs, and will be named master_met_plus.yyyymmdd.log  
+
+Running run_tc_stat.py within extract_tiles.py:  
