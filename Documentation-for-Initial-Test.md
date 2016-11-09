@@ -8,7 +8,7 @@
 2. Decide where you would like to put the tar file and copy it to that location
 3. Open up your .cshrc (or similar file) and add the following:
 
-   To your PYTHONPATH, add: <full path to METPlus/ush>:<full path to METPlus/parm> (replacing the text in <> with the full path)
+   To your PYTHONPATH, add: {full path to METPlus/ush}:{full path to METPlus/parm} (replacing the text in {} with the full path)
    To your path, add:<full path to METPlus/ush>
 
 4. Source your .cshrc or similar file
