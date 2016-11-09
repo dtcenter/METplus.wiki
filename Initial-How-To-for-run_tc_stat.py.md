@@ -1,6 +1,6 @@
 The latest code is set up on 'eyewall', in the /d1/SBU_util directory. 
 
-IMPORTANT: Make sure your PYTHONPATH is set to /d1/SBU_util/parm:/d1/SBU_util/ush:<your location of libs/python/src/ConfigMaster>  
+IMPORTANT: Make sure your PYTHONPATH is set to /d1/SBU_util/parm:/d1/SBU_util/ush:_your location of libs/python/src/ConfigMaster_  
    
 
  
