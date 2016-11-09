@@ -56,7 +56,7 @@ IMPORTANT: Make sure your PYTHONPATH has /d1/SBU_util/parm and /d1/SBU_util/ush
 
 
 
-2.  If you don't have any additional filtering, then set EXTRACT_TILES_FILTER_OPTS = " "  
+2.  If you don't have any additional filtering, then set EXTRACT_TILES_FILTER_OPTS = "" (empty string, no space)  
   
 
 3.  Set OVERWRITE_TRACK = False if you don't want to overwrite existing filter files, True otherwise.  
