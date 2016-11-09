@@ -26,6 +26,18 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
  
     otherwise, indicate your preferred location.
 
+7.  cd to /d1/SBU_util/ush  
+
+    to run run_tc_stat.py:
+
+    ./run_tc_stat.py
+
+    This reads the init times in the INIT_LIST and the options above to determine how to create the  
+    
+    argument list to the MET tool TC-STAT.  
+
+
+
 
 
 
