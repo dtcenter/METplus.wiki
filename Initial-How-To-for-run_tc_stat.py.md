@@ -1,4 +1,8 @@
-The latest code is set up on 'eyewall', in the /d1/SBU_util directory.  
+The latest code is set up on 'eyewall', in the /d1/SBU_util directory. 
+
+IMPORTANT: Make sure your PYTHONPATH has /d1/SBU_util/parm and /d1/SBU_util/ush  
+
+ 
 ### Running run_tc_stat.py stand-alone:
 
 1.  Update the constants_pdef.py file for the following: 
