@@ -18,7 +18,8 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
 
 5.  If you plan on running extract_tiles.py and don't want to run TC-STAT again, set the overwrite flag:  
 
-    OVERWRITE_TRACK = False
+    OVERWRITE_TRACK = False  
+
     but if you wish to run TC_STAT again, then set OVERWRITE_TRACK = True  
 
 
@@ -26,10 +27,16 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
 
 ### Running run_tc_stat.py within extract_tiles.py:  
 
-1.  
+1.  If you wish to run extract_tiles with additional filter options, specify these  
 
-2.  
+    options in the constants_pdef.py file for EXTRACT_TILES_FILTER_OPTS  
 
-3.  
+
+
+2.  If you don't have any additional filtering, then set EXTRACT_TILES_FILTER_OPTS = " "  
+  
+
+3.  Set OVERWRITE_TRACK = False if you don't want to overwrite existing filter files, True otherwise.  
+
 
 
