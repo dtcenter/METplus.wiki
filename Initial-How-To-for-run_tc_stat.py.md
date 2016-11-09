@@ -8,7 +8,10 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
     **NOTE**:  _SERIES_ANALYSIS_FILTER_OPTS is not fully implemented, so you can currently only use   _
            _EXTRACT_TILES_FILTER_OPTS_   
 
-2.  Indicate your initial times in the constants_pdef.py file to include the dates of the data of interest. 
+2.  Indicate your initial times in the constants_pdef.py file to include the dates of the data of interest:  
+
+    INIT_LIST = ["yyyymmdd_hh"]  
+
  
 3.  If you wish to define a different output directory, then update the OUTPUT_BASE and OUT_DIR values.  
 
