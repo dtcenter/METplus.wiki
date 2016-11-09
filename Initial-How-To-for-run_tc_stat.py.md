@@ -22,6 +22,10 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
 
     but if you wish to run TC_STAT again, then set OVERWRITE_TRACK = True  
 
+6.  Set FILTER_OUT_DIR = OUT_DIR if you want to save the filter files in the series_analysis output directory, 
+ 
+    otherwise, indicate your preferred location.
+
 
 
 
@@ -37,6 +41,10 @@ The latest code is set up on 'eyewall', in the /d1/SBU_util directory.
   
 
 3.  Set OVERWRITE_TRACK = False if you don't want to overwrite existing filter files, True otherwise.  
+
+4.  Set the  FILTER_OUT_DIR = OUT_DIR  if you want to save the filter files in the series analysis output directory, 
+
+    or wherever you wish to save them.
 
 
 
