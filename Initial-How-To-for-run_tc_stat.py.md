@@ -1,6 +1,7 @@
 The latest code is set up on 'eyewall', in the /d1/SBU_util directory. 
 
-IMPORTANT: Make sure your PYTHONPATH has /d1/SBU_util/parm and /d1/SBU_util/ush  
+IMPORTANT: Make sure your PYTHONPATH is set to /d1/SBU_util/parm:/d1/SBU_util/ush:<your location of libs/python/src/ConfigMaster>  
+   
 
  
 ### Running run_tc_stat.py stand-alone:
