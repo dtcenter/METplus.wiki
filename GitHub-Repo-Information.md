@@ -1,4 +1,20 @@
 ##GitHub Repository
+
+### For Users   
+
+1.  Create a GitHub account if you don't already have one. Currently, this is a private repository, so only  
+    users who are collaborators to the repository will have access.
+
+2.  On your local machine/host, cd to the directory where you wish to store the source code.  
+
+3.  On the command line, enter the following:  
+
+    git clone https://github.com/NCAR/METPlus  
+
+    enter your username and password.  The source code should appear under the METPlus directory.
+
+
+### For Developers
 1. Fork a copy of the NCAR/METPlus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
 2. When you want to save your work in progress, you can check into your GitHub repo.
 3. When everything is working satisfactorily, you can do a pull request to the NCAR/METPlus repo. 
