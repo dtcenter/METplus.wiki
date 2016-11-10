@@ -4,11 +4,11 @@
    * Remove hard coding (done)
      * Configurable Field selection is needed (extract_tiles.py) i.e. fields beyond TMP, HGT, PRES (done)
      * Configurable Initialization time in tc_pairs.py (done)
-   * Document how to run system so beta users can start playing
+   * Document how to run system so beta users can start playing (done)
    Extract tiles over 2015 winter
    * Make following changes before running series analysis on full dataset
-     * Create a new script to call TC-Stat to select all tiles for consideration or tiles based on a subset of tracks (i.e. by date range, basin based on first two letters of storm ID, masking region, intensity error, track error, sign of track error or a combination of some or all of these)
-     * Create a utility to take TC-Stat output with list of storms based on filtering and compare to list of extract tiles directories to pass a list of tiles to series_by_lead.py and series_by_init.py
+     * Create a new script to call TC-Stat to select all tiles for consideration or tiles based on a subset of tracks (i.e. by date range, basin based on first two letters of storm ID, masking region, intensity error, track error, sign of track error or a combination of some or all of these)  (done)
+     * Create a utility to take TC-Stat output with list of storms based on filtering and compare to list of extract tiles directories to pass a list of tiles to series_by_lead.py and series_by_init.py  (done)
 
 ### Tier II priorities in no particular order
 
