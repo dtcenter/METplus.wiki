@@ -2,8 +2,8 @@
 
 ### For Users   
 
-1.  Create a GitHub account if you don't already have one. Currently, this is a private repository, so only  
-    users who are collaborators to the repository will have access.
+1.  Create a GitHub account if you don't already have one. Currently, this is a private repository, 
+    so only users who are collaborators to the repository will have access.
 
 2.  On your local machine/host, cd to the directory where you wish to store the source code.  
 
