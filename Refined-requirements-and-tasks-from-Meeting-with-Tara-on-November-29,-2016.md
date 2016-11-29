@@ -36,10 +36,10 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 ### Series Analysis  
 * Support turning on/off the background map.  (Set this to a default value of False in constants_pdef.py and the   
   user can set this to True to print the background map).  This is how it is disabled from the command line:  
-     _ plot_data_plane   _
-             _wrfprs_ruc13_12.tm00_G212  _
-             _test.ps  _
-             _'name="TMP"; level="Z2";map_data={source=[];}'_
+      plot_data_plane   
+             wrfprs_ruc13_12.tm00_G212  
+             test.ps 
+             'name="TMP"; level="Z2";map_data={source=[];}'
 
  
   
