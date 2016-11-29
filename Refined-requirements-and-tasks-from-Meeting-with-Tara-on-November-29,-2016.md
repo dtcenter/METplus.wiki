@@ -37,11 +37,11 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 * Support turning on/off the background map.  (Set this to a default value of False in constants_pdef.py and the   
   user can set this to True to print the background map).  This is how it is disabled from the command line:  
       plot_data_plane   
-           wrfprs_ruc13_12.tm00_G212  
-           test.ps  
-           'name="TMP"; level="Z2";map_data={source=[];}'
+             wrfprs_ruc13_12.tm00_G212  
+             test.ps  
+             'name="TMP"; level="Z2";map_data={source=[];}'
 
  
   
 ### Future
-* 
+*  Support creation of simple plots (ie histograms) of things like track errors, etc.
