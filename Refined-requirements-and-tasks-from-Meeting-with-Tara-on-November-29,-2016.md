@@ -1,4 +1,5 @@
-## Goals:  Make the configuration and running of MET Plus as seamless as possible for the end-user (less of an engineering focus, more of a scientist end-user).  Remove any redundancies, unnecessary dependencies, provide validation of output.
+## Goals:  
+Make the configuration and running of MET Plus as seamless as possible for the end-user (less of an engineering focus, more of a scientist end-user).  Remove any redundancies, unnecessary dependencies, provide validation of output.
 
 ### Issues:
 * Min/Max logic displays inconsistent behavior (noticed at fhr=66, and produces error message)
