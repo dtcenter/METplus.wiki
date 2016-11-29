@@ -7,7 +7,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 ### constants_pdef.py organization  
 
    * VAR_LIST already defines the variables of interest, extract the variables from this source to subset the fields  
- from  the grib2 files in extract_tiles (currently, the user has to define this in the GRIB2_RECORDS, which is  
+ from the grib2 files in extract_tiles (currently, the user has to define this in the GRIB2_RECORDS, which is  
  redundant)  
 
 
@@ -18,7 +18,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 
 ### All modules:  
 
-* Whenever filtering, create temporary files to be used for validating that the expected filtered files are actually getting used by the next application (validation). 
+* Whenever filtering, create temporary files to be used for validating that the expected filtered files are actually  getting used by the next application (validation). 
  
 * Separate output into logical directories.  Currently, the extract tiles and series analysis output is saved in the  
   series_analysis directory. This is especially important now that there are multiple opportunities to filter data  
