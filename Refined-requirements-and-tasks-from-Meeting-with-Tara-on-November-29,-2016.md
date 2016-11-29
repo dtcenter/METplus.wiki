@@ -9,7 +9,9 @@ Make the configuration and running of MET Plus as seamless as possible for the e
    * VAR_LIST already defines the variables of interest, extract the variables from this source to subset the fields from the grib2 files in extract_tiles (currently, the user has to define this in the GRIB2_RECORDS, which is redundant)  
 
 
-* Pass STAT_LIST and VAR_LIST to MET config files via environment variables (e.g. $NAME environment variable is used  by the MET config file SeriesAnalysisConfig. )  
+* Pass STAT_LIST and VAR_LIST to MET config files via environment variables (e.g. $NAME environment variable is used  by the MET config file SeriesAnalysisConfig. ) 
+
+* Do some "tidying" of the directory definitions (i.e. define the "base" directories early in the constants_pdef.py file and make use of os.path.join to create project and output directories.  Ideally, the user will only need to specify a few base directories at the top of the constants_pdef.py file.
 
 
 ### All modules:  
