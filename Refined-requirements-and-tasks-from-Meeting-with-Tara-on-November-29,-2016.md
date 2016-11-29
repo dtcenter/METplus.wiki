@@ -22,7 +22,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 ### TC_STAT   
 * Provide support for computing the SLP difference between analysis and forecast tracks.  Example of how something like this via the command line:  
 
-    bin/tc_stat \  
+    **bin/tc_stat \**  
 
          -lookin tutorial/out/tc_pairs/tc_pairs_sandy.tcst \  
 
@@ -36,7 +36,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 ### Series Analysis  
 * Support turning on/off the background map.  (Set this to a default value of False in constants_pdef.py and the   
   user can set this to True to print the background map).  This is how it is disabled from the command line:  
-      plot_data_plane  
+      **plot_data_plane**  
 
              wrfprs_ruc13_12.tm00_G212  
 
