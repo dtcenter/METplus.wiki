@@ -18,6 +18,8 @@ Make the configuration and running of MET Plus as seamless as possible for the e
  
 * Separate output into logical directories.  Currently, the extract tiles and series analysis output is saved in the  series_analysis directory. This is especially important now that there are multiple opportunities to filter data  prior to performing extract_tiles or series analysis.  
 
+* Because filtering could lead to empty directories and files, make sure to check for these and remove them to avoid any performance degradation and/or errors when performing subsequent tasks.  
+
 
 ### TC_STAT   
 * Provide support for computing the SLP difference between analysis and forecast tracks.  Example of how something like this via the command line:  
