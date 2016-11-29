@@ -2,7 +2,7 @@
 Make the configuration and running of MET Plus as seamless as possible for the end-user (less of an engineering focus, more of a scientist end-user).  Remove any redundancies, unnecessary dependencies, and provide a means for validation of output.
 
 ### Issues:
-* In series analysis script, the Min/Max logic displays inconsistent behavior (noticed at fhr=66, and produces error message)
+* In the series analysis script, the Min/Max logic exhibits inconsistent behavior (esp.at fhr=66, produces error message)
 
 ### constants_pdef.py organization  
 
@@ -18,31 +18,36 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 
 ### All modules:  
 
-* Whenever filtering, create temporary files to be used for validating that the expected filtered files are actually getting used by the next application (validation).  
-* Separate output into logical directory, currently, the extract tiles and series analysis output is saved in the  
+* Whenever filtering, create temporary files to be used for validating that the expected filtered files are actually getting used by the next application (validation). 
+ 
+* Separate output into logical directories.  Currently, the extract tiles and series analysis output is saved in the  
   series_analysis directory. This is especially important now that there are multiple opportunities to filter data  
   prior to performing extract_tiles or series analysis.  
 
 
 ### TC_STAT   
-* Provide support for computing the SLP difference between analysis and forecast tracks.  Command line is done this way:  
+* Provide support for computing the SLP difference between analysis and forecast tracks.  Example of how something like this via the command line:  
 
-bin/tc_stat \  
+    bin/tc_stat \  
 
--lookin tutorial/out/tc_pairs/tc_pairs_sandy.tcst \  
+         -lookin tutorial/out/tc_pairs/tc_pairs_sandy.tcst \  
 
--job summary \  
+         -job summary \  
 
--column TK_ERR -column AMAX_WIND-BMAX_WIND  
+         -column TK_ERR -column AMAX_WIND-BMAX_WIND  
+          
+    _In this example, we summarize all of the track (TK_ERR) and intensity (AMAX_WIND-BMAX_WIND) error values_  
+
 
 ### Series Analysis  
-* Support turning on/off of background map.  Set this to a default value of False in constants_pdef.py and the   
-  user can set this to True to print the background map.  This is how it is disabled from the command line:  
+* Support turning on/off the background map.  (Set this to a default value of False in constants_pdef.py and the   
+  user can set this to True to print the background map).  This is how it is disabled from the command line:  
       plot_data_plane   
            wrfprs_ruc13_12.tm00_G212  
            test.ps  
            'name="TMP"; level="Z2";map_data={source=[];}'
 
+ 
   
-  
-
+### Future
+* 
