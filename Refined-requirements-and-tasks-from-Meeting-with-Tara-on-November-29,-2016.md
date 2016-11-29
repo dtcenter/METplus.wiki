@@ -11,8 +11,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
  redundant)  
 
 
-* Pass STAT_LIST and VAR_LIST to MET config files via environment variables (e.g. $NAME environment variable is used  
-  by the MET config file SeriesAnalysisConfig. )  
+* Pass STAT_LIST and VAR_LIST to MET config files via environment variables (e.g. $NAME environment variable is used  by the MET config file SeriesAnalysisConfig. )  
 
 
 ### All modules:  
