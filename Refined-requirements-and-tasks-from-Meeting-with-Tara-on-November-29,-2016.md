@@ -22,13 +22,12 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 ### TC_STAT   
 * Provide support for computing the SLP difference between analysis and forecast tracks.  Example of how something like this via the command line:  
 
-    _bin/tc_stat \  _
+    bin/tc_stat \  
+         -lookin tutorial/out/tc_pairs/tc_pairs_sandy.tcst \  
 
-         _-lookin tutorial/out/tc_pairs/tc_pairs_sandy.tcst \  _
+         -job summary \  
 
-         _-job summary \  _
-
-         _-column TK_ERR -column AMAX_WIND-BMAX_WIND_  
+         -column TK_ERR -column AMAX_WIND-BMAX_WIND  
           
     _In this example, we summarize all of the track (TK_ERR) and intensity (AMAX_WIND-BMAX_WIND) error values_  
 
@@ -38,7 +37,9 @@ Make the configuration and running of MET Plus as seamless as possible for the e
   user can set this to True to print the background map).  This is how it is disabled from the command line:  
       plot_data_plane   
              wrfprs_ruc13_12.tm00_G212  
-             test.ps 
+
+             test.ps  
+
              'name="TMP"; level="Z2";map_data={source=[];}'
 
  
