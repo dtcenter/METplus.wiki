@@ -37,7 +37,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 
    * on the command line, enter '_**git clone <url of your GitHub repo where METPlus exists>**_'
 
-      for example: _**git clone https://github.com/_your repo name_/METPlus**_
+      for example: _**git clone https://github.com/your_repo_name/METPlus**_
 
     * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory I created
 
@@ -46,8 +46,8 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
        _**git remote -v**_
 
    * you should see something like the following:  
-      origin  https://github.com/_your repo name_/METPlus.git (fetch)  
-      origin  https://github.com/_your repo name_/METPlus.git (push)  
+      origin  https://github.com/your_repo_name/METPlus.git (fetch)  
+      origin  https://github.com/your_repo_name/METPlus.git (push)  
       git remote add upstream https://github.com/NCAR/METPlus
 
  
