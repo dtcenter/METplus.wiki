@@ -48,7 +48,8 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
    * you should see something like the following:  
       origin  https://github.com/your_repo_name/METPlus.git (fetch)  
       origin  https://github.com/your_repo_name/METPlus.git (push)  
-      git remote add upstream https://github.com/NCAR/METPlus
+ 
+      perform **git remote add upstream https://github.com/NCAR/METPlus**
 
  
 
