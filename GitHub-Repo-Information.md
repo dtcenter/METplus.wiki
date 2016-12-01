@@ -42,7 +42,9 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
     * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory I created
 
 4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
-   * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
+   * verify that you have your origin set to your GitHub METPlus repo by entering the following: 
+     cd to METplus  
+ 
        _**git remote -v**_
 
    * you should see something like the following:  
