@@ -18,7 +18,7 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 
 * Whenever filtering, create temporary files to be used for validating that the expected filtered files are actually  getting used by the next application- a useful way to validate that we are using the correct data and to troubleshoot when we observe unexpected plots. 
  
-* Separate output into logical directories.  Currently, the extract tiles and series analysis output is saved in the  series_analysis directory. This is especially important now that there are multiple opportunities to filter data  prior to performing extract_tiles or series analysis.  
+* Separate output into logical directories.  Currently, the extract tiles and series analysis output is saved in the  series_analysis directory. This is especially important now that there are opportunities to filter data  prior to performing extract_tiles or series analysis.  
 
 * Because filtering could lead to empty directories and files, make sure to check for these and remove them to avoid any performance degradation and/or errors when performing subsequent tasks.  
 
