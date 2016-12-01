@@ -44,7 +44,7 @@ https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
 4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
    * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
 
-     cd to METplus  
+     **cd to METplus**  
  
        _**git remote -v**_
 
