@@ -22,6 +22,8 @@ Make the configuration and running of MET Plus as seamless as possible for the e
 
 * Because filtering could lead to empty directories and files, make sure to check for these and remove them to avoid any performance degradation and/or errors when performing subsequent tasks.  
 
+### extract_tiles.py  
+* Replace regridding of tiles via wgrib2 and egrep with regrid_plot_data  (checked into repo by Minna)  
 
 ### TC_STAT   
 * Provide support for computing the SLP difference between analysis and forecast tracks.  Example of how something like this via the command line:  
