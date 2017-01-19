@@ -1,11 +1,11 @@
 ### Summary of modules:  
-run_tc_pairs.py:  
+**run_tc_pairs.py:**  
    * Wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
      corresponding reference dataset" [MET User Reference]  
    * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and TC_PAIRS_FORCE_OVERWRITE flags set to  
      False in constants_pdef.py  
 
-run_tc_stat.py:
+**run_tc_stat.py:**
    * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs on TCST output 
     files.  
    * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and 
@@ -13,14 +13,14 @@ run_tc_stat.py:
      possible future needs.   
    * This is invoked by extract_tiles, series_by_init and series_by_lead
 
-extract_tiles.py 
+**extract_tiles.py **
    * Uses data from run_tc_pairs.py as input
    * Takes tc_pairs output and regrid the a-track and b-track cyclone to a 30 deg x 30 deg grid 
    * Performs filtering as requested in constants_pdef.py  
    * Invokes regrid_data_plane to perform any regridding
    * Output is stored in EXTRACT_OUT_DIR dir defined in constants_pdef.py
  
-series_by_init.py:  
+**series_by_init.py: ** 
    * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,    
      the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Initial input is the data created by extract_tiles.py  
@@ -39,7 +39,7 @@ series_by_init.py:
      which these are derived via convert).  The netCDF file was created by series_analysis and the  
      .ps and .png files correspond to each variable and statistic requested in constants_pdef.py
 
-series_by_lead.py:  
+**series_by_lead.py: ** 
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
      series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment  
      variable.  
@@ -61,5 +61,5 @@ series_by_lead.py:
    
 
 
-met_util.py:
+**met_util.py:**
    * A module consisting of functions that are used by other modules.
