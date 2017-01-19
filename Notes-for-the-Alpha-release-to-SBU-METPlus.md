@@ -26,7 +26,8 @@ series_by_init.py:
    * Input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
    * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the        
-     constants_pdef.py file.  If no results, then the analysis proceeds by using all the available data  
+     constants_pdef.py file.  
+   * If no results, then the analysis proceeds by using all the available data  
      in the EXTRACT_OUT_DIR file.
    * Final series analysis files are stored in the SERIES_INIT_OUT_DIR defined in constants_pdef.py  
      The data is arranged by subdirs based on init time, and further subdirs based on the storm id:  
