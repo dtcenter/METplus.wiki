@@ -2,13 +2,13 @@
 run_tc_pairs.py:  
    * Wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
      corresponding reference dataset" [MET User Reference]  
-   * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and  
-     TC_PAIRS_FORCE_OVERWRITE flags set to False in constants_pdef.py  
+   * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and TC_PAIRS_FORCE_OVERWRITE flags set to  
+     False in constants_pdef.py  
 
 run_tc_stat.py:
-   * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs  
-     on TCST output files.  
-   * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and  
+   * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs on TCST output 
+    files.  
+   * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and   
      output directory.  Currently the reference to constants_pdef isn't being used any longer, but is left in  
      for possible future needs.   
    * This is invoked by extract_tiles, series_by_init and series_by_lead
@@ -47,4 +47,4 @@ series_by_lead.py:
 
 
 met_util.py:
-   * a module of functions that are used by other modules.
+   * A module consisting of functions that are used by other modules.
