@@ -41,7 +41,7 @@
      The data is arranged by subdirs based on init time, and further subdirs based on the storm id:  
      e.g. YYYYMMDD_hh/ML1232014  
    * The subdirectories for each storm contains the Postcript, PNG and the netCDF file (from which  
-     which these are derived via convert).  The netCDF file was created by series_analysis and the  
+     which these are derived via _convert_).  The netCDF file was created by series_analysis and the  
      .ps and .png files correspond to each variable and statistic requested in constants_pdef.py
   
 
@@ -63,7 +63,7 @@
      series_Fhhh where hhh is the lead time.  
    * The series_animate directory contains the animation files in .gif 
    * The series_Fhhh directories contain the PostScript, PNG files corresponding to the requested variables and  
-     statistics defined in constants_pdef.py.  The .ps and .png files are created using convert on the netCDF  
+     statistics defined in constants_pdef.py. The .ps and .png files are created using _convert_ on the netCDF 
      file created by series_analysis.
    
 
