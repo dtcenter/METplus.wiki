@@ -13,13 +13,13 @@
      possible future needs.   
    * This is invoked by extract_tiles, series_by_init and series_by_lead  
 
-
 **extract_tiles.py **
    * Uses data from run_tc_pairs.py as input
    * Takes tc_pairs output and regrid the a-track and b-track cyclone to a 30 deg x 30 deg grid 
    * Performs filtering as requested in constants_pdef.py  
    * Invokes regrid_data_plane to perform any regridding
    * Output is stored in EXTRACT_OUT_DIR dir defined in constants_pdef.py  
+ 
  
 **series_by_init.py: ** 
    * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,    
