@@ -33,7 +33,7 @@ series_by_init.py:
      e.g. YYYYMMDD_hh/ML1232014
 
 series_by_lead.py:  
-   * Performs a series analysis on the specified init times based on lead time (forecast hr), using the  
+   * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
      series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment  
      variable.  
    * Input is the data created by extract_tiles.py
@@ -41,7 +41,7 @@ series_by_lead.py:
      constants_pdef.py file.  
    * If there were no results from filtering, then the data in the EXTRACT_OUT_DIR
      will be used to perform the series analysis.  
-   * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis,  
+   * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis:  
      series_Fhhh where hhh is the lead time.
    
 
