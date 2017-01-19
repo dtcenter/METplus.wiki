@@ -23,12 +23,15 @@ extract_tiles.py
 series_by_init.py:  
    * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,    
      the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
-   * Input is the data created by extract_tiles.py  
+   * Initial input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
    * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
-     constants_pdef.py file.  
-   * If no results, then the analysis proceeds by using all the available data  
-     in the EXTRACT_OUT_DIR file.
+     constants_pdef.py file.  The data in this directory will be used as input to the series_analysis  
+     MET tool.  Two additional files are created: tmp_fcst_regridded.txt and tmp_anly_regridded.txt, which  
+     contain a list of the fcst and anly files that met the filter criteria.  These files are to be used  
+     for any troubleshooting.  
+   * If no results, or no additional filtering was requested, then the analysis proceeds by using all the available  
+     data in the EXTRACT_OUT_DIR file and no SERIES_INIT_FILTERED_OUT_DIR will be created.  
    * Final series analysis files are stored in the SERIES_INIT_OUT_DIR defined in constants_pdef.py  
      The data is arranged by subdirs based on init time, and further subdirs based on the storm id:  
      e.g. YYYYMMDD_hh/ML1232014  
@@ -40,11 +43,15 @@ series_by_lead.py:
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
      series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment  
      variable.  
-   * Input is the data created by extract_tiles.py
+   * Initial input is the data created by extract_tiles.py
    * If filtering is requested, results are stored in the SERIES_LEAD_FILTERED_OUT_DIR defined in the  
-     constants_pdef.py file.  
-   * If there were no results from filtering, then the data in the EXTRACT_OUT_DIR
-     will be used to perform the series analysis.  
+     constants_pdef.py file.  The data in this directory will be used as input for the series_analysis MET tool.  
+     Two additional files are created: tmp_fcst_regridded.txt and tmp_anly_regridded.txt, which  
+     contain a list of the fcst and anly files that met the filter criteria.  These files are to be used  
+     for any troubleshooting.
+   * If there were no results from filtering, or no additional filtering is requested, then the data in the 
+     EXTRACT_OUT_DIR will be used to perform the series analysis and no SERIES_LEAD_FILTERED_OUT_DIR will be  
+     created.
    * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis:  
      series_Fhhh where hhh is the lead time.  
    * The series_animate directory contains the animation files in .gif 
