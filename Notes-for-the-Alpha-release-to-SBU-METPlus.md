@@ -25,12 +25,16 @@ series_by_init.py:
      the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
-   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the constants_pdef.py file.  
+   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
+     constants_pdef.py file.  
    * If no results, then the analysis proceeds by using all the available data  
      in the EXTRACT_OUT_DIR file.
    * Final series analysis files are stored in the SERIES_INIT_OUT_DIR defined in constants_pdef.py  
      The data is arranged by subdirs based on init time, and further subdirs based on the storm id:  
-     e.g. YYYYMMDD_hh/ML1232014
+     e.g. YYYYMMDD_hh/ML1232014  
+   * The subdirectories for each storm contains the Postcript, PNG and the netCDF file (from which  
+     which these are derived via convert).  The netCDF file was created by series_analysis and the  
+     .ps and .png files correspond to each variable and statistic requested in constants_pdef.py
 
 series_by_lead.py:  
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
@@ -42,7 +46,11 @@ series_by_lead.py:
    * If there were no results from filtering, then the data in the EXTRACT_OUT_DIR
      will be used to perform the series analysis.  
    * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis:  
-     series_Fhhh where hhh is the lead time.
+     series_Fhhh where hhh is the lead time.  
+   * The series_animate directory contains the animation files in .gif 
+   * The series_Fhhh directories contain the PostScript, PNG files corresponding to the requested variables and  
+     statistics defined in constants_pdef.py.  The .ps and .png files are created using convert on the netCDF  
+     file created by series_analysis.
    
 
 
