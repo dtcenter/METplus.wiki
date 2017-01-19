@@ -17,7 +17,7 @@
 
 
 
-**extract_tiles.py **
+**extract_tiles.py:**
    * Uses data from run_tc_pairs.py as input
    * Takes tc_pairs output and regrid the a-track and b-track cyclone to a 30 deg x 30 deg grid 
    * Performs filtering as requested in constants_pdef.py  
@@ -25,7 +25,7 @@
    * Output is stored in EXTRACT_OUT_DIR dir defined in constants_pdef.py  
  
  
-**series_by_init.py: ** 
+**series_by_init.py:** 
    * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,    
      the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Initial input is the data created by extract_tiles.py  
@@ -46,7 +46,7 @@
   
 
 
-**series_by_lead.py: ** 
+**series_by_lead.py:** 
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
      series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment  
      variable.  
