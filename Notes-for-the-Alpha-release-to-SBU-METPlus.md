@@ -26,8 +26,8 @@
  
  
 **series_by_init.py:** 
-   * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,  
-     the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
+   * Performs a series analysis on the specified data based on init times using the series_analysis MET tool, the  
+     SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Initial input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
    * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
