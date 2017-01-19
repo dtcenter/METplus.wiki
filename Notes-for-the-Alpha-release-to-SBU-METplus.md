@@ -48,8 +48,7 @@
      contain a list of the fcst and anly files that met the filter criteria.  These files are to be used  
      for any troubleshooting.
    * If there were no results from filtering, or no additional filtering is requested, then the data in the 
-     EXTRACT_OUT_DIR will be used to perform the series analysis and no SERIES_LEAD_FILTERED_OUT_DIR will be  
-     created.
+     EXTRACT_OUT_DIR will be used to perform the series analysis and no SERIES_LEAD_FILTERED_OUT_DIR will be created.
    * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis:  
      series_Fhhh where hhh is the lead time.  
    * The series_animate directory contains the animation files in .gif 
