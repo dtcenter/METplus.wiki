@@ -43,8 +43,7 @@
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
      series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment   variable.  
    * Initial input is the data created by extract_tiles.py
-   * If filtering is requested, results are stored in the SERIES_LEAD_FILTERED_OUT_DIR defined in the  
-     constants_pdef.py file.  The data in this directory will be used as input for the series_analysis MET tool.  
+   * If filtering is requested, results are stored in the SERIES_LEAD_FILTERED_OUT_DIR defined in the   constants_pdef.py file.  The data in this directory will be used as input for the series_analysis MET tool.  
      Two additional files are created: tmp_fcst_regridded.txt and tmp_anly_regridded.txt, which  
      contain a list of the fcst and anly files that met the filter criteria.  These files are to be used  
      for any troubleshooting.
