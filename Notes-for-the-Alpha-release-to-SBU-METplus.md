@@ -29,11 +29,8 @@
      SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Initial input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
-   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
-     constants_pdef.py file.  The data in this directory will be used as input to the series_analysis  
-     MET tool.  Two additional files are created: tmp_fcst_regridded.txt and tmp_anly_regridded.txt, which  
-     contain a list of the fcst and anly files that met the filter criteria.  These files are to be used  
-     for any troubleshooting.  
+   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the constants_pdef.py file.  The data in this directory will be used as input to the series_analysis  
+     MET tool.  Two additional files are created: tmp_fcst_regridded.txt and tmp_anly_regridded.txt, which contain a list of the fcst and anly files that met the filter criteria.  These files are to be used or any troubleshooting.  
    * If no results, or no additional filtering was requested, then the analysis proceeds by using all the available  
      data in the EXTRACT_OUT_DIR file and no SERIES_INIT_FILTERED_OUT_DIR will be created.  
    * Final series analysis files are stored in the SERIES_INIT_OUT_DIR defined in constants_pdef.py  
