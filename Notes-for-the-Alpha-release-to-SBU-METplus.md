@@ -53,8 +53,7 @@
    * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis:  
      series_Fhhh where hhh is the lead time.  
    * The series_animate directory contains the animation files in .gif 
-   * The series_Fhhh directories contain the PostScript, PNG files corresponding to the requested variables and  
-     statistics defined in constants_pdef.py. The .ps and .png files are created using _convert_ on the netCDF 
+   * The series_Fhhh directories contain the PostScript, PNG files corresponding to the requested variables and statistics defined in constants_pdef.py. The .ps and .png files are created using _convert_ on the netCDF 
      file created by series_analysis.
    
 
