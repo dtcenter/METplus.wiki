@@ -25,7 +25,7 @@ series_by_init.py:
      the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
    * Input is the data created by extract_tiles.py  
    * Performs any filtering as requested in constants_pdef.py
-   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the        
+   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
      constants_pdef.py file.  
    * If no results, then the analysis proceeds by using all the available data  
      in the EXTRACT_OUT_DIR file.
