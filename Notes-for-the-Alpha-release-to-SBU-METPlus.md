@@ -8,9 +8,9 @@ run_tc_pairs.py:
 run_tc_stat.py:
    * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs on TCST output 
     files.  
-   * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and   
-     output directory.  Currently the reference to constants_pdef isn't being used any longer, but is left in  
-     for possible future needs.   
+   * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and 
+     output directory.  Currently the reference to constants_pdef isn't being used any longer, but is left in for 
+     possible future needs.   
    * This is invoked by extract_tiles, series_by_init and series_by_lead
 
 extract_tiles.py 
