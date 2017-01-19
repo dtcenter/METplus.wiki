@@ -2,8 +2,7 @@
 **run_tc_pairs.py:**  
    * Wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
      corresponding reference dataset" [MET User Reference]  
-   * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and TC_PAIRS_FORCE_OVERWRITE flags set to  
-     False in constants_pdef.py  
+   * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and TC_PAIRS_FORCE_OVERWRITE flags set to False in constants_pdef.py  
 
 
 
