@@ -5,6 +5,8 @@
    * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and TC_PAIRS_FORCE_OVERWRITE flags set to  
      False in constants_pdef.py  
 
+
+
 **run_tc_stat.py:**
    * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs on TCST output 
     files.  
@@ -12,6 +14,8 @@
      output directory.  Currently the reference to constants_pdef isn't being used any longer, but is left in for 
      possible future needs.   
    * This is invoked by extract_tiles, series_by_init and series_by_lead  
+
+
 
 **extract_tiles.py **
    * Uses data from run_tc_pairs.py as input
@@ -39,6 +43,8 @@
    * The subdirectories for each storm contains the Postcript, PNG and the netCDF file (from which  
      which these are derived via convert).  The netCDF file was created by series_analysis and the  
      .ps and .png files correspond to each variable and statistic requested in constants_pdef.py
+  
+
 
 **series_by_lead.py: ** 
    * Performs a series analysis on the specified init times based on lead time (forecast hr), using the 
