@@ -1,31 +1,50 @@
 ### Summary of modules:  
 run_tc_pairs.py:  
-   * wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
+   * Wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
      corresponding reference dataset" [MET User Reference]  
+   * Rewrites existing files if run with TRACK_DATA_MOD_FORCE_OVERWRITE and  
+     TC_PAIRS_FORCE_OVERWRITE flags set to False in constants_pdef.py  
 
 run_tc_stat.py:
-   * a very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs  
-     on TCST output files.
-   * pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and  
-     output directory  
-   * this is invoked by extract_tiles, series_by_init and series_by_lead
+   * A very simple wrapper for MET Tool tc_stat, which provides summary statistics and filtering jobs  
+     on TCST output files.  
+   * Pass in the reference to constants_pdef, logger, the argument string consisting of the options and values, and  
+     output directory.  Currently the reference to constants_pdef isn't being used any longer, but is left in  
+     for possible future needs.   
+   * This is invoked by extract_tiles, series_by_init and series_by_lead
 
 extract_tiles.py 
-   * uses data from run_tc_pairs.py as input
-   * takes tc_pairs output and regrid the a-track and b-track cyclone to a 30 deg x 30 deg grid 
-   * performs filtering as requested in constants_pdef.py  
-   * invokes regrid_data_plane to perform any regridding
-   * output is stored in EXTRACT_OUT_DIR dir defined in constants_pdef.py
-  
-
-
+   * Uses data from run_tc_pairs.py as input
+   * Takes tc_pairs output and regrid the a-track and b-track cyclone to a 30 deg x 30 deg grid 
+   * Performs filtering as requested in constants_pdef.py  
+   * Invokes regrid_data_plane to perform any regridding
+   * Output is stored in EXTRACT_OUT_DIR dir defined in constants_pdef.py
+ 
 series_by_init.py:  
-   * performs a series analysis on the specified data based on init times.
-   * input is the data created by extract_tiles.py  
-   * performs any filtering as requested in constants_pdef.py
-   * if filtering is requested and has result
+   * Performs a series analysis on the specified data based on init times using the series_analysis MET tool,    
+     the SeriesAnalysisConfig_by_init config file, and the STAT_LIST environment variable.
+   * Input is the data created by extract_tiles.py  
+   * Performs any filtering as requested in constants_pdef.py
+   * If filtering is requested, results are stored in the SERIES_INIT_FILTERED_OUT_DIR defined in the  
+     constants_pdef.py file.  If no results, then the analysis proceeds by using all the available data  
+     in the EXTRACT_OUT_DIR file.
+   * Final series analysis files are stored in the SERIES_INIT_OUT_DIR defined in constants_pdef.py  
+     The data is arranged by subdirs based on init time, and further subdirs based on the storm id:  
+     e.g. YYYYMMDD_hh/ML1232014
 
 series_by_lead.py:  
+   * Performs a series analysis on the specified init times based on lead time (forecast hr), using the  
+     series_analysis MET tool and the SeriesAnalysisConfig_by_lead config file and the STAT_LIST environment  
+     variable.  
+   * Input is the data created by extract_tiles.py
+   * If filtering is requested, results are stored in the SERIES_LEAD_FILTERED_OUT_DIR defined in the  
+     constants_pdef.py file.  
+   * If there were no results from filtering, then the data in the EXTRACT_OUT_DIR
+     will be used to perform the series analysis.  
+   * Final series analysis by lead files are stored in the SERIES_LEAD_OUT_DIR in directories named series_analysis,  
+     series_Fhhh where hhh is the lead time.
+   
 
 
 met_util.py:
+   * a module of functions that are used by other modules.
