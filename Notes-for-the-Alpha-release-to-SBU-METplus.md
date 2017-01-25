@@ -9,7 +9,7 @@ Nx, Ny
 Dimensions of the tile
 
 
-Dx, Dy
+Dx, Dy  
 Resolution of data in degrees
 
 
