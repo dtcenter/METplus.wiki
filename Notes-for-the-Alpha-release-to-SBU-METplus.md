@@ -1,3 +1,20 @@
+### Explanation of some keys used in the constants_pdef.py file:  
+STAT_LIST  
+A list of statistics to be computed
+
+VAR_LIST  
+A list of variables of interest with their levels 
+
+Nx, Ny  
+Dimensions of the tile
+
+
+Dx, Dy
+Resolution of data in degrees
+
+
+
+
 ### Summary of modules:  
 **run_tc_pairs.py:**  
    * Wrapper for tc_pairs, which is used "to match a tropical cyclone model forecast to a  
