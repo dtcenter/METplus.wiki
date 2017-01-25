@@ -13,7 +13,8 @@ Dimensions of the tile
 Resolution of data in degrees
 
 
-
+### Issues ###  
+We need to indicate that TOTAL must be in the VAR_LIST 
 
 ### Summary of modules:  
 **run_tc_pairs.py:**  
