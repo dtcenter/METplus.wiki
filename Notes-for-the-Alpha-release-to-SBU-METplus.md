@@ -13,7 +13,7 @@ Dimensions of the tile
 Resolution of data in degrees
 
 
-### Issues ###  
+### Issues###  
 We need to indicate that TOTAL must be in the VAR_LIST 
 
 ### Summary of modules:  
