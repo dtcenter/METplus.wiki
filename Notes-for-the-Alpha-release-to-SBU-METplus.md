@@ -1,15 +1,15 @@
 ### Explanation of some keys used in the constants_pdef.py file:  
-STAT_LIST  
+**STAT_LIST**  
 A list of statistics to be computed
 
-VAR_LIST  
+**VAR_LIST**  
 A list of variables of interest with their levels 
 
-Nx, Ny  
+**Nx, Ny**  
 Dimensions of the tile
 
 
-Dx, Dy  
+**Dx, Dy**  
 Resolution of data in degrees
 
 
