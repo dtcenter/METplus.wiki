@@ -9,61 +9,61 @@
 
 3.  On the command line, enter the following:  
 
-    git clone https://github.com/NCAR/METPlus  
+    git clone https://github.com/NCAR/METplus  
 
     enter your username and password.  The source code should appear under the METPlus directory.
 
 
 ### For Developers
-1. Fork a copy of the NCAR/METPlus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
+1. Fork a copy of the NCAR/METplus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
 2. When you want to save your work in progress, you can check into your GitHub repo.
-3. When everything is working satisfactorily, you can do a pull request to the NCAR/METPlus repo. 
+3. When everything is working satisfactorily, you can do a pull request to the NCAR/METplus repo. 
 
 Diagram outlining GitHub process for developers:  
 https://github.com/bikegeek/METplus/blob/master/diagrams/GitHub_process.png
 
 ###Summary of Process:
-* Keep the METPlus code in your repo in sync with the NCAR/METPlus code by doing the following:
+* Keep the METplus code in your repo in sync with the NCAR/METplus code by doing the following:
 
 1) Log into your GitHub account
 
-2) Fork the NCAR/METPlus repository into your own GitHub repo/account
+2) Fork the NCAR/METplus repository into your own GitHub repo/account
 
 * Go to https://github.com/NCAR/METPlus and click on 'fork' button in the upper right hand corner of the page, indicate where you'd like to fork this
 
-3) Clone your GitHub repo's METPlus code into your local host/work area:
+3) Clone your GitHub repo's METplus code into your local host/work area:
 
    * _**mkdir**_ then _**cd**_ to directory where you wish to store this code
 
-   * on the command line, enter '_**git clone <url of your GitHub repo where METPlus exists>**_'
+   * on the command line, enter '_**git clone <url of your GitHub repo where METplus exists>**_'
 
-      for example: _**git clone https://github.com/your_repo_name/METPlus**_
+      for example: _**git clone https://github.com/your_repo_name/METplus**_
 
-    * now I have the METPlus code that I recently forked from the NCAR/METPlus repo under the directory I created
+    * now I have the METplus code that I recently forked from the NCAR/METplus repo under the directory I created
 
-4) Set up your GitHub repo to sync with the NCAR/METPlus repo by doing a remote add:   
-   * verify that you have your origin set to your GitHub METPlus repo by entering the following:  
+4) Set up your GitHub repo to sync with the NCAR/METplus repo by doing a remote add:   
+   * verify that you have your origin set to your GitHub METplus repo by entering the following:  
 
      **cd to METplus**  
  
        _**git remote -v**_
 
    * you should see something like the following:  
-      origin  https://github.com/your_repo_name/METPlus.git (fetch)  
-      origin  https://github.com/your_repo_name/METPlus.git (push)  
+      origin  https://github.com/your_repo_name/METplus.git (fetch)  
+      origin  https://github.com/your_repo_name/METplus.git (push)  
  
-      perform **git remote add upstream https://github.com/NCAR/METPlus**
+      perform **git remote add upstream https://github.com/NCAR/METplus**
 
  
 
    * perform _**git remote -v**_ again, now you should see something like the following:  
-      origin  https://github.com/bikegeek/METPlus.git (fetch)  
-      origin  https://github.com/bikegeek/METPlus.git (push)  
-      upstream        https://github.com/NCAR/METPlus.git (fetch)  
-      upstream        https://github.com/NCAR/METPlus.git (push)  
+      origin  https://github.com/bikegeek/METplus.git (fetch)  
+      origin  https://github.com/bikegeek/METplus.git (push)  
+      upstream        https://github.com/NCAR/METplus.git (fetch)  
+      upstream        https://github.com/NCAR/METplus.git (push)  
 
-* To incorporate any new changes from the NCAR/METPlus repo into your METPlus repo, enter the following from the   
-  command line in your local working METPlus repo:  
+* To incorporate any new changes from the NCAR/METplus repo into your METplus repo, enter the following from the   
+  command line in your local working METplus repo:  
      *  _**git pull upstream master**_  
 
        _**Aside: From an explanation on Stack Overflow:**_ 
@@ -83,7 +83,7 @@ https://github.com/bikegeek/METplus/blob/master/diagrams/GitHub_process.png
 
  
 
-Push your change from your GitHub repo/local workspace to the upstream GitHub repo (NCAR/METPlus): 
+Push your change from your GitHub repo/local workspace to the upstream GitHub repo (NCAR/METplus): 
 * _**git push upstream master**_:    
    First line is what appears in the subject line, so make this a brief description  
    Skip a few lines and the second section is more detailed.  A couple of sentences will suffice  
