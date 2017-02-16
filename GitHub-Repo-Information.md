@@ -29,7 +29,7 @@ Diagram outlining GitHub process for developers:
 
 2) Fork the NCAR/METplus repository into your own GitHub repo/account
 
-* Go to https://github.com/NCAR/METPlus and click on 'fork' button in the upper right hand corner of the page, indicate where you'd like to fork this
+* Go to https://github.com/NCAR/METplus and click on 'fork' button in the upper right hand corner of the page, indicate where you'd like to fork this
 
 3) Clone your GitHub repo's METplus code into your local host/work area:
 
