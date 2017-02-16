@@ -20,7 +20,7 @@
 3. When everything is working satisfactorily, you can do a pull request to the NCAR/METPlus repo. 
 
 Diagram outlining GitHub process for developers:  
-https://github.com/bikegeek/METPlus/blob/master/diagrams/GitHub_process.png
+https://github.com/bikegeek/METplus/blob/master/diagrams/GitHub_process.png
 
 ###Summary of Process:
 * Keep the METPlus code in your repo in sync with the NCAR/METPlus code by doing the following:
