@@ -11,5 +11,6 @@
 
 ### GFS_VX.xml
 
-Beginning of file sets up locations for code and data
-Each task is individually defined in a tasks/.ent file (theia:/scratch4/BMC/gmtb/gmtb-tierIII/xml/tasks/)
+* Beginning of file sets up locations for code and data
+* Each task is individually defined in a tasks/.ent file (theia:/scratch4/BMC/gmtb/gmtb-tierIII/xml/tasks/)
+* It looks like &gfs_fcst_in_task; for example, corresponds to input_gfsfcst.ent
