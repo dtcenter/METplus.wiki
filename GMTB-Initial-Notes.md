@@ -1,4 +1,4 @@
-### Directory Structure - Notes from Michelle
+## Directory Structure - Notes from Michelle
 * **/bin**: MET scripts (written by Jamie and myself)
 * **/parm/met_config**: MET config files
 * **/xml**: Main XMLs for rocoto workflows
@@ -9,8 +9,10 @@
 * **GFS_VX.xml**: what we used to verify and make python graphics for the operational GFS data (for JJA 2016)
 * **GFS_RUN_sasctrl.xml**: the XML we used to run the end-to-end system (forecast, post, vx, and graphics). 
 
-### GFS_VX.xml
+## GFS_VX.xml
 
 * Beginning of file sets up locations for code and data
 * Each task is individually defined in a tasks/.ent file (theia:/scratch4/BMC/gmtb/gmtb-tierIII/xml/tasks/)
 * It looks like &gfs_fcst_in_task; for example, corresponds to input_gfsfcst.ent
+### Calls
+1. (&gfs_fcst_in_task = input_gfsfcst.ent)
