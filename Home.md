@@ -44,7 +44,7 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 * [Sequence Diagrams](Sequence-Diagrams)
 
 ## Notes
-[Refined requirements and tasks from Meeting with Tara on November 29, 2016](https://github.com/NCAR/METplus/wiki/Refined-requirements-and-tasks-from-Meeting-with-Tara-on-November-29,-2016)[Refined requirements and tasks from Meeting with Tara on November 29, 2016](Refined requirements and tasks from Meeting with Tara on November 29, 2016)
+[Refined requirements and tasks from Meeting with Tara on November 29, 2016](https://github.com/NCAR/METplus/wiki/Refined-requirements-and-tasks-from-Meeting-with-Tara-on-November-29,-2016)
 
 [Requirements from Meeting with Brian Colle on October 12, 2016](Requirements from Meeting with Brian Colle on October 12, 2016)
 
