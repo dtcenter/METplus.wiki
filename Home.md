@@ -1,5 +1,5 @@
 # References
-##Python
+## Python
 * [Conda + Python + Jupyter Notebook Instructions](https://github.com/NCAR/METPlus/wiki/Conda%20+%20Python%20+%20Jupyter%20Notebook%20Instructions)  
 
 * Set up jupyter to also run with Python 2.7:  
@@ -23,15 +23,15 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 
 * [Conda Cheetsheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf)
 
-##HWRF Python Scripting documentation:
+## HWRF Python Scripting documentation:
 
 * http://www.emc.ncep.noaa.gov/HWRF/scripts/
 
-##Released HWRF Scripts:
+## Released HWRF Scripts:
 * http://www.dtcenter.org/HurrWRF/users/downloads/HWRF_releases/V3.7a/HWRF_v3.7a_hwrfrun.tar.gz
 
 # Documentation
-##Instructions/How-To's
+## Instructions/How-To's
 * [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
 
 
