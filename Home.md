@@ -53,4 +53,4 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 [Series Analysis by lead time vs init time](Series Analysis by lead time vs init time)
 
 ## GitHub Repository 
-[GitHub Repo Information](GitHub Repo Information)
+[GitHub Repo Information](https://github.com/NCAR/METplus/wiki/GitHub-Repo-Information)
