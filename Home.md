@@ -32,10 +32,10 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 
 # Documentation
 ## Instructions/How-To's
-* [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
+* [ Initial How To for run_tc_stat.py ](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
 
 
-* [Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
+* [ Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
 
 ## Design Docs
 * [Original Code Layout](Original Code Layout)
