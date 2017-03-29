@@ -1,5 +1,5 @@
 # Background:
-Assisting Xinxia, Brian Colle's graduate student in comparing our output with theirs. Xinxia has data in two files: cyc-new.dat and model.dat:
+Assisting Xinxia, Brian Colle's graduate student in comparing our output with theirs. Xinxia has data in two files: cyc-new.dat and model.dat.  We need to convert our MET track files to the same format so Xinxia can begin comparing the output from METplus and their application.  
 
 ## Explanation of cyc-new.dat format
 
