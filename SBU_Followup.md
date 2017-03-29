@@ -1,15 +1,37 @@
-Background:
+# Background:
 Assisting Xinxia, Brian Colle's graduate student in comparing our output with theirs. Xinxia has data in two files: cyc-new.dat and model.dat:
 
-Explanation of cyc-new.dat format
-**SBU                             MET tc pairs**
+## Explanation of cyc-new.dat format
+
+**SBU**    
+                        
 Column1: Track number           Cyclone number
+
 Column2: Time step              Forecast lead (hh)
+
 Column3: Grid X position        Adeck longitude
+
 Column4: Grid Y position        Adeck latitude
+
 Column5: Center pressure        Adeck MSLP (Min Sea Level Pressure)
 
-**cyc-new.dat (from Xinixa):  **                              
+
+**replace with corresponding MET tc pairs data**
+
+Column1: Cyclone number 
+
+Column2: Forecast lead (hh)
+
+Column3: Adeck longitude
+
+Column4: Adeck latitude
+
+Column5: Adeck MSLP (Min Sea Level Pressure)
+
+
+
+**cyc-new.dat (from Xinixa):**      
+                        
         2    1   174   82   100362.55
         2    2   177   82   100461.25
         2    3   183   82   100595.95
@@ -60,37 +82,82 @@ Column5: Center pressure        Adeck MSLP (Min Sea Level Pressure)
        42   23   242   92    99853.00
        42   24   246   91    99707.32
 
-Explanation of model.dat 
-                SBU                           MET
-column1: Time step                            Fcst lead (hh)
-column2: Fcst Cyclone track number            Cyclone#          *these are the same in tc-pairs output
-column3: Obs Cyclone track number             Cyclone#
-column4: Center pressure bias                 Adeck MSLP - Bdeck MSLP
+## Explanation of model.dat 
+
+**SBU**                          
+
+column1: Time step                           
+
+column2: Fcst Cyclone track number            
+
+column3: Obs Cyclone track number             
+
+column4: Center pressure bias                
+
+**replace with these corresponding values from MET tc-pairs**
+
+column1:  Fcst lead (hh)
+
+column2:  Cyclone#          *Col 1 and 2: these are the same in tc-pairs output
+
+column3:  Cyclone#
+
+column4: Adeck MSLP - Bdeck MSLP
+
 **model.dat(from Xinxia):**
+
           1      2      2     40.23
+
           2      2      2    203.06
+
           3      2      2    280.45
+
           4      2      2    317.23
+
           5      2      2    114.76
+
           6      2      2     38.70
+
           7      2      2    476.37
+
           1      3      3     97.86
+
           2      3      3    125.06
+
           3      3      3     29.20
+
           4      3      3    367.73
+
           5      3      3    589.63
+
           6      3      3    822.32
+
           7      3      3    890.87
+
          18     42     12   -722.19
+
          19     42     12   -910.77
+
          20     42     12   -909.77
+
          21     42     12  -1093.00
+
          21     42     15  -1007.30
 
 Created a script, tc2cyclone_relative.py to take the tc-pairs output (from running METplus) and created the cyclone-new.dat and model.dat files based on the above criteria.  Files are grouped into subdirectories based on their corresponding YYYYMMDD.  Added the following to the constants_pdef.py file (preferably towards the end of the file):
-#
-#     SBU CONVERSION
-#
 
-SBU_OUTPUT_DIR =  os.path.join(OUTPUT_BASE,'cyclone_relative')
+    #
+    #     SBU CONVERSION
+    #
 
+    SBU_OUTPUT_DIR =  os.path.join(OUTPUT_BASE,'cyclone_relative')
+
+Indicate where you wish to store the YYYYMMDD directories, each with their corresponding cyc-new.dat and model.dat files.
+
+## Executing the script
+
+Copy to METplus ush/ sub-directory
+
+chmod to allow execution privileges
+
+run via master_met_plus.py by updating PROCESS_LIST in parm/constants_pdef.py
