@@ -144,7 +144,7 @@ column4: Adeck MSLP - Bdeck MSLP
 
          21     42     15  -1007.30
 
-## Action:
+# Description of Work:
 
 Created a script, tc2cyclone_relative.py to take the tc-pairs output (from running METplus) and created the cyclone-new.dat and model.dat files based on the above criteria.  Files are grouped into subdirectories based on their corresponding YYYYMMDD.  Added the following to the constants_pdef.py file (preferably towards the end of the file):
 
