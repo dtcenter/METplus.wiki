@@ -1,1 +1,1 @@
-![](https://github.com/bikegeek/METPlus/blob/master/diagrams/METPlus_sequence_overview.png)
+https://github.com/bikegeek/METPlus/blob/master/diagrams/METPlus_sequence_overview.png
