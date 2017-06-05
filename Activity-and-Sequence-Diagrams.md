@@ -2,9 +2,8 @@
 
 [extract_tiles](https://github.com/NCAR/METPlus/wiki/Activity-Diagram--extract_tiles.py)
 
-series_by_init.py
+series_by_init.py (ToDo)
 
-series_by_lead.py
 [series_by_lead](https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/series_by_lead_Activity.png)
 
 ### Sequence:
