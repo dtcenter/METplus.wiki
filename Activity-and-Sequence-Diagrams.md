@@ -8,4 +8,4 @@ series_by_lead.py
 
 Sequence:
 
-![](https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/extract_tiles.py_Sequence_Diagram.png)
+[extract_tiles](https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/extract_tiles.py_Sequence_Diagram.png)
