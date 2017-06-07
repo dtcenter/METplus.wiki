@@ -22,7 +22,7 @@
 Diagram outlining GitHub process for developers:  
 [https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/GitHub_process.png](https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/GitHub_process.png)
 
-###Summary of Process:
+## Summary of Process:
 * Keep the METplus code in your repo in sync with the NCAR/METplus code by doing the following:
 
 1) Log into your GitHub account
