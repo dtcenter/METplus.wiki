@@ -1,4 +1,4 @@
-##GitHub Repository
+### GitHub Repository
 
 ### For Users   
 
@@ -90,7 +90,7 @@ Push your change from your GitHub repo/local workspace to the upstream GitHub re
    Optional Third section (skip a few lines): Paragraph(s) of details
 
  
-###Useful Git References:
+# Useful Git References:
 
 From James McCreight (WRF-Hydro team) this is a good write-up on best practices for collaboration on GitHub:  
 https://docs.google.com/document/d/1DxsViogPdA0uObHgNx4YFKd4ClC-m9UFcX0rO-ZJTY0/edit?pli=1#heading=h.g4dgc8a6erna
