@@ -14,6 +14,7 @@
     enter your username and password.  The source code should appear under the METPlus directory.
     
     NOTE:  if you are trying to git a branch, use:
+
     git clone -b <branch-name> --single-branch https://github.com/NCAR/METplus 
 
 
