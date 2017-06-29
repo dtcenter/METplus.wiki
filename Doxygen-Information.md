@@ -4,26 +4,27 @@ Information and Notes related to Doxygen use in METplus
 METplus is using Doxygen for code documentation to be consistent with 
 the NOAA-NCEP-EMC produtil python package.
 
-Add comments, generate the website, see what it looks like.
-
 # How to document the code
-[Doxygen Home Page](www.doxygen.org)
+
+Add comments, generate the website, see what it looks like.
 * Add comments [Doxygen Home Page](www.doxygen.org)
-* Generate the website 
-    git clone https://www.github.com/NCAR/METplus
-    cd METplus/sorc/
-    make doc
-    cd ../doc
+* Generate the website
+
+        git clone https://www.github.com/NCAR/METplus
+        cd METplus/sorc/
+        make doc
+        cd ../doc
+
 * ReView the html/ directory in your browser
 
-Look at some started METPlus sample file 
-master_met_plus.py
-run_tc_pairs.py
-TCMPRPlotter.py
-extract_tiles.py
-All produtil package files
+Look Here for some examples
+* master_met_plus.py
+* run_tc_pairs.py
+* TCMPRPlotter.py
+* extract_tiles.py
+* All produtil package files
 
-[PEP 257](https://www.python.org/dev/peps/pep-0257/)indicates """ for doc strings
+[PEP 257](https://www.python.org/dev/peps/pep-0257/) indicates """ for doc strings
 
     ## starts a doxygen comment
     """! starts doxygen comments and allows for special-commands
