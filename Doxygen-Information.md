@@ -84,7 +84,34 @@ or use \cond ... \endcond
 
 # Doxygen Configuration, MAKE, Building and Files in METplus
 
-TBD TBD TBD - Coming Soon
+-------
+How To Create "Packages" tabs which shows the [N] namespaces
+on the Website
+
+    ## @namespace   .. need ##
+
+    ##@namespace master_met_plus
+    ##@namespace ush   (ush.dox)
+    ##@namespace ush.run_tc_pairs  (run_tc_pairs.py), placed under ush namespace in html pages.
+
+are dox files processed automatically: MUST set INPUT =
+and FILTER extensions
+
+------
+If adding images under a new directory, you must also
+add the directory to IMAGE_PATH in METplus/sorc/doc/Doxyfile.in
+Also, To pull in images you must use the @image special-command
+
+If adding a new image that you want to link to, than you must update
+the file METplus/doc/wiki_contents_imagefiles.dox.
+This is a dummy file used to pull in the image files using the @image
+command, so you can link to it. If you are going to use the image in-line,
+than it is not required to add the image to this file.
+The @image command places file in-line ...
+
+NOTE: When adding images and regenerating the website, you should
+run clean -a or make dist_clean_doc, I have noticed that not doing
+so, may not pull in new images ...
 
 ## ISSUES
 
