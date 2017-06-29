@@ -63,8 +63,8 @@ Look Here for some examples
         def somefunction(logger=None)
         """! this will be brief.
 
-    This will be long and be in the function section"
-    @param logger a logging.logger for log messages """"
+        This will be long and be in the function section"
+        @param logger a logging.logger for log messages """"
 
 # Doxygen Cliff Notes
 
