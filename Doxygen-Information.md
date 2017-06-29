@@ -87,10 +87,10 @@ or use \cond ... \endcond
 ------
 METplus/sorc/doc/Doxyfile.in
 
-OPTIMIZE_OUTPUT_JAVA   = YES   (for python packages)
+OPTIMIZE_OUTPUT_JAVA   = YES   (for python packages) \n
 EXTRACT_PACKAGE = YES
 
-doxygen -g  generated default Doxyfile 
+doxygen -g  generates default Doxyfile 
 
 doxygen -l  generates default DoxygenLayout.xml
 
