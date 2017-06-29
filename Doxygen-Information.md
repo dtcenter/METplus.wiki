@@ -31,7 +31,8 @@ All produtil package files
 The """! (bang) UNDOCUMENTED doxygen feature ...allows for doxygen "special commands"
 within python "document strings"
 
-**TEMPLATE EXAMPLE** - look at master_met_plus.py
+**TEMPLATE python file EXAMPLE** 
+
     #!/usr/bin/env python
    
     # This docstring is now in __doc__ namespace
