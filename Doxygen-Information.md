@@ -57,14 +57,14 @@ Look Here for some examples
     """! this will be brief.
 
     This will be long and be in the function section"
-    @param logger a logging.logger for log messages """"
+    @param logger a logging.logger for log messages """
 
     #IF Indented ....
         def somefunction(logger=None)
         """! this will be brief.
 
         This will be long and be in the function section"
-        @param logger a logging.logger for log messages """"
+        @param logger a logging.logger for log messages """
 
 # Doxygen Cliff Notes
 
