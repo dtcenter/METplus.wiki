@@ -84,20 +84,28 @@ or use \cond ... \endcond
 
 # Doxygen Configuration, MAKE, Building and Files in METplus
 
+------
+METplus/sorc/doc/Doxyfile.in
+
+OPTIMIZE_OUTPUT_JAVA   = YES   (for python packages)
+EXTRACT_PACKAGE = YES
+
+doxygen -g  generated default Doxyfile 
+
+doxygen -l  generates default DoxygenLayout.xml
+
 -------
-How To Create "Packages" tabs which shows the [N] namespaces
-on the Website
+Troubleshooting ...
+METplus/sorc/doc/Doxyfile.in
+Look at the EXTRACT_* variables
 
-    ## @namespace   .. need ##
+Especially EXTRACT_ALL = YES ... will attempt to generate documentation
+for everything 
 
-    ##@namespace master_met_plus
-    ##@namespace ush   (ush.dox)
-    ##@namespace ush.run_tc_pairs  (run_tc_pairs.py), placed under ush namespace in html pages.
-
-are dox files processed automatically: MUST set INPUT =
-and FILTER extensions
+https://www.stack.nl/~dimitri/doxygen/manual/trouble.html 
 
 ------
+If Adding Images:
 If adding images under a new directory, you must also
 add the directory to IMAGE_PATH in METplus/sorc/doc/Doxyfile.in
 Also, To pull in images you must use the @image special-command
@@ -112,6 +120,21 @@ The @image command places file in-line ...
 NOTE: When adding images and regenerating the website, you should
 run clean -a or make dist_clean_doc, I have noticed that not doing
 so, may not pull in new images ...
+
+-------
+How To Create "Packages" tabs which shows the [N] namespaces
+on the Website
+
+    ## @namespace   .. need ##
+
+    ##@namespace master_met_plus
+    ##@namespace ush   (ush.dox)
+    ##@namespace ush.run_tc_pairs  (run_tc_pairs.py), placed under ush namespace in html pages.
+
+are dox files processed automatically: MUST set INPUT =
+and possibly FILE_PATTERNS in METplus/sorc/doc/Doxyfile.in
+
+
 
 ## ISSUES
 
