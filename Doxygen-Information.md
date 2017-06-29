@@ -8,6 +8,8 @@ the NOAA-NCEP-EMC produtil python package.
 
 Add comments, generate the website, see what it looks like.
 * Add comments [Doxygen Home Page](www.doxygen.org)
+
+  http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#pythonblocks
 * Generate the website
 
         git clone https://www.github.com/NCAR/METplus
@@ -25,12 +27,6 @@ Look Here for some examples
 * All produtil package files
 
 [PEP 257](https://www.python.org/dev/peps/pep-0257/) indicates """ for doc strings
-
-    ## starts a doxygen comment
-    """! starts doxygen comments and allows for special-commands
-
-The """! (bang) UNDOCUMENTED doxygen feature ...allows for doxygen "special commands"
-within python "document strings"
 
 **TEMPLATE python file EXAMPLE** 
 
@@ -69,6 +65,27 @@ within python "document strings"
 
     This will be long and be in the function section"
     @param logger a logging.logger for log messages """"
+
+# Doxygen Cliff Notes
+
+------
+The """! (bang) UNDOCUMENTED doxygen feature ...allows for doxygen "special commands"
+within python "document strings"
+
+    ## starts a doxygen comment
+    """! starts doxygen comments and allows for special-commands
+-----
+Can us @ or \ for doxygen special commands...
+
+----
+Comments within the doxygen dox files use
+html comments <!-- --> to exclude doxygen processing
+or use \cond ... \endcond
+
+# Doxygen Configuration, MAKE, Building and Files in METplus
+
+TBD TBD TBD - Coming Soon
+
 ## ISSUES
 
 ### Issue - ush directory
