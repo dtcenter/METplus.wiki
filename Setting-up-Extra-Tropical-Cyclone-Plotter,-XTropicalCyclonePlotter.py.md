@@ -22,9 +22,9 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 
 * No need to change the EXTRA_TROP_CYCLONE_xxx projection parameter options. We are currently using what NOAA/EMC is using to mimic the look and feel of the NOAA/EMC web site created by GuangPing:
 > 
->  Indicate the projection name
->  cylindrical equal area
->  Cylindrical projection, used by NOAA/EMC
+>  #Indicate the projection name
+>  #cylindrical equal area
+>  #Cylindrical projection, used by NOAA/EMC
 
 > EXTRA_TROP_CYCLONE_PROJECTION = cyl
 
