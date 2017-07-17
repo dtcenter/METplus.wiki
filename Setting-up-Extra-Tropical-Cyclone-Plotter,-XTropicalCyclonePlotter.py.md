@@ -22,7 +22,7 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 
 ***
 
-* **DO NOT** change the EXTRA_TROP_CYCLONE_xxx projection parameter options. We are currently using what NOAA/EMC is using (to mimic the look and feel of the NOAA/EMC web site created by GuangPing).  Make sure the EXTRA_TROP_CYCLONE_xxx parameters are set to the following:
+* **DO NOT** change the following EXTRA_TROP_CYCLONE_xxx projection parameter options. We are currently using what NOAA/EMC is using (to mimic the look and feel of the NOAA/EMC web site created by GuangPing).  Make sure the EXTRA_TROP_CYCLONE_xxx parameters are set to the following:
 > 
 >  #Indicate the projection name
 >  #cylindrical equal area
@@ -41,3 +41,5 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 > EXTRA_TROP_CYCLONE_RESOLUTION = c
 
 ***
+Running the script
+make sure you are using the python in /usr/local/python/bin/
