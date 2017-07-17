@@ -42,4 +42,6 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 
 ***
 Running the script
-make sure you are using the python in /usr/local/python/bin/
+make sure you are using the python in /usr/local/python/bin/python to ensure that all the necessary modules are available:
+
+> /usr/local/python/bin/python XTropicalCyclonePlotter.py
