@@ -10,29 +10,29 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 EXTRA_TROP_CYCLONE_INIT_DATE = 20150111
 
 * Set the lead hour, model of interest, region of interest (only global is supported), and the title for your plot:
-# only 00, 06, 12, and 18z are supported in NOAA website, so for consistency, these are the only options for METplus.
-EXTRA_TROP_CYCLONE_LEAD_HR = 00
-EXTRA_TROP_CYCLONE_MODEL = GFSO
-EXTRA_TROP_CYCLONE_REGION_OF_INTEREST = GLOBAL
-EXTRA_TROP_CYCLONE_PLOT_TITLE = Model Forecast Storm Tracks
+> # only 00, 06, 12, and 18z are supported in NOAA website, so for consistency, these are the only options for METplus.
+> EXTRA_TROP_CYCLONE_LEAD_HR = 00
+> EXTRA_TROP_CYCLONE_MODEL = GFSO
+> EXTRA_TROP_CYCLONE_REGION_OF_INTEREST = GLOBAL
+> EXTRA_TROP_CYCLONE_PLOT_TITLE = Model Forecast Storm Tracks
 
 * No need to change the projection parameters, we are currently using what NOAA/EMC is using:
-#
-# Indicate the projection name
-#
-# cylindrical equal area
-#EXTRA_TROP_CYCLONE_PROJECTION = c
-# Lambert Conformal Conic
-#EXTRA_TROP_CYCLONE_PROJECTION = lcc
-# Cylindrical projection, used by NOAA/EMC
-EXTRA_TROP_CYCLONE_PROJECTION = cyl
+> #
+> # Indicate the projection name
+> #
+> # cylindrical equal area
+> #EXTRA_TROP_CYCLONE_PROJECTION = c
+> # Lambert Conformal Conic
+> #EXTRA_TROP_CYCLONE_PROJECTION = lcc
+> # Cylindrical projection, used by NOAA/EMC
+> EXTRA_TROP_CYCLONE_PROJECTION = cyl
 
-#
-#  Indicate the projection parameters that correspond to your projection, currently, these
-#  parameter values correspond to the cyclindrical projection used by NOAA/EMC.
-#
-EXTRA_TROP_CYCLONE_LLCRNRLON = 0
-EXTRA_TROP_CYCLONE_LLCRNRLAT = -90
-EXTRA_TROP_CYCLONE_URCRNRLON = 360
-EXTRA_TROP_CYCLONE_URCRNRLAT = 90
-EXTRA_TROP_CYCLONE_RESOLUTION = c
+> #
+> #  Indicate the projection parameters that correspond to your projection, currently, these
+> #  parameter values correspond to the cyclindrical projection used by NOAA/EMC.
+> #
+> EXTRA_TROP_CYCLONE_LLCRNRLON = 0
+> EXTRA_TROP_CYCLONE_LLCRNRLAT = -90
+> EXTRA_TROP_CYCLONE_URCRNRLON = 360
+> EXTRA_TROP_CYCLONE_URCRNRLAT = 90
+> EXTRA_TROP_CYCLONE_RESOLUTION = c
