@@ -20,7 +20,10 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 > EXTRA_TROP_CYCLONE_REGION_OF_INTEREST = GLOBAL
 > EXTRA_TROP_CYCLONE_PLOT_TITLE = Model Forecast Storm Tracks
 
-* **DO NOT** change the EXTRA_TROP_CYCLONE_xxx projection parameter options. We are currently using what NOAA/EMC is using to mimic the look and feel of the NOAA/EMC web site created by GuangPing:
+***
+
+* **DO NOT** change the EXTRA_TROP_CYCLONE_xxx projection parameter options. We are currently using what NOAA/EMC is using to mimic the look and feel of the NOAA/EMC web site created by GuangPing.  Make sure the EXTRA_TROP_CYCLONE_xxx
+parameters are set to the following:
 > 
 >  #Indicate the projection name
 >  #cylindrical equal area
