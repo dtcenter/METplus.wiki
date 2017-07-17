@@ -41,7 +41,11 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 > EXTRA_TROP_CYCLONE_RESOLUTION = c
 
 ***
-Running the script
-make sure you are using the python in /usr/local/python/bin/python to ensure that all the necessary modules are available:
+Running the script to generate a plot:
+
+Make sure you are using the python in /usr/local/python/bin/python to ensure that all the necessary modules are available:
 
 > /usr/local/python/bin/python XTropicalCyclonePlotter.py
+
+Matplotlib will generate a pop-up window where you can view your plot and zoom and pan to areas of interest.
+Your plot will be saved as a .png file in the directory you indicated in the metplus.conf file, with name of format YYYYMMDD_cyl.png, where YYYYMMDD is the init date of interest and 'cyl' is the projection.
