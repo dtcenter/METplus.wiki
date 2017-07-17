@@ -1,16 +1,16 @@
 ### Modify the metplus.conf file:
 * Under the "Input data directories" section, indicate the location of the TC track data to be considered:
 
-EXTRA_TROP_CYCLONE_INPUT_DIR = {OUTPUT_BASE}/tc_pairs
+> EXTRA_TROP_CYCLONE_INPUT_DIR = {OUTPUT_BASE}/tc_pairs
 
 * Under the " Output directories" section, indicate where you want your output plots to be saved:
 
-EXTRA_TROP_CYCLONE_OUT_DIR = {OUTPUT_BASE}/xtc_plots
+> EXTRA_TROP_CYCLONE_OUT_DIR = {OUTPUT_BASE}/xtc_plots
 
 Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section, 
 * Set the init date of interest:
 
-EXTRA_TROP_CYCLONE_INIT_DATE = 20150111
+> EXTRA_TROP_CYCLONE_INIT_DATE = 20150111
 
 * Set the lead hour, model of interest, region of interest (only global is supported), and the title for your plot:
 >  only 00, 06, 12, and 18z are supported in NOAA website, so for consistency, these are the only options for METplus.
