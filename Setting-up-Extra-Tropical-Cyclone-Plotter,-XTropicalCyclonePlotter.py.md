@@ -13,7 +13,7 @@ Under the "EXTRA TROPICAL CYCLONE PLOT OPTIONS..." section,
 > EXTRA_TROP_CYCLONE_INIT_DATE = 20150111
 
 * Set the lead hour, model of interest, region of interest (only global is supported), and the title for your plot:
->  only 00, 06, 12, and 18z are supported in NOAA website, so for consistency, these are the only options for METplus.
+>  #only 00, 06, 12, and 18z are supported in NOAA website, so for consistency, these are the only options for METplus.
 
 > EXTRA_TROP_CYCLONE_LEAD_HR = 00
 > EXTRA_TROP_CYCLONE_MODEL = GFSO
