@@ -21,4 +21,4 @@
 ## Running
 * To run MET+, execute the python script that corresponds to the project and pass in the path to the configuration file to use.
 * For example:
-    /d1/mccabe/METplus/ush/run_example_uswrp.py --config /d1/mccabe/METplus/parm/hrefmean-vs-mrms-qpe.conf
+    >/d1/mccabe/METplus/ush/run_example_uswrp.py --config /d1/mccabe/METplus/parm/hrefmean-vs-mrms-qpe.conf
