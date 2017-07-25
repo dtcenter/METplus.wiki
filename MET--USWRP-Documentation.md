@@ -18,6 +18,9 @@
 * Parameters specific to running a specific data set can be found in other conf files that are named to describe the data being compared.
 * metplus.conf will be read by MET+, then the specific conf files will override the parameters that are listed in these files.
 
+### Pre-Requisites
+* If the input data is in Gempak format, you will need to install GempakToCF to convert them to NetCDF
+
 ## Running
 * To run MET+, execute the python script that corresponds to the project and pass in the path to the configuration file to use.
 * For example:
@@ -74,3 +77,10 @@
         * i.e. APCP_OBTYPE=MRMS_QPE
      * **VERIFICATION_GRID** : This defines a file that contains grid information for analysis
         * i.e. VERIFICATION_GRID={CONFIG_DIR}/mask/CONUS_HRRRTLE.nc
+
+# Running PHPT (GRIB2) vs. StageIV
+* MET+ is designed to handle grib2 data. When configuring using this data, set the (MODEL_TYPE)_INPUT_DIR and (MODEL_TYPE)_BUCKET_DIR to the same directory
+* The param file phpt-vs-s4grib.conf is used to configure this evaluation. Similar parameters from the previous example will need to be set.
+
+## Running
+> /d1/mccabe/METplus/ush/run_example_uswrp.py --config /d1/mccabe/METplus/parm/phpt-vs-s4grib.conf
