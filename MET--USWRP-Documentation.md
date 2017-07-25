@@ -55,22 +55,22 @@
 ## Configuration
 * The configuration file used to run this example is called hrefmean-vs-mrms-qpe.conf
 * This file defines the following:
-    * START_TIME : In YYYYMMDDHH format, this defines the first init time that will be processed by MET+
+    * **START_TIME** : In YYYYMMDDHH format, this defines the first init time that will be processed by MET+
         * i.e. START_TIME=2017062118
-    * END_TIME : In YYYYMMDDHH format, this defines the last init time that will be processed by MET+
+    * **END_TIME** : In YYYYMMDDHH format, this defines the last init time that will be processed by MET+
         * i.e. END_TIME=2017062606
-    * TIME_INTERVAL : In hours, this defines the amount of time to step through between the start and end times.
+    * **TIME_INTERVAL** : In hours, this defines the amount of time to step through between the start and end times.
         * i.e. TIME_INTERVAL=12
-    * LEAD_SEQ : This defines a list of forecast lead times to evaluate.
+    * **LEAD_SEQ** : This defines a list of forecast lead times to evaluate.
         * i.e. LEAD_SEQ=6
-    * MODEL_TYPE : This defines the model data to evaluate. The value set here determines the names of the other parameters to set.
+    * **MODEL_TYPE** : This defines the model data to evaluate. The value set here determines the names of the other parameters to set.
         * i.e. MODEL_TYPE=HREF_MEAN
-    * FCST_VARS : This defines a list of variables to compare. This example only compares one variable.
+    * **FCST_VARS** : This defines a list of variables to compare. This example only compares one variable.
         * i.e. FCST_VARS=APCP
         * Each value specified in this list must have a set of corresponding parameters including the same name.
         * For example, a configuration with 'APCP' in this list must have a parameter named APCP_OBTYPE, APCP_ACCUM, etc.
         * Many of these parameters will be defined in metplus.conf
-     * APCP_OBTYPE : This defines the observation data to evaluate for a given forecast var.
+     * **APCP_OBTYPE** : This defines the observation data to evaluate for a given forecast var.
         * i.e. APCP_OBTYPE=MRMS_QPE
-     * VERIFICATION_GRID : This defines a file that contains grid information for analysis
+     * **VERIFICATION_GRID** : This defines a file that contains grid information for analysis
         * i.e. VERIFICATION_GRID={CONFIG_DIR}/mask/CONUS_HRRRTLE.nc
