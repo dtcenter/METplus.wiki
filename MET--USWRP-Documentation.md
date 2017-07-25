@@ -34,6 +34,7 @@
 > java -classpath /d1/mccabe/bin/GempakToCF/netcdfAll-4.3.jar:/d1/mccabe/bin/GempakToCF GempakToCF /d1/mccabe/METplus_in_data/HREFv2_Mean_day/20170622/hrefv2mean_2017062200.grd /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/20170622/hrefv2mean_2017062200.nc
 
 ### Run ncks to divide data by forecast hour (in bash)
+
 > mkdir -p /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/20170622
 > for fcst in {1..36}; do
 >   idx=$((fcst-1))
