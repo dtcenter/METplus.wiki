@@ -17,3 +17,8 @@
 * Once the environment on a new computer is configured, metplus.conf will not need to be changed unless the format of the data set or the environment changes.
 * Parameters specific to running a specific data set can be found in other conf files that are named to describe the data being compared.
 * metplus.conf will be read by MET+, then the specific conf files will override the parameters that are listed in these files.
+
+## Running
+* To run MET+, execute the python script that corresponds to the project and pass in the path to the configuration file to use.
+* For example:
+    /d1/mccabe/METplus/ush/run_example_uswrp.py --config /d1/mccabe/METplus/parm/hrefmean-vs-mrms-qpe.conf
