@@ -79,7 +79,7 @@
         * i.e. VERIFICATION_GRID={CONFIG_DIR}/mask/CONUS_HRRRTLE.nc
 
 # Running PHPT (GRIB2) vs. StageIV
-* MET+ is designed to handle grib2 data. When configuring using this data, set the (MODEL_TYPE)_INPUT_DIR and (MODEL_TYPE)_BUCKET_DIR to the same directory
+* MET+ is designed to handle grib2 data. When configuring MET+ to process these data, set the (MODEL_TYPE)_INPUT_DIR and (MODEL_TYPE)_BUCKET_DIR to the same directory
 * The param file phpt-vs-s4grib.conf is used to configure this evaluation. Similar parameters from the previous example will need to be set.
 
 ## Running
