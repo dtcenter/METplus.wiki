@@ -9,11 +9,11 @@
 
 ## Configuration
 * Most of the parameters are found in metplus.conf. These parameters define:
-** Location of MET code to use
-** Input and output data locations
-** Filename templates
-** Paths to non-MET specific executables
-** Default configurations for a MET+ run 
+    * Location of MET code to use
+    * Input and output data locations
+    * Filename templates
+    * Paths to non-MET specific executables
+    * Default configurations for a MET+ run 
 * Once the environment on a new computer is configured, metplus.conf will not need to be changed unless the format of the data set or the environment changes.
 * Parameters specific to running a specific data set can be found in other conf files that are named to describe the data being compared.
 * metplus.conf will be read by MET+, then the specific conf files will override the parameters that are listed in these files.
