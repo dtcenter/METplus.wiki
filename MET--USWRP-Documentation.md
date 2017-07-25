@@ -31,17 +31,25 @@
 
 ### Run GempakToCF to get NetCDF
 > mkdir -p  /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/20170622
+
 > java -classpath /d1/mccabe/bin/GempakToCF/netcdfAll-4.3.jar:/d1/mccabe/bin/GempakToCF GempakToCF /d1/mccabe/METplus_in_data/HREFv2_Mean_day/20170622/hrefv2mean_2017062200.grd /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/20170622/hrefv2mean_2017062200.nc
 
 ### Run ncks to divide data by forecast hour (in bash)
 
 > mkdir -p /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/20170622
+
 > for fcst in {1..36}; do
+
 > idx=$((fcst-1))
+
 > fpad=`printf %03d $fcst`
+
 > cmd="/usr/local/nco/bin/ncks /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/hrefv2mean_${d}00.nc -d time,$idx,$idx -o /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/$d/hrefmean_${d}00f${fpad}.nc"
+
 > echo $cmd
+
 > $cmd
+
 > done
 
 ## Configuration
