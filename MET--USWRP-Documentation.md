@@ -37,11 +37,11 @@
 
 > mkdir -p /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/20170622
 > for fcst in {1..36}; do
->   idx=$((fcst-1))
->   fpad=`printf %03d $fcst`
->   cmd="/usr/local/nco/bin/ncks /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/hrefv2mean_${d}00.nc -d time,$idx,$idx -o /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/$d/hrefmean_${d}00f${fpad}.nc"
->   echo $cmd
->   $cmd
+> idx=$((fcst-1))
+> fpad=`printf %03d $fcst`
+> cmd="/usr/local/nco/bin/ncks /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/hrefv2mean_${d}00.nc -d time,$idx,$idx -o /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/$d/hrefmean_${d}00f${fpad}.nc"
+> echo $cmd
+> $cmd
 > done
 
 ## Configuration
