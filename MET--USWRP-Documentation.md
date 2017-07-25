@@ -41,7 +41,8 @@
 >  cmd="/usr/local/nco/bin/ncks /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean_day/native/hrefv2mean_${d}00.nc -d time,$idx,$idx -o /d1/mccabe/METplus_out_data/uswrp/HREFv2_Mean/native/$d/hrefmean_${d}00f${fpad}.nc"
 >  echo $cmd
 >  $cmd
->done 
+>done
+
 ## Configuration
 * The configuration file used to run this example is called hrefmean-vs-mrms-qpe.conf
 * This file defines the following:
