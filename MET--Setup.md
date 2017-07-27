@@ -30,4 +30,17 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
         * **NATIONAL_BLEND_BUCKET_TEMPLATE** = {valid?fmt=%Y%m%d}/blendp_qpf_{valid?fmt=%Y%m%d%H}_A{accum?fmt=%HH}.nc
     * These are specific to each data set
 
-* **MODEL_TYPE** - Model data to evaluate. The value of this parameter determines the name of other parameters that  
+* **MODEL_TYPE** - Model data to evaluate. The value of this parameter determines the name of other parameters that are expected. For example, if MODEL_TYPE is set to NATIONAL_BLEND, NATIONAL_BLEND_FORECASTS must be set. The following parameters must be set:
+    * **(MODEL_TYPE)_INPUT_DIR** - Location of input data
+    * **(MODEL_TYPE)_NATIVE_DIR** - Location of native data (Grib2 or NetCDF)
+    * **(MODEL_TYPE)_BUCKET_DIR** - Location of data output from pcp_combine
+    * **(MODEL_TYPE)_NATIVE_DATA_TYPE** - NETCDF or GRIB
+    * **(MODEL_TYPE)_FORECASTS** - List of forecast leads that are found in the data directory
+    * **(MODEL_TYPE)_INIT_INTERVAL** - Time between init times of data files
+    * Most of these parameters will not change because they describe the data set format
+    * Set the *_INPUT_DIR to the location of the input data. If the data is already in NetCDF format, set *_NATIVE_DIR to the same directory
+
+* **FCST_VARS** - List of variables to compare. This combined with MODEL_TYPE defines the name of the variables that describe the field names of accumulations in the data.
+    * **(MODEL_TYPE)_(FCST_VAR)_(#)_NAME** - field name in data file 
+        * i.e. NATIONAL_BLEND_APCP_06_NAME = P06M_NONE is the name of the 6 hour accumulation of APCP data from the NATIONAL_BLEND mode 
+    * **(MODEL_TYPE)_(FCST_VAR)_(#)_THRESH** - defines thresholds 
