@@ -1,4 +1,5 @@
 # Checkout MET+ Source Code
+Go to the directory you want to checkout the MET+ files and run git clone.
 > git clone https://github.com/NCAR/METplus
 
 # Configuration
