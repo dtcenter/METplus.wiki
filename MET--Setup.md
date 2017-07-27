@@ -31,12 +31,12 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * These are specific to each data set
 
 * **MODEL_TYPE** - Model data to evaluate. The value of this parameter determines the name of other parameters that are expected. For example, if MODEL_TYPE is set to NATIONAL_BLEND, NATIONAL_BLEND_FORECASTS must be set. The following parameters must be set:
-    * **(MODEL_TYPE)_INPUT_DIR** - Location of input data
-    * **(MODEL_TYPE)_NATIVE_DIR** - Location of native data (Grib2 or NetCDF)
-    * **(MODEL_TYPE)_BUCKET_DIR** - Location of data output from pcp_combine
-    * **(MODEL_TYPE)_NATIVE_DATA_TYPE** - NETCDF or GRIB
-    * **(MODEL_TYPE)_FORECASTS** - List of forecast leads that are found in the data directory
-    * **(MODEL_TYPE)_INIT_INTERVAL** - Time between init times of data files
+    * **\(MODEL_TYPE\)_INPUT_DIR** - Location of input data
+    * **\(MODEL_TYPE\)_NATIVE_DIR** - Location of native data (Grib2 or NetCDF)
+    * **\(MODEL_TYPE\)_BUCKET_DIR** - Location of data output from pcp_combine
+    * **\(MODEL_TYPE\)_NATIVE_DATA_TYPE** - NETCDF or GRIB
+    * **\(MODEL_TYPE\)_FORECASTS** - List of forecast leads that are found in the data directory
+    * **\(MODEL_TYPE\)_INIT_INTERVAL** - Time between init times of data files
     * Most of these parameters will not change because they describe the data set format
     * Set the *_INPUT_DIR to the location of the input data. If the data is already in NetCDF format, set *_NATIVE_DIR to the same directory
 
