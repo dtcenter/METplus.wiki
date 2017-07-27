@@ -41,6 +41,6 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * Set the *_INPUT_DIR to the location of the input data. If the data is already in NetCDF format, set *_NATIVE_DIR to the same directory
 
 * **FCST_VARS** - List of variables to compare. This combined with MODEL_TYPE defines the name of the variables that describe the field names of accumulations in the data.
-    * **(MODEL_TYPE)_(FCST_VAR)_(#)_NAME** - field name in data file 
+    * **\(MODEL_TYPE\)_\(FCST_VAR\)_\(#\)_NAME** - field name in data file 
         * i.e. NATIONAL_BLEND_APCP_06_NAME = P06M_NONE is the name of the 6 hour accumulation of APCP data from the NATIONAL_BLEND mode 
-    * **(MODEL_TYPE)_(FCST_VAR)_(#)_THRESH** - defines thresholds 
+    * **\(MODEL_TYPE\)_\(FCST_VAR\)_\(#\)_THRESH** - defines thresholds 
