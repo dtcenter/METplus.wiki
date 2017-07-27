@@ -17,7 +17,6 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
 
 * **Non-MET executables**
     * Locations of applications that are used by MET+ but not included in the MET source code
-    * If using Gempak data, install GempakToCF and set the path to the executables in **GEMPAKTOCF_BIN**
     * **WGRIB2**
     * **RM_EXE**
     * **CUT_EXE**
@@ -26,6 +25,7 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **CONVERT_EXE**
     * **NCDUMP_EXE**
     * **EGREP_EXE**
+    * If using Gempak data, install GempakToCF and set the path to the executables in **GEMPAKTOCF_BIN**
 
 * **File Templates** - Expected naming format for files
     * Model inputs must include the following templates:
