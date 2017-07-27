@@ -27,6 +27,8 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **EGREP_EXE**
     * If using Gempak data, install GempakToCF and set the path to the executables in **GEMPAKTOCF_BIN**
 
+**NOTE: Most of the following parameters will not change because they describe the data set format. You will need to set the INPUT directories to point to the location of the input data**
+
 * **File Templates** - Expected naming format for files
     * Model inputs must include the following templates:
         * Input - Template for Gempak data. If reading NetCDF data, set this to the same value as Native
@@ -45,7 +47,6 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **\(MODEL_TYPE\)_NATIVE_DATA_TYPE** - NETCDF or GRIB
     * **\(MODEL_TYPE\)_FORECASTS** - List of forecast leads that are found in the data directory
     * **\(MODEL_TYPE\)_INIT_INTERVAL** - Time between init times of data files
-    * Most of these parameters will not change because they describe the data set format
     * Set the *_INPUT_DIR to the location of the input data. If the data is already in NetCDF format, set *_NATIVE_DIR to the same directory
     * So far the following model types have been implemented: PHPT, HREF_MEAN, NATIONAL_BLEND
 
