@@ -12,13 +12,20 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **MET_BUILD_BASE** - Location of MET source code
     * **MET_BASE** - 
     * **MET_BIN** - Location of MET applications
-    * **PROJ_DIR** - Location of input data
+    * **PROJ_DIR** - Location of input data and project files
     * **CONFIG_DIR** - Location of configuration files for MET
 
 * **Non-MET executables**
     * Locations of applications that are used by MET+ but not included in the MET source code
-    * These include wgrib2, rm, cut, tr, ncap2, convert, ncdump, and egrep
     * If using Gempak data, install GempakToCF and set the path to the executables in **GEMPAKTOCF_BIN**
+    * **WGRIB2**
+    * **RM_EXE**
+    * **CUT_EXE**
+    * **TR_EXE**
+    * **NCAP2_EXE**
+    * **CONVERT_EXE**
+    * **NCDUMP_EXE**
+    * **EGREP_EXE**
 
 * **File Templates** - Expected naming format for files
     * Model inputs must include the following templates:
@@ -40,8 +47,12 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **\(MODEL_TYPE\)_INIT_INTERVAL** - Time between init times of data files
     * Most of these parameters will not change because they describe the data set format
     * Set the *_INPUT_DIR to the location of the input data. If the data is already in NetCDF format, set *_NATIVE_DIR to the same directory
+    * So far the following model types have been implemented: PHPT, HREF_MEAN, NATIONAL_BLEND
 
 * **FCST_VARS** - List of variables to compare. This combined with MODEL_TYPE defines the name of the variables that describe the field names of accumulations in the data.
     * **\(MODEL_TYPE\)_\(FCST_VAR\)_\(#\)_NAME** - field name in data file 
         * i.e. NATIONAL_BLEND_APCP_06_NAME = P06M_NONE is the name of the 6 hour accumulation of APCP data from the NATIONAL_BLEND mode 
-    * **\(MODEL_TYPE\)_\(FCST_VAR\)_\(#\)_THRESH** - defines thresholds 
+    * **\(MODEL_TYPE\)_\(FCST_VAR\)_\(#\)_THRESH** - defines thresholds
+
+* **\(FCST_VAR\)_OBTYPE** - Observation type to compare to the model, i.e. APCP_OBTYPE
+    * So far the following observation types have been implemented: STAGE4_GRIB, STAGE4_GEMPAK, QPE, WPCSNOW, MRMS_QPE
