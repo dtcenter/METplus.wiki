@@ -12,6 +12,7 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **MET_BASE** - ?
     * **MET_BIN** - Location of MET applications
     * **PROJ_DIR** - Location of input data and project files
+        * The input directories for various data sets are set in this configuration file relative to PROJ_DIR. Be sure to check the name of these directories and put the corresponding input data there.
     * **CONFIG_DIR** - Location of configuration files for MET
 
 * **Non-MET executables**
