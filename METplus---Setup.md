@@ -89,3 +89,5 @@ To run MET+, simply call the python script /d1/mccabe/METplus/ush/run_example_us
         * i.e. APCP_OBTYPE=MRMS_QPE
      * **VERIFICATION_GRID** : This defines a file that contains grid information for analysis
         * i.e. VERIFICATION_GRID={CONFIG_DIR}/mask/CONUS_HRRRTLE.nc
+* Pass in the customized .conf file using the --config command line argument.
+> /d1/mccabe/METplus/ush/run_example_uswrp.py --config /d1/mccabe/METplus/parm/myconfig.conf
