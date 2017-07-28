@@ -68,3 +68,23 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
 # Running
 To run MET+, simply call the python script /d1/mccabe/METplus/ush/run_example_uswrp.py (NAME WILL CHANGE!)
 > /d1/mccabe/METplus/ush/run_example_uswrp.py
+MET+ will automatically read the configurations in metplus.conf. It is recommended that you create another .conf file that follows the same format and only include parameters that are specific to the use case you are running. Some of the likely candidates are:
+    * **START_TIME** : In YYYYMMDDHH format, this defines the first init time that will be processed by MET+
+        * i.e. START_TIME=2017062118
+    * **END_TIME** : In YYYYMMDDHH format, this defines the last init time that will be processed by MET+
+        * i.e. END_TIME=2017062606
+    * **TIME_INTERVAL** : In hours, this defines the amount of time to step through between the start and end times.
+        * i.e. TIME_INTERVAL=12
+    * **LEAD_SEQ** : This defines a list of forecast lead times to evaluate.
+        * i.e. LEAD_SEQ=6
+    * **MODEL_TYPE** : This defines the model data to evaluate. The value set here determines the names of the other parameters to set.
+        * i.e. MODEL_TYPE=HREF_MEAN
+    * **FCST_VARS** : This defines a list of variables to compare. This example only compares one variable.
+        * i.e. FCST_VARS=APCP
+        * Each value specified in this list must have a set of corresponding parameters including the same name.
+        * For example, a configuration with 'APCP' in this list must have a parameter named APCP_OBTYPE, APCP_ACCUM, etc.
+        * Many of these parameters will be defined in metplus.conf
+     * **APCP_OBTYPE** : This defines the observation data to evaluate for a given forecast var.
+        * i.e. APCP_OBTYPE=MRMS_QPE
+     * **VERIFICATION_GRID** : This defines a file that contains grid information for analysis
+        * i.e. VERIFICATION_GRID={CONFIG_DIR}/mask/CONUS_HRRRTLE.nc
