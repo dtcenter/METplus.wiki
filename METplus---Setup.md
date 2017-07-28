@@ -13,6 +13,8 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
     * **MET_BIN** - Location of MET applications
     * **PROJ_DIR** - Location of input data and project files
         * The input directories for various data sets are set in this configuration file relative to PROJ_DIR. Be sure to check the name of these directories and put the corresponding input data there.
+        * i.e. HREF_MEAN_INPUT_DIR = {PROJ_DIR}/HREFv2_Mean
+        * Data that must be pre-processed before running MET+ (i.e. dividing files by forecast leads) will likely be put in OUTPUT_BASE to distinguish it from the raw input data. It is good practice to leave any untouched input files in PROJ_DIR to make sure they are preserved.
     * **CONFIG_DIR** - Location of configuration files for MET
 
 * **Non-MET executables**
