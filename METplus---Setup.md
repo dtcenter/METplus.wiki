@@ -69,7 +69,7 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
 To run MET+, simply call the python script /d1/mccabe/METplus/ush/run_example_uswrp.py (NAME WILL CHANGE!)
 > /d1/mccabe/METplus/ush/run_example_uswrp.py
 
-MET+ will automatically read the configurations in metplus.conf. It is recommended that you create another .conf file that follows the same format and only include parameters that are specific to the use case you are running. Some of the likely candidates are:
+* MET+ will automatically read the configurations in metplus.conf. It is recommended that you create another .conf file that follows the same format and only include parameters that are specific to the use case you are running. Some of the likely candidates are:
     * **START_TIME** : In YYYYMMDDHH format, this defines the first init time that will be processed by MET+
         * i.e. START_TIME=2017062118
     * **END_TIME** : In YYYYMMDDHH format, this defines the last init time that will be processed by MET+
