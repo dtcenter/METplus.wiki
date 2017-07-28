@@ -59,3 +59,12 @@ Modify parm/metplus.conf to set parameters specific to the user machine that wil
 
 * **\(FCST_VAR\)_OBTYPE** - Observation type to compare to the model, i.e. APCP_OBTYPE
     * So far the following observation types have been implemented: STAGE4_GRIB, STAGE4_GEMPAK, QPE, WPCSNOW, MRMS_QPE
+
+# Stage the Data
+* Put the input data files in the directories corresponding to the *_INPUT_DIR parameters.
+* Some data files may contain multiple forecast leads and will need to be divided using ncks (NCO utility).
+    * ADD EXAMPLE INSTRUCTIONS TO CONVERT GEMPAK TO NETCDF AND DIVIDE FILES BY FORECAST?
+
+# Running
+To run MET+, simply call the python script /d1/mccabe/METplus/ush/run_example_uswrp.py (NAME WILL CHANGE!)
+> /d1/mccabe/METplus/ush/run_example_uswrp.py
