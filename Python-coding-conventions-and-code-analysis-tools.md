@@ -53,4 +53,4 @@ Python code analysis tools
 
  **figleaf**
 
-    * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
+    *http://darcs.idyll.org/~t/projects/figleaf/doc/
