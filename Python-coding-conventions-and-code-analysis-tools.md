@@ -47,11 +47,10 @@ Python code analysis tools
   * [https://pypi.python.org/pypi/vulture](https://pypi.python.org/pypi/vulture)
 
 ### Dynamic (run-time):
+* cpde-coverage analysis
 
 * useful when running unit tests to determine whether tests are executing all possible branches, loops, etc.
 
  **figleaf**
-
-    * code-coverage analysis
 
     * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
