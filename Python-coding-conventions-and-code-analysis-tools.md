@@ -50,8 +50,8 @@ Python code analysis tools
 
 * useful when running unit tests to determine whether tests are executing all possible branches, loops, etc.
 
-    **figleaf**
+ **figleaf**
 
-       * code-coverage analysis
+    * code-coverage analysis
 
-       * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
+    *  [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
