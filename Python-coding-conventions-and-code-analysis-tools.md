@@ -25,6 +25,8 @@ pyflakes
 
   * flake8 is wrapper to pyflakes, performs PEP-8 style checking in addition to error checking
 
+      * http://flake8.pycqa.org/en/latest/index.html#quickstart
+
 vulture
 
   * checks for unused imports, variables, methods, classed
