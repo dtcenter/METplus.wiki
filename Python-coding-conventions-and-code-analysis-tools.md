@@ -50,3 +50,5 @@ Python code analysis tools
 **figleaf**
 
    * code-coverage analysis
+
+   * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
