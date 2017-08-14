@@ -9,25 +9,29 @@ Python code analysis tools
 * currently installed in virtual environment on 'eyewall'
 
 ### Static:
-pylint
+**pylint**
 
   * _pip install pylint_ or _conda install pylint_
 
   * checks for "code smell"
 
-pyflakes
+**pyflakes**
 
   * _pip install pyflakes_ or _conda install pyflakes_ 
+
+  * parses code rather than importing code, therefore OK to use on modules with side-effects
 
   * checks for "code smell" 
 
   * faster than pylint
 
-  * flake8 is wrapper to pyflakes, performs PEP-8 style checking in addition to error checking
+  * https://pypi.python.org/pypi/pyflakes
+
+  * **flake8** is wrapper to pyflakes, performs PEP-8 style checking in addition to error checking
 
       * http://flake8.pycqa.org/en/latest/index.html#quickstart
 
-vulture
+**vulture**
 
   * checks for unused imports, variables, methods, classed
 
