@@ -4,7 +4,7 @@
 
 Checking for PEP-8 style:
 
- *_ pep8 <source-code-to-analyze>_
+ *_pep8 source-code-to-analyze
 
 Python code analysis tools
 
@@ -17,7 +17,7 @@ Python code analysis tools
 
   * checks for "code smell"
 
-  * _pylint pep8 <code-to-analyze>_ will check for errors as well as PEP-8 style code 
+  * _pylint pep8 code-to-analyze_ will check for errors as well as PEP-8 style code 
 
 **pyflakes**
 
