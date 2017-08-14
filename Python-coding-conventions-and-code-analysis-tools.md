@@ -48,7 +48,7 @@ Python code analysis tools
 
 ### Dynamic (run-time):
 
-useful when running unit tests to determine whether tests are executing all possible branches, loops, etc.
+* useful when running unit tests to determine whether tests are executing all possible branches, loops, etc.
 
 **figleaf**
 
