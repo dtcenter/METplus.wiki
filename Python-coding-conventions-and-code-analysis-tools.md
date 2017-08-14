@@ -4,7 +4,7 @@
 
 Checking for PEP-8 style:
 
- *_pep8 source-code-to-analyze_
+ *run command: _pep8 source-code-to-analyze_
 
 Python code analysis tools
 
