@@ -15,7 +15,7 @@ Python code analysis tools
 
   * _pip install pylint_ or _conda install pylint_
 
-  * checks for "code smell"
+  * checks for code errors
 
   * _pylint pep8 code-to-analyze_ will check for errors as well as PEP-8 style code 
 
@@ -25,19 +25,23 @@ Python code analysis tools
 
   * parses code rather than importing code, therefore OK to use on modules with side-effects
 
-  * checks for "code smell" 
+  * checks for code errors
 
   * faster than pylint
 
-  * https://pypi.python.org/pypi/pyflakes
+  * [https://pypi.python.org/pypi/pyflakes](https://pypi.python.org/pypi/pyflakes)
 
   * **flake8** is wrapper to pyflakes, performs PEP-8 style checking in addition to error checking
 
-      * http://flake8.pycqa.org/en/latest/index.html#quickstart
+      * [http://flake8.pycqa.org/en/latest/index.html#quickstart](http://flake8.pycqa.org/en/latest/index.html#quickstart)
 
 **vulture**
 
-  * checks for unused imports, variables, methods, classed
+  * checks for unused imports, variables, methods, classed ie "dead code"
+
+  * _pip install vulture_ or _conda install vulture_
+
+  * https://pypi.python.org/pypi/vulture
 
 ### Dynamic (run-time):
 
