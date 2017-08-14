@@ -44,5 +44,6 @@ Python code analysis tools
   * https://pypi.python.org/pypi/vulture
 
 ### Dynamic (run-time):
+**figleaf**
 
-* figleaf
+   * code-coverage analysis
