@@ -11,17 +11,23 @@ Python code analysis tools
 ### Static:
 pylint
 
-  -checks for "code smell"
+  * _pip install pylint_ or _conda install pylint_
+
+  * checks for "code smell"
 
 pyflakes
 
-  * -checks for "code smell" 
+  * _pip install pyflakes_ or _conda install pyflakes_ 
 
-  * -faster than pylint
+  * checks for "code smell" 
+
+  * faster than pylint
+
+  * flake8 is wrapper to pyflakes, performs PEP-8 style checking in addition to error checking
 
 vulture
 
-  * -checks for unused imports, variables, methods, classed
+  * checks for unused imports, variables, methods, classed
 
 ### Dynamic (run-time):
 
