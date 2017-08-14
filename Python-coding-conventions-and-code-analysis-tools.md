@@ -16,6 +16,8 @@ Python code analysis tools
   * _pip install pylint_ or _conda install pylint_
 
   * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
+
+  * [http://darcs.idyll.org/~t/projects/figleaf/doc/](http://darcs.idyll.org/~t/projects/figleaf/doc/)
   * checks for code errors
 
   * _pylint pep8 code-to-analyze_ will check for errors as well as PEP-8 style code 
