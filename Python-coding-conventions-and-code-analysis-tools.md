@@ -11,19 +11,18 @@ Python code analysis tools
 ### Static:
 pylint
 
--checks for "code smell"
+  -checks for "code smell"
 
 pyflakes
 
--checks for "code smell" 
+  * -checks for "code smell" 
 
--faster than pylint
+  * -faster than pylint
 
 vulture
 
--checks for unused imports, variables, methods, classed
+  * -checks for unused imports, variables, methods, classed
 
 ### Dynamic (run-time):
 
-figleaf
--
+* figleaf
