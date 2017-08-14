@@ -2,7 +2,9 @@
 
 [PEP-8 ](https://www.python.org/dev/peps/pep-0008/) Style Guide
 
+Checking for PEP-8 style:
 
+ *_ pep8 <source-code-to-analyze>_
 
 Python code analysis tools
 
