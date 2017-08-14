@@ -44,7 +44,7 @@ Python code analysis tools
 
   * _pip install vulture_ or _conda install vulture_
 
-  * https://pypi.python.org/pypi/vulture
+  * [https://pypi.python.org/pypi/vulture](https://pypi.python.org/pypi/vulture)
 
 ### Dynamic (run-time):
 
