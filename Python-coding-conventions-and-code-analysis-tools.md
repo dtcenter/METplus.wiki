@@ -15,6 +15,8 @@ Python code analysis tools
 
   * checks for "code smell"
 
+  * _pylint pep8 <code-to-analyze>_ will check for errors as well as PEP-8 style code 
+
 **pyflakes**
 
   * _pip install pyflakes_ or _conda install pyflakes_ 
