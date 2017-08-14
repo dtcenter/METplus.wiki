@@ -47,6 +47,9 @@ Python code analysis tools
   * https://pypi.python.org/pypi/vulture
 
 ### Dynamic (run-time):
+
+useful when running unit tests to determine whether tests are executing all possible branches, loops, etc.
+
 **figleaf**
 
    * code-coverage analysis
