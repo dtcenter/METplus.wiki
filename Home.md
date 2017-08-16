@@ -37,7 +37,7 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 
 ## Instructions/How-To's
  [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) 
-
+* [METplus alpha- how to perform tc_stat via run_tc_stat.py](https://github.com/NCAR/METplus/wiki/Initial-How-to-for-run_tc_stat.py)
 (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
 
 
