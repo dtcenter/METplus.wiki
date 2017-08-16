@@ -31,6 +31,10 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 * http://www.dtcenter.org/HurrWRF/users/downloads/HWRF_releases/V3.7a/HWRF_v3.7a_hwrfrun.tar.gz
 
 # Documentation
+
+## Coding Conventions
+[Coding Conventions and Code Analysis Tools](https://github.com/NCAR/METplus/wiki/Python-coding-conventions-and-code-analysis-tools)
+
 ## Instructions/How-To's
 * [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
 
