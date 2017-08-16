@@ -44,8 +44,7 @@ Initial test for Alpha METplus
 * [Initial Test Documentation](https://github.com/NCAR/METplus/wiki/Documentation-for-Initial-Test)
 
 ## Design Docs
-[Original Code Layout](Original Code Layout)
-* [Initial code layout](https://github.com/NCAR/METplus/wiki/Original-Code-Layout)
+* [Original code layout](https://github.com/NCAR/METplus/wiki/Original-Code-Layout)
 
 [Python Code Layout](Python Code Layout)
 
