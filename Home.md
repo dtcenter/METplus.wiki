@@ -36,16 +36,19 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 [Python Coding Conventions and Code Analysis Tools](https://github.com/NCAR/METplus/wiki/Python-coding-conventions-and-code-analysis-tools)
 
 ## Instructions/How-To's
-* [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
+ [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) (Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
 
 
-* [Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
+ [Instructions for Initial Test (by someone other than Julie and Minna)](Documentation for Initial Test )
 
 ## Design Docs
-* [Original Code Layout](Original Code Layout)
-* [Python Code Layout](Python Code Layout)
-* [Activity Diagrams](Activity Diagrams)
-* [Sequence Diagrams](Sequence-Diagrams)
+[Original Code Layout](Original Code Layout)
+
+[Python Code Layout](Python Code Layout)
+
+[Activity Diagrams](Activity Diagrams)
+
+[Sequence Diagrams](Sequence-Diagrams)
 
 ## Notes
 [Refined requirements and tasks from Meeting with Tara on November 29, 2016](https://github.com/NCAR/METplus/wiki/Refined-requirements-and-tasks-from-Meeting-with-Tara-on-November-29,-2016)
