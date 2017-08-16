@@ -45,8 +45,7 @@ Initial test for Alpha METplus
 
 ## Design Docs
 * [Original code layout](https://github.com/NCAR/METplus/wiki/Original-Code-Layout)
-
-[Python Code Layout](Python Code Layout)
+* [Python Code Layout for Alpha version](https://github.com/NCAR/METplus/wiki/Python-Code-Layout)
 
 [Activity Diagrams](Activity Diagrams)
 
