@@ -43,8 +43,6 @@ Filtering data via MET tc_stat:
 Initial test for Alpha METplus
 * [Initial Test Documentation](https://github.com/NCAR/METplus/wiki/Documentation-for-Initial-Test)
 
- [Instructions for Initial Test](Documentation for Initial Test )
-
 ## Design Docs
 [Original Code Layout](Original Code Layout)
 
