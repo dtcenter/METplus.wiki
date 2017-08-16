@@ -36,9 +36,10 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 [Python Coding Conventions and Code Analysis Tools](https://github.com/NCAR/METplus/wiki/Python-coding-conventions-and-code-analysis-tools)
 
 ## Instructions/How-To's
- [Initial How To for run_tc_stat.py](Initial How To for run_tc_stat.py) 
+ 
+Filtering data via MET tc_stat:
 * [METplus alpha- how to perform tc_stat via run_tc_stat.py](https://github.com/NCAR/METplus/wiki/Initial-How-to-for-run_tc_stat.py)
-(Initial How-To for running run_tc_stat.py for filtering tc-pairs data)  
+
 
 
  [Instructions for Initial Test](Documentation for Initial Test )
