@@ -1,5 +1,5 @@
 ## NCEP Coding Standards
-
+[NCEP Coding Standards (PDF)](https://github.com/NCAR/METplus/blob/master/doc/NCEP_Coding_Standards.pdf)
 ## Python Coding Conventions
 
 [PEP-8 ](https://www.python.org/dev/peps/pep-0008/) Style Guide
