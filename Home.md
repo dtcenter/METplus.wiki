@@ -51,7 +51,6 @@ Initial test for Alpha METplus
 ## Notes
 * [Refined requirements and tasks from Meeting with Tara on November 29, 2016](https://github.com/NCAR/METplus/wiki/Refined-requirements-and-tasks-from-Meeting-with-Tara-on-November-29,-2016)
 * [Requirements from Meeting with Brian Colle on October 12, 2016](https://github.com/NCAR/METplus/wiki/Requirements-from-Meeting-with-Brian-Colle-on-October-12,-2016)
-[Initial Logging Design](Initial Logging Design)
 * [Initial logging](https://github.com/NCAR/METplus/wiki/Initial-Logging-Design)
 
 ## GitHub Repository 
