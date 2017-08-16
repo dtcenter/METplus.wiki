@@ -38,7 +38,7 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 ## Instructions/How-To's
  
 Filtering data via MET tc_stat:
-* [METplus alpha- how to perform tc_stat via run_tc_stat.py](https://github.com/NCAR/METplus/wiki/Initial-How-to-for-run_tc_stat.py)
+* [run_tc_stat.py](https://github.com/NCAR/METplus/wiki/Initial-How-to-for-run_tc_stat.py)
 
 
 
