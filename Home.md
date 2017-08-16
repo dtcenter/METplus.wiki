@@ -19,7 +19,7 @@
 * Accessing jupyter notebook running on 'eyewall' from your workstation, see this reference:  
 http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-notebook-running-on-remote-server  
 
-(use the cname for eyewall when creating an ssh tunnel)
+(NOTE: use the cname for eyewall when creating an ssh tunnel)
 
 * [Conda Cheetsheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf)
 
