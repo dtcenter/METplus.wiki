@@ -57,5 +57,18 @@ Python code analysis tools
 
 http://darcs.idyll.org/~t/projects/figleaf/doc/
 
+## Checking for God objects and God methods:
+
+* find . -name "*.py" -exec wc -l {} \; | sort -r
+    * for all Python source file, order by size
+    * anything over 1000 lines is worth investigating (as general rule of thumb) 
+
+* grep "^class " _mybigmodule.py_ |wc -l
+    * counts the number of classes defined in _mybigmodule.py_ 
+   
+
+* grep "\sdef " _mybigmodule.py_ |wc -l
+    * counts the number of methods defined within a class or other function (ie at some level of indentation) in
+      _mybigmodule.py_ 
 
   
