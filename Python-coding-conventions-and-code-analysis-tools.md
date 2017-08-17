@@ -64,11 +64,11 @@ http://darcs.idyll.org/~t/projects/figleaf/doc/
     * for all Python source files, order by size
     * anything over 1000 lines is worth investigating (as general rule of thumb) 
 
-* `grep "^class " _mybigmodule.py_ |wc -l`
+* `grep "^class " mybigmodule.py |wc -l`
     * counts the number of classes defined in _mybigmodule.py_ 
    
 
-* `grep "\sdef " _mybigmodule.py_ |wc -l`
+* `grep "\sdef " mybigmodule.py |wc -l`
     * counts the number of methods defined within a class or other function (ie at some level of indentation) in
       _mybigmodule.py_ 
 
