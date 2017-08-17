@@ -75,3 +75,4 @@ http://darcs.idyll.org/~t/projects/figleaf/doc/
     * try this if the above doesn't work: `grep "def " mybigmodule.py |wc -l`  
 
   
+* A high ratio of methods to classes warrants investigation (what constitutes a high ratio- 10:1, 5:1???)
