@@ -58,6 +58,7 @@ Python code analysis tools
 http://darcs.idyll.org/~t/projects/figleaf/doc/
 
 ## Checking for God objects and God methods:
+(from Chapter 4 of "How to Make Mistakes in Python", Mike Pirnat)
 
 * find . -name "*.py" -exec wc -l {} \; | sort -r
     * for all Python source files, order by size
