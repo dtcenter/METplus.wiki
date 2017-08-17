@@ -8,7 +8,7 @@
 
 Checking for PEP-8 style:
 
- *run command: _pep8 source-code-to-analyze_
+ *run command: `pep8 source-code-to-analyze`
 
 Python code analysis tools
 
@@ -17,16 +17,16 @@ Python code analysis tools
 ### Static:
 **pylint**
 
-  * _pip install pylint_ or _conda install pylint_
+  * `pip install pylint` or `conda install pylint`
 
   * [pylint.org](https://www.pylint.org/)
   * checks for code errors
 
-  * _pylint pep8 code-to-analyze_ will check for errors as well as PEP-8 style code 
+  * `pylint pep8 code-to-analyze` will check for errors as well as PEP-8 style code 
 
 **pyflakes**
 
-  * _pip install pyflakes_ or _conda install pyflakes_ 
+  * `pip install pyflakes` or `conda install pyflakes `
 
   * parses code rather than importing code, therefore OK to use on modules with side-effects
 
@@ -44,7 +44,7 @@ Python code analysis tools
 
   * checks for unused imports, variables, methods, classed ie "dead code"
 
-  * _pip install vulture_ or _conda install vulture_
+  * `pip install vulture` or `conda install vulture`
 
   * [https://pypi.python.org/pypi/vulture](https://pypi.python.org/pypi/vulture)
 
