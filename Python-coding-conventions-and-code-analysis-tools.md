@@ -72,4 +72,6 @@ http://darcs.idyll.org/~t/projects/figleaf/doc/
     * counts the number of methods defined within a class or other function (ie at some level of indentation) in
       _mybigmodule.py_ 
 
+    * try this if the above doesn't work: `grep "def " mybigmodule.py |wc -l`  
+
   
