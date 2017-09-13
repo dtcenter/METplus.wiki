@@ -1,4 +1,4 @@
-# The following code has been refactored and checked into the 'refactor' branch of NCAR/METplus:
+## The following code has been refactored and checked into the 'refactor' branch of NCAR/METplus:
 
 met_util.py
 
@@ -12,7 +12,7 @@ series_by_lead.py
 
 metplus.conf
 
-# Summary of changes:
+## Summary of changes:
 The following code has had pep8, pyflakes, and pylint run *pyflakes already checks for pep8 conformity
 
 extract_tiles.py
