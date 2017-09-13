@@ -10,6 +10,8 @@ tcmpr_plotter_wrapper.py (formerly TCMPR_plotter.py)
 
 series_by_lead.py
 
+metplus.conf
+
 # Summary of changes:
 The following code has had pep8, pyflakes, and pylint run *pyflakes already checks for pep8 conformity
 
