@@ -27,7 +27,8 @@ tc_stat_wrapper.py
 
     -formerly run_tc_stat.py, renamed to more aptly describe it's purpose
 
-    - addresses some pylint warnings
+    -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
+
 
 series_by_lead.py
 
@@ -35,7 +36,8 @@ series_by_lead.py
 
     -bugfix to GitHub Issue #3 improper implementation
 
-    -addresses some pylint warnings
+    -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
+
 
 tcmpr_plotter_wrapper.py
 
@@ -46,6 +48,9 @@ tcmpr_plotter_wrapper.py
 met_util.py
 
     -changed signatures as a result of making SeriesByLead class in series_by_lead.py
+
+    -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
+
 
 metplus.config
 
