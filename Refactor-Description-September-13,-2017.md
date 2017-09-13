@@ -21,6 +21,8 @@ extract_tiles.py
     
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
 
+    -added Doxygen documentation
+
 tc_stat_wrapper.py
 
     -now has TcStatWrapper class
@@ -29,6 +31,7 @@ tc_stat_wrapper.py
 
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
 
+    -added Doxygen documentation
 
 series_by_lead.py
 
@@ -37,6 +40,8 @@ series_by_lead.py
     -bugfix to GitHub Issue #3 improper implementation
 
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
+ 
+    -added Doxygen documentation
 
 
 tcmpr_plotter_wrapper.py
@@ -44,12 +49,16 @@ tcmpr_plotter_wrapper.py
     -now removes any empty directories that persist when input data file doesn't contain data
 
     -renamed to more aptly describe its function and to conform with naming convention
+  
+    -added Doxygen documentation
 
 met_util.py
 
     -changed signatures as a result of making SeriesByLead class in series_by_lead.py
 
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
+
+    -added Doxygen documentation
 
 
 metplus.config
