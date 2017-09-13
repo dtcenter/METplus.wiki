@@ -22,6 +22,7 @@ extract_tiles.py
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
 
 tc_stat_wrapper.py
+
     -now has TcStatWrapper class
 
     -formerly run_tc_stat.py, renamed to more aptly describe it's purpose
@@ -43,9 +44,11 @@ tcmpr_plotter_wrapper.py
     -renamed to more aptly describe its function and to conform with naming convention
 
 met_util.py
+
     -changed signatures as a result of making SeriesByLead class in series_by_lead.py
 
 metplus.config
+
     -updated configuration to support GitHub Issue #3 bug fix, now there are three values that need to be specified
      instead of one:
     
