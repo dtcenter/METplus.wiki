@@ -12,6 +12,8 @@ tcmpr_plotter_wrapper.py (formerly TCMPR_plotter.py)
 
 series_by_lead.py
 
+series_by_init.py
+
 ### NCAR/METplus/parm
 
 metplus.conf
@@ -46,6 +48,40 @@ series_by_lead.py
     -addresses (i.e. rectify or disable unwarranted warnings) some pylint warnings
  
     -added Doxygen documentation
+
+series_by_init.py
+
+    - now has SeriesByInit class
+ 
+    - minimized "god" method, created additional methods:
+
+        - build_and_run_series_request()
+ 
+            - builds up the arguments that comprise the MET series_analysis command
+
+        - create_obs_fcst_arg()
+   
+            - invoked by build_and_run_series_request()
+ 
+            - builds the -obs or the -fcst portion of the series_analysis command
+
+        - create_out_arg()
+         
+            - invoked by build_and_run_series_request()
+ 
+            - builds the -out portion of the series_analysis command
+
+            - sets the SeriesByInit instance variable of sbi_out_dir to the output directory where the series_analysis
+ 
+              results are to be saved (used later by generate_plots()).
+
+        - generate_plots()
+
+            - runs MET tool, plot_data_plane to generate the NetCDF plots
+
+            - converts the NetCDF output to PNG and Postscript
+
+    - added Doxygen documentation
 
 
 tcmpr_plotter_wrapper.py
