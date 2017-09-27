@@ -1,1 +1,0 @@
-https://wiki.ucar.edu/display/~minnawin/Refactor+of+run_tc_pairs.py+to+support+running+by+single+time
