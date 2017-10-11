@@ -52,6 +52,10 @@ in the $METplusHOME/parm/metplus_use_cases directory:
   
       the XXXX configuration file.
 
+    - cd to directory $METplusHOME/ush
+
+    - invoke master_metplus.py:  ./master_metplus.py
+
 
 
 
