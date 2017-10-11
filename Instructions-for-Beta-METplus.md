@@ -26,21 +26,31 @@ in the $METplusHOME/parm/metplus_config directory:
 
       - metplus_data.conf
 
+         - filename templates and regex for filenames
+
       - metplus_runtime.conf
 
       - metplus_system.conf
+
+         - modify the following:
+
+           - METPLUS_BASE (directory where you saved the METplus source code)
+
+           - PARM_BASE (directory where all the MET config files are located)
+   
+           - PROJ_DIR (project input data directory)
 
 in the $METplusHOME/parm/metplus_use_cases directory:
       
       - qpf directory and feature_relative directories
   
-      - add your own examples here
+      - add your own examples in this directory
 
-      - name your example directory and under that directory, you should have a configuration file
+          - name your example directory and under that directory, you should have a configuration file
    
-        with the same name as your directory: i.e. qpf/ has a corresponding qpf.conf that encompasses the
+            with the same name as your directory: i.e. qpf/ has a corresponding qpf.conf that encompasses the
       
-        configuration information necessary to run all qpf-related use cases
+            configuration information necessary to run all qpf-related use cases
 
       - examples/ directory contains the configuration files necessary for running specific qpf examples
 
