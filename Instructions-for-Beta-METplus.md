@@ -22,7 +22,7 @@ in the $METplusHOME/parm/met_config directory:
 
 in the $METplusHOME/parm/metplus_config directory:
 
-   there are three config files:
+   three config files:
 
       - metplus_data.conf
 
