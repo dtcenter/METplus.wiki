@@ -130,8 +130,7 @@ You will need to call master_met_plus.py with 2 configuration files. The first c
 Assuming MET+ is located in /d1/mccabe/METplus
 
     cd /d1/mccabe/METplus/ush
-    ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c 
-    /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
+    ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
 
 
 We are also planning on implementing functionality so that full path to the parameter files is not necessary. Currently only files in the top level of the parm directory can be specified without a full path.
