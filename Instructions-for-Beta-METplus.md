@@ -64,7 +64,7 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
     - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
   
-      the XXXX configuration file.
+      the $METplusHOME/parm/metplus_config/metplus_runtime configuration file.
 
     - cd to directory $METplusHOME/ush
 
