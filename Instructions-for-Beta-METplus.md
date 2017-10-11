@@ -16,8 +16,41 @@ Save the tar ball to your desired location on your workstation (where MET 6.0 is
 
 ## Setting up your configuration files:
 
+in the $METplusHOME/parm/met_config directory:
+
+   store all your MET config files (i.e. for series analysis, pcp_combine, grid_stat, etc.)
+
+in the $METplusHOME/parm/metplus_config directory:
+
+   there are three config files:
+      - metplus_data.conf
+
+      - metplus_runtime.conf
+
+      - metplus_system.conf
+
+in the $METplusHOME/parm/metplus_use_cases directory:
+      
+      - qpf directory and feature_relative directories
+  
+      - add your own examples here
+
+      - name your example directory and under that directory, you should have a configuration file
+   
+        with the same name as your directory: i.e. qpf/ has a corresponding qpf.conf that encompasses the
+      
+        configuration information necessary to run all qpf-related use cases
+
+      - examples/ directory contains the configuration files necessary for running specific qpf examples
+
+          -  modify the current config files and add as many of these as you need  
 
 ## Running your use case:
+
+    - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
+  
+      the XXXX configuration file.
+
 
 
 
