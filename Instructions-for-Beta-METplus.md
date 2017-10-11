@@ -30,6 +30,8 @@ in the $METplusHOME/parm/metplus_config directory:
 
       - metplus_runtime.conf
 
+          - var lists, stat lists, configurations, process list
+
       - metplus_system.conf
 
          - modify the following:
