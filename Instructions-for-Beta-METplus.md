@@ -32,6 +32,8 @@ in the $METplusHOME/parm/metplus_config directory:
 
           - var lists, stat lists, configurations, process list
 
+          - anything needed at runtime
+
       - metplus_system.conf
 
          - modify the following:
@@ -67,7 +69,6 @@ in the $METplusHOME/parm/metplus_use_cases directory:
     - cd to directory $METplusHOME/ush
 
     - invoke master_metplus.py:  ./master_metplus.py
-
 
 
 
