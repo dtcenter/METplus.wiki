@@ -48,7 +48,7 @@ in the $METplusHOME/parm/metplus_use_cases directory:
       
       - qpf directory and feature_relative directories
   
-      - add your own examples in this directory
+      - add your own examples to this directory
 
           - name your example directory and under that directory, you should have a configuration file
    
