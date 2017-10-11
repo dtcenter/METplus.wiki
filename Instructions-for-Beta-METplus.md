@@ -18,11 +18,12 @@ Save the tar ball to your desired location on your workstation (where MET 6.0 is
 
 in the $METplusHOME/parm/met_config directory:
 
-   store all your MET config files (i.e. for series analysis, pcp_combine, grid_stat, etc.)
+   - store all your MET config files (i.e. for series analysis, pcp_combine, grid_stat, etc.)
 
 in the $METplusHOME/parm/metplus_config directory:
 
    there are three config files:
+
       - metplus_data.conf
 
       - metplus_runtime.conf
