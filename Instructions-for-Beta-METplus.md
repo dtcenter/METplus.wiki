@@ -73,6 +73,65 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
 
 
+## Running QPF Examples
+You will need to modify the following parameters in these parameter files (all parameter files are relative to the parm directory):
+
+- metplus_config/metplus_system.conf
+  - METPLUS_BASE : the location where you untar MET+
+
+  - MET_BUILD_BASE : location of MET 6.0
+
+  - GEMPAKTOCF_BIN : location of GempakToCF executable. This application is not packaged with MET so it will need to be installed separately
+
+  - Also review the Non-MET executables section to ensure that all of the applications have the correct path that corresponds to your machine
 
 
+- metplus_config/metplus_runtime.conf
+  - *_INPUT_DIR : You will need to set the input directory for each model and observation type you will be running. 
+    - Currently implemented models include: HREF_MEAN, NATIONAL_BLEND, PHPT
+    - Currently implemented observations include: STAGE4_GRIB, QPE, MRMS_QPE
 
+
+- metplus_use_cases/qpf/qpf.conf
+  - PROJ_DIR : location of input data (will be renamed to INPUT_BASE)
+
+  - OUTPUT_BASE : the directory you want to output data
+
+  - PROCESS_LIST : these are the applications that will run for these use cases. All of the QPF use cases currently run PcpCombine, RegridDataPlane, and GridStat
+
+
+### For HREF Mean vs. MRMS QPE Example:
+- metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
+  - INIT_BEG, INIT_END : indicates the start and end times to run
+
+  - INIT_INC : number of seconds between run times. Currently these files come in 12 hour intervals, so this value is set to 43200
+
+  - MODEL_TYPE : set to HREF_MEAN for this example
+
+  - FCST_VARS : list of forecast variables to process
+
+  - *_OBTYPE : there should be a parameter that corresponds to each FCST_VAR set. For example, if FCST_VARS = APCP, then there should be APCP_OBTYPE set. This example has this parameter set to MRMS_QPE
+
+  - LEAD_SEQ : list of forecast leads to process
+
+  - HREF_MEAN_INPUT_DIR : The data in this example was delivered in 1 large Gempak file containing every forecast hour. Preprocessing was done to convert this file to NetCDF then broken up into 1 file per forecast hour.
+
+
+### For National Blend vs. MRMS QPE Example:
+- metplus_use_cases/qpf/examples/nationalblend-vs-mrms-qpe.conf
+  - Many of the parameters set in this file are set similarly to the previous example (HREF Mean vs. MRMS QPE). See that example for more information
+
+  - NATIONAL_BLEND_NATIVE_DIR : This needs to be set to the same location as the INPUT_DIR. This is done because the scripts currently check in the native directory to see if a NetCDF file exists. If it does not, then GempakToCF is run on the input directory to generate a NetCDF file in the native directory. This behavior will eventually be simplified so that the configuration is not as complicated.
+
+
+### Running the Use Cases:
+You will need to call master_met_plus.py with 2 configuration files. The first contains parameters specific to the use case (such as QPF). The second contains parameters specific to the evaluation that will be performed (such as HREF Mean vs. MRMS QPE). Eventually we hope to simplify this so that you can simply call the script with the 2nd configuration file and it will be smart enough to source the QPF conf file beforehand.
+
+Assuming MET+ is located in /d1/mccabe/METplus
+
+    cd /d1/mccabe/METplus/ush
+    ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c 
+    /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
+
+
+We are also planning on implementing functionality so that full path to the parameter files is not necessary. Currently only files in the top level of the parm directory can be specified without a full path.
