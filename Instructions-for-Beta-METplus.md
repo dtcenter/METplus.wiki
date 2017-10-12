@@ -1,8 +1,11 @@
 ## Pre-conditions:
 
 * MET-6.0 installed and running
+
 * Basic knowledge of MET 6.0 tools
+
 * Python 2.7
+
 
 ## Getting the source code:
 
@@ -23,6 +26,13 @@ Open up your .cshrc and do the following:
 
 * To your PATH, add {full path to METplus}/ush
 
+* Optional:
+
+  Add an environment variable, JLOGFILE and set it to wherever you wish to see JLOG files (JLOG files are
+  created by the configuration framework, if this isn't set, then output is directed to stdout).
+
+
+
 * Source your .cshrc 
 
 e.g. 
@@ -32,6 +42,10 @@ e.g.
 * setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
 
 * setenv PATH ${PATH}:/home/username/METplus/ush
+
+* optional:
+
+  setenv JLOGFILE <path/to/jlog/files>
 
 * source ~/.cshrc
 
@@ -50,6 +64,10 @@ e.g.
 * export PATH=${PATH}:/home/username/METplus/ush
 
 * export PYTHONPATH=${PYTHONPATH}:/home/username/METplus/ush:/home/username/METplus/parm
+
+* optional:
+  
+  export JLOGFILE=path/to/jlog/files
 
 
 ## Directory Structure under METplus
@@ -127,10 +145,9 @@ in the $METplusHOME/parm/metplus_use_cases directory:
     - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
   
       the $METplusHOME/parm/metplus_config/metplus_runtime configuration file.
-
-    - set up paths....
    
-    - invoke master_metplus.py:  master_metplus.py
+    - invoke master_metplus.py, followed by a list of configuration files (full file path):
+      master_metplus.py
 
 
 
@@ -194,5 +211,6 @@ Assuming MET+ is located in /d1/mccabe/METplus
     cd /d1/mccabe/METplus/ush
     ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
 
+**NOTE:**
 
 We are also planning on implementing functionality so that full path to the parameter files is not necessary. Currently only files in the top level of the parm directory can be specified without a full path.
