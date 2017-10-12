@@ -21,6 +21,8 @@ Open up your .cshrc  and add the following:
 
 To your PYTHONPATH, add: {full path to METPlus/ush}:{full path to METPlus/parm} (replacing the text in {} with the full path) To your path, add:<full path to METPlus/ush>
 
+e.g. setenv PYTHONPATH /home/user/METplus/ush:/home/user/METplus/parm:$PYTHONPATH
+
 Source your .cshrc 
 
 bash:
