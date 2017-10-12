@@ -14,41 +14,68 @@ Instructions for cloning the master branch can be found at: https://github.com/N
 You need to add the following information to your .cshrc or .bashrc files
 
 **cshrc:**
-Open up your .cshrc  and add the following:
+Open up your .cshrc and do the following:
 
-* To your path, add:<full path to METPlus/ush>
+* To your PATH, add:<full path to METPlus/ush>
+
 * To your PYTHONPATH, add: {full path to METPlus}/ush:{full path to METPlus}/parm
+
+* To your PATH, add {full path to METplus}/ush
+
 * Source your .cshrc 
 
 e.g. 
+
 * set path = (...other path entries... /home/username/METplus/ush .)
+
 * setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
+
+* setenv PATH ${PATH}:/home/username/METplus/ush
+
 * source ~/.cshrc
 
 **bash:**
+
 Open up your .bashrc and add the following:
 
-* To your path, add:<full path to METPlus/ush>
-* to the export PYTHONPATH:
-* **Minna, Jim or George - can you fill this in?**
+* To your PATH, add:<full path to METPlus/ush> to the export PATH line
+
+* To your PYTHONPATH, add <full path to METPlus/ush>:<full path to METplus/parm> to the export PYTHONPATH line
+
+* source ~/.bashrc
 
 e.g. 
-* set path = (...other path entries... /home/username/METplus/ush .)
-* export PYTHONPATH **Minna, Jim or George - can you fill this in?**
+
+* export PATH=${PATH}:/home/username/METplus/ush
+
+* export PYTHONPATH=${PYTHONPATH}:/home/username/METplus/ush:/home/username/METplus/parm
+
 
 ## Directory Structure under METplus
+
 * doc/ - Doxygen documentation
+
 * internal_tests/ - developer tests
+
 * parm/ - where configs live
+
 * README.md - general README
+
 * sorc/ - executables
+
 * ush/ - python scripts
 
 ## Setting up your configuration files:
 
 in the $METplusHOME/parm/met_config directory:
 
-   - store all your MET config files (i.e. for series analysis, pcp_combine, grid_stat, etc.)
+   - store all your MET config files:
+
+     - TCPairsETCConfig (for MET tc_pairs)
+ 
+     - SeriesAnalysisConfig_by_init (for MET series_analysis)
+
+     - SeriesAnalysisConfig_by_lead (for MET series_analysis)
 
 in the $METplusHOME/parm/metplus_config directory:
 
@@ -62,7 +89,7 @@ in the $METplusHOME/parm/metplus_config directory:
 
           - var lists, stat lists, configurations, process list
 
-          - anything needed at runtime
+          - anything else needed at runtime
 
       - metplus_system.conf
 
@@ -78,7 +105,7 @@ in the $METplusHOME/parm/metplus_use_cases directory:
       
       - currently there is a qpf directory and feature_relative directory
   
-      - add your own examples to this directory
+      - this is where you can add your own examples
 
           - name your example directory and under that directory, you should have a configuration file
    
