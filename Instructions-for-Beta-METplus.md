@@ -81,6 +81,9 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
           -  modify the current config files and add as many of these as you need  
 
+## Use Case Description
+... Tara to add on separate pages and link in here
+
 ## Running your use case:
 
     - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
