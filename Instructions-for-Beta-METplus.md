@@ -41,7 +41,7 @@ e.g.
 
 * setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
 
-* setenv PATH ${PATH}:/home/username/METplus/ush
+* setenv PATH /home/username/METplus/ush:$PATH
 
 * optional:
 
@@ -61,13 +61,13 @@ Open up your .bashrc and do the following:
 
 e.g. 
 
-* export PATH=${PATH}:/home/username/METplus/ush
+* export PATH="/home/username/METplus/ush:$PATH"
 
-* export PYTHONPATH=${PYTHONPATH}:/home/username/METplus/ush:/home/username/METplus/parm
+* export PYTHONPATH="/home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH"
 
 * optional:
   
-  export JLOGFILE=path/to/jlog/files
+  export JLOGFILE="path/to/jlog/files"
 
 
 ## Directory Structure under METplus
@@ -144,7 +144,15 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
     - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
   
-      the $METplusHOME/parm/metplus_config/metplus_runtime configuration file.
+      the $METplusHOME/parm/metplus_config/metplus_runtime configuration file and can be over-ridden in
+      the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf and/or
+      $METplusHome/parm/metplus_use_cases/<use_case>/examples/<example_1>.conf
+
+      - i.e. $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_DIR=/d1/workspace/out
+        but for use case feature_relative, this may need to be set to OUTPUT_DIR=/d1/feature_relative_workspace/out and can be set in the $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf file.  
+
+       Alternatively, all the feature_relative examples can use the OUTPUT_DIR=/d1/workspace/out set in the
+       $METplusHOME/parm/metplus_config/metplus_runtime, but example1 requires the output files to be stored elsewhere.  You can set the OUTPUT_DIR=/d1/someother_workspace/ in $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf
    
     - invoke master_metplus.py, followed by a list of configuration files (full file path):
       master_metplus.py
@@ -210,6 +218,8 @@ Assuming MET+ is located in /d1/mccabe/METplus
 
     cd /d1/mccabe/METplus/ush
     ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
+
+### Running Feature Relative Use Cases:
 
 **NOTE:**
 
