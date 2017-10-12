@@ -143,19 +143,28 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 ## Running your use case:
 
     - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
-  
       the $METplusHOME/parm/metplus_config/metplus_runtime configuration file and can be over-ridden in
       the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf and/or
       $METplusHome/parm/metplus_use_cases/<use_case>/examples/<example_1>.conf
 
-      - i.e. $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_DIR=/d1/workspace/out
-        but for use case feature_relative, this may need to be set to OUTPUT_DIR=/d1/feature_relative_workspace/out and can be set in the $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf file.  
+      - Example 1: $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_DIR=/d1/workspace/out
+        but for the feature_relative use case, output should go in a separate directory.  Set 
+        OUTPUT_DIR=/d1/feature_relative_workspace/out 
+        in $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf file.  
 
-       Alternatively, all the feature_relative examples can use the OUTPUT_DIR=/d1/workspace/out set in the
-       $METplusHOME/parm/metplus_config/metplus_runtime, but example1 requires the output files to be stored elsewhere.  You can set the OUTPUT_DIR=/d1/someother_workspace/ in $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf
+      - Example 2: all the feature_relative examples can use the OUTPUT_DIR=/d1/workspace/out set in the
+       $METplusHOME/parm/metplus_config/metplus_runtime, but one feature relative example requires the output 
+       files to be stored elsewhere.  You can set the OUTPUT_DIR=/d1/someother_workspace/ in 
+       $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf.  Now only the output from 
+       that example will go to /d1/someother_workspace while the output from the other examples will be saved to
+       /d1/workspace/out
    
     - invoke master_metplus.py, followed by a list of configuration files (full file path):
-      master_metplus.py
+      master_metplus.py -c $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf \
+                        -c $METplusHOME/parm/metplus_use_cases/feature_relative/examples/fr_example1.conf
+
+      the feature_relative.conf file contains any information that is specific to all the feature_relative
+      examples, and the fr_example1.conf contains information specific to that example.
 
 
 
