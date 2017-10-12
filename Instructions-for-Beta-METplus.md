@@ -16,25 +16,25 @@ You need to add the following information to your .cshrc or .bashrc files
 **cshrc:**
 Open up your .cshrc  and add the following:
 
-To your path, add:<full path to METPlus/ush>
-To your PYTHONPATH, add: {full path to METPlus}/ush:{full path to METPlus}/parm
-Source your .cshrc 
+* To your path, add:<full path to METPlus/ush>
+* To your PYTHONPATH, add: {full path to METPlus}/ush:{full path to METPlus}/parm
+* Source your .cshrc 
 
 e.g. 
-set path = (...other path entries... /home/username/METplus/ush .)
-setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
-source ~/.cshrc
+* set path = (...other path entries... /home/username/METplus/ush .)
+* setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
+* source ~/.cshrc
 
 **bash:**
 Open up your .bashrc and add the following:
 
-To your path, add:<full path to METPlus/ush>
-to the export PYTHONPATH:
-**Minna, Jim or George - can you fill this in?**
+* To your path, add:<full path to METPlus/ush>
+* to the export PYTHONPATH:
+* **Minna, Jim or George - can you fill this in?**
 
 e.g. 
-set path = (...other path entries... /home/username/METplus/ush .)
-export PYTHONPATH **Minna, Jim or George - can you fill this in?**
+* set path = (...other path entries... /home/username/METplus/ush .)
+* export PYTHONPATH **Minna, Jim or George - can you fill this in?**
 
 ## Directory Structure under METplus
 * doc/ - Doxygen documentation
