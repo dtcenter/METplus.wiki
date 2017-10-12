@@ -114,7 +114,8 @@ in the $METplusHOME/parm/metplus_use_cases directory:
       
             configuration information necessary to run all qpf-related use cases
 
-      - examples/ directory contains the configuration files necessary for running specific qpf or feature_relative examples
+      - examples/ directory contains the configuration files necessary for running specific qpf
+        or feature_relative examples
 
           -  modify the current config files and add as many of these as you need  
 
