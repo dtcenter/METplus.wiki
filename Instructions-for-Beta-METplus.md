@@ -1,14 +1,12 @@
 ## Pre-conditions:
 
-MET-6.0 installed and running
-
-Basic knowledge of MET 6.0 tools
-
-Python 2.7
+* MET-6.0 installed and running
+* Basic knowledge of MET 6.0 tools
+* Python 2.7
 
 ## Getting the source code:
 
-Retrieve the source code from the GitHub repository: https://github.com/NCAR/METplus
+Retrieve the source code by "cloning" from the GitHub repository: https://github.com/NCAR/METplus
 Instructions for cloning the master branch can be found at: https://github.com/NCAR/METplus/wiki/GitHub-Repo-Information
 
 ## Setting up your environment:
@@ -16,18 +14,27 @@ Instructions for cloning the master branch can be found at: https://github.com/N
 You need to add the following information to your .cshrc or .bashrc files
 
 cshrc:
-
 Open up your .cshrc  and add the following:
 
-To your PYTHONPATH, add: {full path to METPlus/ush}:{full path to METPlus/parm} (replacing the text in {} with the full path) To your path, add:<full path to METPlus/ush>
-
-e.g. setenv PYTHONPATH /home/user/METplus/ush:/home/user/METplus/parm:$PYTHONPATH
-
+To your path, add:<full path to METPlus/ush>
+To your PYTHONPATH, add: {full path to METPlus}/ush:{full path to METPlus}/parm
 Source your .cshrc 
 
-bash:
+e.g. 
+set path = (...other path entries... /home/username/METplus/ush .)
+setenv PYTHONPATH /home/username/METplus/ush:/home/username/METplus/parm:$PYTHONPATH
+source ~/.cshrc
 
-Open up your .bashrc and add the following to the export PYTHONPATH:
+bash:
+Open up your .bashrc and add the following:
+
+To your path, add:<full path to METPlus/ush>
+to the export PYTHONPATH:
+**Minna, Jim or George - can you fill this in?**
+
+e.g. 
+set path = (...other path entries... /home/username/METplus/ush .)
+export PYTHONPATH **Minna, Jim or George - can you fill this in?**
 
 ## Directory Structure under METplus
 * doc/ - Doxygen documentation
@@ -69,7 +76,7 @@ in the $METplusHOME/parm/metplus_config directory:
 
 in the $METplusHOME/parm/metplus_use_cases directory:
       
-      - qpf directory and feature_relative directories
+      - currently there is a qpf directory and feature_relative directory
   
       - add your own examples to this directory
 
