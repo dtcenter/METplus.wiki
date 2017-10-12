@@ -137,24 +137,20 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
           -  modify the current config files and add as many of these as you need  
 
-## Use Case Description
-... Tara to add on separate pages and link in here
+Over-riding configuration settings:
 
-## Running your use case:
-
-    - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
-      the $METplusHOME/parm/metplus_config/metplus_runtime configuration file and can be over-ridden in
-      the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf and/or
+      The values in the metplus_system.conf, metplus_data.conf, and metplus_runtime.conf configuration files can 
+      be over-ridden in the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf and/or
       $METplusHome/parm/metplus_use_cases/<use_case>/examples/<example_1>.conf
 
-      - Example 1: $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_DIR=/d1/workspace/out
+      - Example 1: $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_BASE=/d1/workspace/out
         but for the feature_relative use case, output should go in a separate directory.  Set 
-        OUTPUT_DIR=/d1/feature_relative_workspace/out 
+        OUTPUT_BASE=/d1/feature_relative_workspace/out 
         in $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf file.  
 
-      - Example 2: all the feature_relative examples can use the OUTPUT_DIR=/d1/workspace/out set in the
+      - Example 2: all the feature_relative examples can use the OUTPUT_BASE=/d1/workspace/out set in the
        $METplusHOME/parm/metplus_config/metplus_runtime, but one feature relative example requires the output 
-       files to be stored elsewhere.  You can set the OUTPUT_DIR=/d1/someother_workspace/ in 
+       files to be stored elsewhere.  You can set the OUTPUT_BASE=/d1/someother_workspace/ in 
        $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf.  Now only the output from 
        that example will go to /d1/someother_workspace while the output from the other examples will be saved to
        /d1/workspace/out
@@ -169,6 +165,14 @@ in the $METplusHOME/parm/metplus_use_cases directory:
 
 
 
+## Use Case Description
+... Tara to add on separate pages and link in here
+
+## Running your use case:
+
+    - Running is done by listing the modules needed for your particular use case in the PROCESS_LIST parameter of
+      the $METplusHOME/parm/metplus_config/metplus_runtime configuration file.  
+      
 ## Running QPF Examples
 You will need to modify the following parameters in these parameter files (all parameter files are relative to the parm directory):
 
@@ -220,7 +224,7 @@ You will need to modify the following parameters in these parameter files (all p
   - NATIONAL_BLEND_NATIVE_DIR : This needs to be set to the same location as the INPUT_DIR. This is done because the scripts currently check in the native directory to see if a NetCDF file exists. If it does not, then GempakToCF is run on the input directory to generate a NetCDF file in the native directory. This behavior will eventually be simplified so that the configuration is not as complicated.
 
 
-### Running the Use Cases:
+### Running the QPF Use Cases:
 You will need to call master_met_plus.py with 2 configuration files. The first contains parameters specific to the use case (such as QPF). The second contains parameters specific to the evaluation that will be performed (such as HREF Mean vs. MRMS QPE). Eventually we hope to simplify this so that you can simply call the script with the 2nd configuration file and it will be smart enough to source the QPF conf file beforehand.
 
 Assuming MET+ is located in /d1/mccabe/METplus
