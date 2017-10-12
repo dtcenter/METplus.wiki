@@ -14,6 +14,7 @@ Instructions for cloning the master branch can be found at: https://github.com/N
 You need to add the following information to your .cshrc or .bashrc files
 
 **cshrc:**
+
 Open up your .cshrc and do the following:
 
 * To your PATH, add:<full path to METPlus/ush>
@@ -36,7 +37,7 @@ e.g.
 
 **bash:**
 
-Open up your .bashrc and add the following:
+Open up your .bashrc and do the following:
 
 * To your PATH, add:<full path to METPlus/ush> to the export PATH line
 
@@ -113,7 +114,7 @@ in the $METplusHOME/parm/metplus_use_cases directory:
       
             configuration information necessary to run all qpf-related use cases
 
-      - examples/ directory contains the configuration files necessary for running specific qpf examples
+      - examples/ directory contains the configuration files necessary for running specific qpf or feature_relative examples
 
           -  modify the current config files and add as many of these as you need  
 
