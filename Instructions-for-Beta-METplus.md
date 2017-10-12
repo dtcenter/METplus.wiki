@@ -28,12 +28,12 @@ bash:
 Open up your .bashrc and add the following to the export PYTHONPATH:
 
 ## Directory Structure under METplus
-doc/ - Doxygen documentation
-internal_tests/ - developer tests
-parm/ - where configs live
-README.md - general README
-sorc/ - executables
-ush/ - python scripts
+* doc/ - Doxygen documentation
+* internal_tests/ - developer tests
+* parm/ - where configs live
+* README.md - general README
+* sorc/ - executables
+* ush/ - python scripts
 
 ## Setting up your configuration files:
 
