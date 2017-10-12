@@ -10,7 +10,6 @@ Python 2.7
 
 Retrieve the source code from the GitHub repository: https://github.com/NCAR/METplus
 
-Save the tar ball to your desired location on your workstation (where MET 6.0 is installed)
 
 ...
 
@@ -66,9 +65,9 @@ in the $METplusHOME/parm/metplus_use_cases directory:
   
       the $METplusHOME/parm/metplus_config/metplus_runtime configuration file.
 
-    - cd to directory $METplusHOME/ush
-
-    - invoke master_metplus.py:  ./master_metplus.py
+    - set up paths....
+   
+    - invoke master_metplus.py:  master_metplus.py
 
 
 
