@@ -15,7 +15,20 @@ Instructions for cloning the master branch can be found at: https://github.com/N
 
 You need to add the following information to your .cshrc or .bashrc files
 
-...
+cshrc:
+
+Open up your .cshrc  and add the following:
+
+To your PYTHONPATH, add: {full path to METPlus/ush}:{full path to METPlus/parm} (replacing the text in {} with the full path) To your path, add:<full path to METPlus/ush>
+
+Source your .cshrc 
+
+bash:
+
+Open up your .bashrc and add the following to the export PYTHONPATH:
+
+
+
 
 ## Setting up your configuration files:
 
