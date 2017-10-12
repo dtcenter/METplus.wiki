@@ -9,7 +9,11 @@ Python 2.7
 ## Getting the source code:
 
 Retrieve the source code from the GitHub repository: https://github.com/NCAR/METplus
+Instructions for cloning the master branch can be found at: https://github.com/NCAR/METplus/wiki/GitHub-Repo-Information
 
+## Setting up your environment:
+
+You need to add the following information to your .cshrc or .bashrc files
 
 ...
 
