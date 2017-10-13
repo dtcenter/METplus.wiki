@@ -126,34 +126,43 @@ in the $METplusHOME/parm/metplus_use_cases directory:
   
       - this is where you can add your own examples
 
-          - name your example directory and under that directory, you should have a configuration file
+          - name your example directory and under that directory,
+            you should have a configuration file
    
-            with the same name as your directory: i.e. qpf/ has a corresponding qpf.conf that encompasses the
+            with the same name as your directory: i.e. qpf/ has
+            a corresponding qpf.conf that encompasses the
       
             configuration information necessary to run all qpf-related use cases
 
-      - examples/ directory contains the configuration files necessary for running specific qpf
-        or feature_relative examples
+      - examples/ directory contains the configuration files necessary
+        for running specific qpf or feature_relative examples
 
           -  modify the current config files and add as many of these as you need  
 
 Over-riding configuration settings:
 
-      The values in the metplus_system.conf, metplus_data.conf, and metplus_runtime.conf configuration files can 
-      be over-ridden in the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf and/or
+      The values in the metplus_system.conf, metplus_data.conf, and
+      metplus_runtime.conf configuration files can be over-ridden
+      in the $METplusHOME/parm/metplus_use_cases/<use_case>/<use_case>.conf
+      and/or
       $METplusHome/parm/metplus_use_cases/<use_case>/examples/<example_1>.conf
 
-      - Example 1: $METplusHOME/parm/metplus_config/metplus_runtime has set OUTPUT_BASE=/d1/workspace/out
-        but for the feature_relative use case, output should go in a separate directory.  Set 
-        OUTPUT_BASE=/d1/feature_relative_workspace/out 
+      - Example 1: $METplusHOME/parm/metplus_config/metplus_runtime
+        has set OUTPUT_BASE=/d1/workspace/out but for the
+        feature_relative use case, output should go in a
+        separate directory.  Set OUTPUT_BASE=/d1/feature_relative_workspace/out 
         in $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf file.  
 
-      - Example 2: all the feature_relative examples can use the OUTPUT_BASE=/d1/workspace/out set in the
-       $METplusHOME/parm/metplus_config/metplus_runtime, but one feature relative example requires the output 
-       files to be stored elsewhere.  You can set the OUTPUT_BASE=/d1/someother_workspace/ in 
-       $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf.  Now only the output from 
-       that example will go to /d1/someother_workspace while the output from the other examples will be saved to
-       /d1/workspace/out
+      - Example 2: all the feature_relative examples can use the
+        OUTPUT_BASE=/d1/workspace/out set in the
+        $METplusHOME/parm/metplus_config/metplus_runtime, but one feature
+        relative example requires the output 
+        files to be stored elsewhere.  You can set the 
+        OUTPUT_BASE=/d1/someother_workspace/ in 
+        $METplusHOME/parm/metplus_use_cases/feature_relative/examples/example1.conf.  
+        Now only the output from that example will go to /d1/someother_workspace
+        while the output from the other examples will be saved to
+        /d1/workspace/out
    
     - invoke master_metplus.py, followed by a list of configuration files (full file path):
       master_metplus.py -c $METplusHOME/parm/metplus_use_cases/feature_relative/feature_relative.conf \
