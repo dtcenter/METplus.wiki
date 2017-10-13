@@ -1,4 +1,4 @@
-[ucar wiki version of instructions](https://wiki.ucar.edu/display/~minnawin/Beta+METplus+Instructions)
+[UCAR wiki version of instructions](https://wiki.ucar.edu/display/~minnawin/Beta+METplus+Instructions)
 
 ## Pre-conditions:
 
