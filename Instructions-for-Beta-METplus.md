@@ -1,3 +1,5 @@
+[ucar wiki version of instructions](https://wiki.ucar.edu/display/~minnawin/Beta+METplus+Instructions)
+
 ## Pre-conditions:
 
 * MET-6.0 installed and running
@@ -242,6 +244,9 @@ Assuming MET+ is located in /d1/mccabe/METplus
     ./master_met_plus.py -c /d1/mccabe/METplus/parm/metplus_use_cases/qpf/qpf.conf -c /d1/mccabeMETplus/parm/metplus_use_cases/qpf/examples/hrefmean-vs-mrms-qpe.conf
 
 ### Running Feature Relative Use Cases:
+
+Performing series analyses:
+A series analysis can be performed either by init time or by lead time.  
 
 **NOTE:**
 
