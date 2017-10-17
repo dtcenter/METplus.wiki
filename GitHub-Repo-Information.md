@@ -17,6 +17,8 @@
 
     git clone -b <branch-name> --single-branch https://github.com/NCAR/METplus 
 
+    NEED INSTRUCTIONS FOR HOW TO UPDATE Local copy as a User
+
 
 ### For Developers
 1. Fork a copy of the NCAR/METplus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
