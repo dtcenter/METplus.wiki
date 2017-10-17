@@ -17,7 +17,9 @@
 
     git clone -b <branch-name> --single-branch https://github.com/NCAR/METplus 
 
-    NEED INSTRUCTIONS FOR HOW TO UPDATE Local copy as a User
+    To update your local copy:
+    > cd /path/to/METplus
+    > git pull
 
 
 ### For Developers
