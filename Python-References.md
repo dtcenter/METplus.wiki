@@ -1,5 +1,5 @@
 
-Python errno codes:
+# Python errno codes:
 Python 2.7:  
 
 https://docs.python.org/2.7/library/errno.html
@@ -10,7 +10,7 @@ https://docs.python.org/3/library/errno.html
 
 ***
 
-Conda Python Jupyter Notebook Instructions
+## Conda Python Jupyter Notebook Instructions
 bikegeek edited this page on Nov 2, 2016 · 7 revisions
 Pages 10
 
@@ -94,7 +94,7 @@ Conda Cheatsheet (list of useful commands)
 
 ***
 
-Python coding conventions and code analysis tools
+## Python coding conventions and code analysis tools
 bikegeek edited this page on Aug 17 · 48 revisions
 Pages 9
 
