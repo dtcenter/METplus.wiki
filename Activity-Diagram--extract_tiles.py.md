@@ -1,1 +1,0 @@
-![](https://github.com/NCAR/METplus/blob/master/doc/wiki_contents/diagrams/extract_tiles_Activity.png)
