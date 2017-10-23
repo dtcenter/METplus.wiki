@@ -11,22 +11,6 @@ https://docs.python.org/3/library/errno.html
 ***
 
 ## Conda Python Jupyter Notebook Instructions
-bikegeek edited this page on Nov 2, 2016 · 7 revisions
-Pages 10
-
-    Home
-    Conda Python Jupyter Notebook Instructions
-    Current Use Cases
-    Doxygen Information
-    GitHub Repo Information
-    Instructions for Beta METplus
-    METplus Setup QPF
-    METplus USWRP Documentation
-    Python coding conventions and code analysis tools
-    Python References
-
-Add a custom sidebar
-Clone this wiki locally
 
 Created by John Halley-Gotway
 
@@ -101,7 +85,7 @@ Conda Cheatsheet (list of useful commands)
 
 Python Coding Conventions
 
-PEP-8 Style Guide
+PEP-8 Style Guide (https://www.python.org/dev/peps/pep-0008)
 
 Checking for PEP-8 style:
 
