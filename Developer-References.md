@@ -95,24 +95,8 @@ Conda Cheatsheet (list of useful commands)
 ***
 
 ## Python coding conventions and code analysis tools
-bikegeek edited this page on Aug 17 · 48 revisions
-Pages 9
 
-    Home
-    Current Use Cases
-    Doxygen Information
-    GitHub Repo Information
-    Instructions for Beta METplus
-    METplus Setup QPF
-    METplus USWRP Documentation
-    Python coding conventions and code analysis tools
-    Python References
-
-Add a custom sidebar
-Clone this wiki locally
-NCEP Coding Standards
-
-    [NCEP coding standards](Https://github.com/NCAR/METplus/blob/master/doc/NCEP_Codiing_Standards.pdf)
+[NCEP coding standards](Https://github.com/NCAR/METplus/blob/master/doc/NCEP_Codiing_Standards.pdf)
     Based on Google Python Style Guide
 
 Python Coding Conventions
