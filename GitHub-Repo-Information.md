@@ -3,7 +3,7 @@
 ### For Users   
 
 ## Downloading a release from the GitHub web-page:
-1.  Click on the link 'Releases' link below the solid blue line near the main NCAR/METplus web page and save the sample data, source code, and instructions.
+1.  Click on the link 'Releases' link below the solid blue line near the top of the main NCAR/METplus web page and save the sample data, source code, and instructions.
 
 2. Copy the source code (either .zip or .tar.gz) to your desired location.
 
