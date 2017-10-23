@@ -112,7 +112,7 @@ Add a custom sidebar
 Clone this wiki locally
 NCEP Coding Standards
 
-    NCEP Coding Standards [Version 2016a](https://github.com/NCAR/METplus/blob/master/doc/NCEP_Coding_Standards.pdf)[Version 2016a]
+    [NCEP coding standards](Https://github.com/NCAR/METplus/blob/master/doc/NCEP_Codiing_Standards.pdf)
     Based on Google Python Style Guide
 
 Python Coding Conventions
