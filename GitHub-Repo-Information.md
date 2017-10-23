@@ -2,8 +2,23 @@
 
 ### For Users   
 
-1.  Create a GitHub account if you don't already have one. Currently, this is a private repository, 
-    so only users who are collaborators to the repository will have access.
+## Downloading a release from the GitHub web-page:
+1.  Click on the link 'Releases' link below the solid blue line near the main NCAR/METplus web page and save the sample data, source code, and instructions.
+
+2. Copy the source code (either .zip or .tar.gz) to your desired location.
+
+3. Uncompress the source code:
+
+   unzip <file.zip> 
+
+   or tar xvfz <file.tar.gz>
+
+4.  Copy the sample_data.tar.gz to the METplus/ directory
+
+5.  Uncompress the sample_data.tar.gz: tar xvfz sample_data.tar.gz 
+
+##  From the command-line
+1.  Create a GitHub account if you don't already have one. 
 
 2.  On your local machine/host, cd to the directory where you wish to store the source code.  
 
@@ -13,7 +28,7 @@
 
     enter your username and password.  The source code should appear under the METPlus directory.
     
-    NOTE:  if you are trying to git a branch, use:
+    NOTE:  if you are trying to check out a branch, use:
 
     git clone -b <branch-name> --single-branch https://github.com/NCAR/METplus 
 
