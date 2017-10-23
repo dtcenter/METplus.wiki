@@ -96,7 +96,7 @@ Conda Cheatsheet (list of useful commands)
 
 ## Python coding conventions and code analysis tools
 
-[NCEP coding standards](Https://github.com/NCAR/METplus/blob/master/doc/NCEP_Codiing_Standards.pdf)
+[NCEP coding standards](https://github.com/NCAR/METplus/blob/master/doc/NCEP_Coding_Standards.pdf)
     Based on Google Python Style Guide
 
 Python Coding Conventions
