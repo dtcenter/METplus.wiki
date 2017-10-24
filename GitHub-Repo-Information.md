@@ -33,13 +33,16 @@
     git clone -b <branch-name> --single-branch https://github.com/NCAR/METplus 
 
 4. To update your local copy:
-cd /path/to/METplus
-git pull
+    cd /path/to/METplus
+
+    git pull
 
 
 ### For Developers
 1. Fork a copy of the NCAR/METplus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
+
 2. When you want to save your work in progress, you can check into your GitHub repo.
+
 3. When everything is working satisfactorily, you can do a pull request to the NCAR/METplus repo. 
 
 Diagram outlining GitHub process for developers:  
