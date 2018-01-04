@@ -6,7 +6,7 @@
 
 # References
 ## Python
-* [Python 2 to Python 3](http://python-future.org/compatible_idioms.html)
+* [Python 2 to Python 3 Cheat Sheet](http://python-future.org/compatible_idioms.html)
 * [Conda + Python + Jupyter Notebook Instructions](https://github.com/NCAR/METPlus/wiki/Conda%20+%20Python%20+%20Jupyter%20Notebook%20Instructions)  
 
 * Set up jupyter to also run with Python 2.7:  
