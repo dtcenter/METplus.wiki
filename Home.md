@@ -4,7 +4,7 @@
 
 **NOTE:  GitHub renders PDF files, but links in PDF documents are currently ignored**
 
-[Instructions for Beta METplus (NCAR wiki, requires permission to view NCAR wiki)](https://wiki.ucar.edu/display/DTC/Instructions+Beta+METplus)
+[Instructions for Beta METplus (NCAR wiki, may require permission to view NCAR wiki)](https://wiki.ucar.edu/display/DTC/Instructions+Beta+METplus)
 
 # References
 ## Python
