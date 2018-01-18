@@ -4,6 +4,8 @@
 
 **NOTE:  GitHub renders PDF files, but links in PDF documents are currently ignored**
 
+[Instructions for Beta METplus (NCAR wiki)](https://wiki.ucar.edu/display/DTC/Instructions+Beta+METplus)
+
 # References
 ## Python
 * [Python 2 to Python 3 Cheat Sheet](http://python-future.org/compatible_idioms.html)
