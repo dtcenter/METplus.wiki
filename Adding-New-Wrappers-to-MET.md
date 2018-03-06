@@ -3,10 +3,12 @@
 
 
 * Open the file for editing and change the name of the class to reflect the wrapper's function (in camel case).  Following the example above, you would rename your class:
+
      class NewExampleWrapper(CommandBuilder)
 
 
 * Modify the init function to initialize NewExample from its base class (CommandBuilder), and setting the name and path to the MET application you are wrapping:
+
     def __init__(self, p, logger):
         super(NewExampleWrapper, self).__init__(p, logger)
         self.app_path = os.path.join(self.p.getdir('MET_INSTALL_DIR'), 'bin/new_example')
