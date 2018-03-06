@@ -53,7 +53,7 @@ directory for more information. You can also override some of the methods in com
 
     from new_example_wrapper import NewExampleWrapper
 
-* To allow your use case to use your wrapper, set the wrapper name to PROCESS_LIST 
+* To allow your use case to use your wrapper, assign the wrapper name to PROCESS_LIST:
 
     [config]
 
