@@ -1,15 +1,15 @@
 * Create the new wrapper in the METplus/ush directory and name it to reflect the wrapper's function:
-    new_example_wrapper.py
+    e.g. new_example_wrapper.py
 
 * Open the file for editing and change the name of the class to reflect the wrapper's function, in camel case.  In following the example above, you would rename your class:
-    class NewExampleWrapper(CommandBuilder)
+    e.g. class NewExampleWrapper(CommandBuilder)
 * Modify the init function to initialize NewExample from its base class (CommandBuilder), and setting the name and path to the MET application you are "wrapping":
     def __init__(self, p, logger):
         super(NewExampleWrapper, self).__init__(p, logger)
         self.app_path = os.path.join(self.p.getdir('MET_INSTALL_DIR'), 'bin/new_example')
         self.app_name = os.path.basename(self.app_path)
 
- _Note_: 'bin/new_example' is the path to the MET tool being wrapped
+    **NOTE**: 'bin/new_example' is the path to the MET tool being wrapped
 
 * Override the _run_at_time_once_ method if you are looping over forecast leads (LEAD_SEQ in the MET+ config file) for each initialization time.  Otherwise, override the _run_at_time_ method.  This is where the logic for building the MET command resides.  Utilize the methods your wrapper inherits from the CommandBuilder parent/base class to set information such as input file, output file, param file, etc.  Refer to the command_builder.py code in the METplus/ush
 directory for more information. You can also override some of the methods in command_builder.py or implement your own methods that are specific to your wrapper .
@@ -38,7 +38,7 @@ directory for more information. You can also override some of the methods in com
      ...
      PROCESS_LIST = NewExample
 
-**Note:** Do not include the "Wrapper" at the end of your wrapper name.
+    **NOTE:** Do not include the "Wrapper" at the end of your wrapper name.
 
 
 
