@@ -26,14 +26,17 @@ directory for more information. You can also override some of the methods in com
     def run_at_time_once(self, valid_time, level, compare_var):
 
     ...
+
         self.add_input_file(inputfile)
 
         self.add_input_file(self.p.getstr('config', 'VERIFICATION_GRID'))
 
     ...
+
         self.set_output_path(os.path.join(regrid_dir, regrid_file))
 
     ...
+
         self.add_arg("-field 'name=\"{:s}\";level=\"(*,*)"\";"'.format(field_name))
 
         self.add_arg("-method BUDGET")
