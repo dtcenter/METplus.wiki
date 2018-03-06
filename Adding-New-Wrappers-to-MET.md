@@ -1,9 +1,12 @@
-* Create the new wrapper in the METplus/ush directory and name it to reflect the wrapper's function:
-    e.g. new_example_wrapper.py
+* Create the new wrapper in the METplus/ush directory and name it to reflect the wrapper's function.
+    e.g.: new_example_wrapper.py
 
-* Open the file for editing and change the name of the class to reflect the wrapper's function, in camel case.  In following the example above, you would rename your class:
-    e.g. class NewExampleWrapper(CommandBuilder)
-* Modify the init function to initialize NewExample from its base class (CommandBuilder), and setting the name and path to the MET application you are "wrapping":
+
+* Open the file for editing and change the name of the class to reflect the wrapper's function (in camel case).  Following the example above, you would rename your class:
+     class NewExampleWrapper(CommandBuilder)
+
+
+* Modify the init function to initialize NewExample from its base class (CommandBuilder), and setting the name and path to the MET application you are wrapping:
     def __init__(self, p, logger):
         super(NewExampleWrapper, self).__init__(p, logger)
         self.app_path = os.path.join(self.p.getdir('MET_INSTALL_DIR'), 'bin/new_example')
@@ -26,19 +29,20 @@ directory for more information. You can also override some of the methods in com
         self.add_arg("-width 2")
         self.add_arg("-name " + field_name)
 
-* Once you have provided all the necessary information to create the MET command, run _self.get_command()_ to check that the command your wrapper generated is well-formed.  You may need to override get_command() in your wrapper if your MET application is different from the example.  For instance, some MET tools require flags such as -f to precede the input filename.  You can override _get_command_ in the wrapper to prepend the required flag to the filename in your constructed MET command.  
+* Once you have provided all the necessary information to create the MET command, run _self.get_command()_ to verify that the command your wrapper generated is well-formed.  You may need to override get_command() in your wrapper if your MET application is different from the example.  For instance, some MET tools require flags such as -f to precede the input filename.  You can override _get_command_ in the wrapper to prepend the required flag to the filename in your constructed MET command.  
 
 * Call _self.build()_ to run the command, followed by _self.clear()_ to prevent inadvertently reusing/re-running commands that were previously created.
 
 * Update the METplus/ush/master_metplus.py file to recognize your wrapper by adding an import statement:
     from new_example_wrapper import NewExampleWrapper
 
-*  Add the new wrapper to the PROCESS_LIST under the [config] section header) in the MET+ configuration file under appropriate METplus/parm/use_cases/ sub-directory:
+* To allow your use case to use your wrapper, set the PROCESS_LIST (under the [config] section header) in your 
+  use case and/or example configuration file (in the corresponding METplus/parm/use_cases/your_use_case or METplus/parm/use_cases/your_use_case/examples sub-directory):
     [config]
      ...
      PROCESS_LIST = NewExample
 
-    **NOTE:** Do not include the "Wrapper" at the end of your wrapper name.
+    **NOTE:** Do not include the "Wrapper" at the end of your wrapper name. 
 
 
 
