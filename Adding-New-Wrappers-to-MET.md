@@ -10,7 +10,6 @@
 * Modify the init function to initialize NewExample from its base class (CommandBuilder), and to set the name and path to the MET application you are wrapping:
 
     def __init__(self, p, logger):
-
         super(NewExampleWrapper, self).__init__(p, logger)
 
         self.app_path = os.path.join(self.p.getdir('MET_INSTALL_DIR'), 'bin/new_example')
