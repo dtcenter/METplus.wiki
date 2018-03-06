@@ -50,6 +50,7 @@ directory for more information. You can also override some of the methods in com
 * Call _self.build()_ to run the command, followed by _self.clear()_ to prevent inadvertently reusing/re-running commands that were previously created.
 
 * Update the METplus/ush/master_metplus.py file to recognize your wrapper by adding an import statement:
+
     from new_example_wrapper import NewExampleWrapper
 
 * To allow your use case to use your wrapper, set the wrapper name to PROCESS_LIST 
