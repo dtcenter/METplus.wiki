@@ -24,15 +24,22 @@
 directory for more information. You can also override some of the methods in command_builder.py or implement your own methods that are specific to your wrapper .
 
     def run_at_time_once(self, valid_time, level, compare_var):
+
     ...
         self.add_input_file(inputfile)
+
         self.add_input_file(self.p.getstr('config', 'VERIFICATION_GRID'))
+
     ...
         self.set_output_path(os.path.join(regrid_dir, regrid_file))
+
     ...
         self.add_arg("-field 'name=\"{:s}\";level=\"(*,*)"\";"'.format(field_name))
+
         self.add_arg("-method BUDGET")
+
         self.add_arg("-width 2")
+
         self.add_arg("-name " + field_name)
 
 * Once you have provided all the necessary information to create the MET command, run _self.get_command()_ to verify that the command your wrapper generated is well-formed.  You may need to override get_command() in your wrapper if your MET application is different from the example.  For instance, some MET tools require flags such as -f to precede the input filename.  You can override _get_command_ in the wrapper to prepend the required flag to the filename in your constructed MET command.  
