@@ -36,14 +36,21 @@ directory for more information. You can also override some of the methods in com
 * Update the METplus/ush/master_metplus.py file to recognize your wrapper by adding an import statement:
     from new_example_wrapper import NewExampleWrapper
 
-* To allow your use case to use your wrapper, set the wrapper name to PROCESS_LIST (under the [config] section header in your use case and/or example configuration file, i.e. METplus/parm/use_cases/your_use_case or METplus/parm/use_cases/your_use_case/examples sub-directory):
+* To allow your use case to use your wrapper, set the wrapper name to PROCESS_LIST 
 
     [config]
+
      ...
+
      PROCESS_LIST = NewExample
 
-    **NOTE:** Do not include the text "Wrapper" at the end of your wrapper name. 
 
+    **NOTE:** Do not include the text "Wrapper" at the end of your wrapper name. 
+     The PROCESS_LIST is located under the [config] section header in your use case and/or example configuration file.         
+
+     Your use case/example configuration file is located in a directory structure like the following:
+
+     METplus/parm/use_cases/your_use_case or METplus/parm/use_cases/your_use_case/examples sub-directory):
 
 
 
