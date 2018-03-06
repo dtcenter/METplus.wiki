@@ -44,7 +44,7 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 [Python Coding Conventions and Code Analysis Tools](https://github.com/NCAR/METplus/wiki/Python-coding-conventions-and-code-analysis-tools)
 
 ## Instructions/How-To's
-Adding new wrappers:
+[Adding New Wrappers](https://github.com/NCAR/METplus/wiki/Adding-New-Wrappers-to-MET-)
 
 
 Filtering data via MET tc_stat:
