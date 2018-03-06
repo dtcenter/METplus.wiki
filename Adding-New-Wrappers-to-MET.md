@@ -50,7 +50,7 @@ directory for more information. You can also override some of the methods in com
 
      Your use case/example configuration file is located in a directory structure like the following:
 
-     METplus/parm/use_cases/your_use_case or METplus/parm/use_cases/your_use_case/examples sub-directory):
+     METplus/parm/use_cases/your_use_case/your_use_case.conf or METplus/parm/use_cases/your_use_case/examples/specific_example1.conf 
 
 
 
