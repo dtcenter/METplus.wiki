@@ -67,6 +67,13 @@ ANLY_TILE_REGEX
 
 # B
 # C
+**CIRCLE_MARKER_SIZE**   
+Some description here.  
+
+_**Used by:**_  Is this used by MET only, MET+ only, or both?    
+_**Family:**_  Which family? [dir], [config], [filename_templates], etc...  
+_**Default:**_  If it makes sense to include a default value (or value shipped in a release), do it here
+***
 # D
 # E
 # F
