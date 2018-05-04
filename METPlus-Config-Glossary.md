@@ -1,8 +1,6 @@
-! Obtained via:
-
-$ cat METplus/parm/metplus_config/*.conf METplus/parm/use_cases/*/*.conf METplus/parm/use_cases/*/*/*.conf > allopts.conf
-
-$ grep = allopts.conf | grep -v # | sort | uniq | less > uniqueopts.conf
+:warning: Obtained via:  
+$ cat METplus/parm/metplus_config/*.conf METplus/parm/use_cases/*/*.conf METplus/parm/use_cases/*/*/*.conf > allopts.conf  
+$ grep = allopts.conf | grep -v # | sort | uniq > uniqueopts.conf
 
 #### Table of Contents
 [A](#a)
@@ -33,16 +31,37 @@ $ grep = allopts.conf | grep -v # | sort | uniq | less > uniqueopts.conf
 [Z](#z)
 
 # A
-ADECK_FILE_PREFIX
+**ADECK_FILE_PREFIX**
+   
+_Long name:_  
+ADECK file prefix
 
-ANLY_ASCII_REGEX_INIT
+_Description:_  
+This variable is used in XXX to control XXX
 
-ANLY_ASCII_REGEX_LEAD
+_Used by:_  
+MET only
 
-ANLY_NC_TILE_REGEX
+_Family:_  
+[dir]
 
-ANLY_TILE_PREFIX
+_Default:_  
+amlq
 
+**ANLY_ASCII_REGEX_INIT**  
+Long name: ASCII Regex Used for Analysis Init time
+
+Description: This variable controls the regular expression used to parse the analysis initialization times
+
+Used by: MET GridStat
+
+Family: [dir]
+
+Default: ANLY_ASCII_FILE.*
+***
+ANLY_ASCII_REGEX_LEAD  
+ANLY_NC_TILE_REGEX  
+ANLY_TILE_PREFIX  
 ANLY_TILE_REGEX
 
 # B
