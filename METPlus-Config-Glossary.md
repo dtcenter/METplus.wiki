@@ -2,14 +2,13 @@
 $ cat METplus/parm/metplus_config/*.conf METplus/parm/use_cases/*/*.conf METplus/parm/use_cases/*/*/*.conf > allopts.conf  
 $ grep = allopts.conf | grep -v # | sort | uniq > uniqueopts.conf
 
-General format:
-***
+General format (can copy this Markdown to add a new config when in "Markdown" Edit mode):  
 **CONFIG_NAME_HERE**   
 Some description here.  
 
 _**Used by:**_  Somehow describe to the user where in MET+ or MET this is used.  
 _**Family:**_  Which family? [dir], [config], [filename_templates], etc...  
-_**Default:**_  If it makes sense to include a default value, do it here
+_**Default:**_  If it makes sense to include a default value (or value shipped in a release), do it here
 ***
 
 #### Table of Contents
