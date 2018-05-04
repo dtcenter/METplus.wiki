@@ -50,7 +50,7 @@ _**Default:**_ amlq
 **ANLY_ASCII_REGEX_INIT**  
 Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
  
-_**Used by:**_ MET+ only 
+_**Used by:**_ MET+ only   
 _**Family:**_ [dir]  
 _**Default:**_ ANLY_ASCII_FILE.*
 ***
