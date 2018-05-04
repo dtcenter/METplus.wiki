@@ -11,7 +11,7 @@ _**Family:**_  Which family? [dir], [config], [filename_templates], etc...
 _**Default:**_  If it makes sense to include a default value (or value shipped in a release), do it here
 ***
 
-#### Table of Contents
+#### Table of Contents (click to jump to section)
 [A](#a)
 [B](#b)
 [C](#c)
