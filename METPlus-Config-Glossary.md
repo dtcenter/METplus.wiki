@@ -61,10 +61,6 @@ _**Used by:**_ MET only
 _**Family:**_ [dir]  
 _**Default:**_ ANLY_ASCII_FILE.*
 ***
-ANLY_NC_TILE_REGEX  
-ANLY_TILE_PREFIX  
-ANLY_TILE_REGEX
-
 # B
 # C
 **CIRCLE_MARKER_SIZE**   
