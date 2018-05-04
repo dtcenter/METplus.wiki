@@ -1,8 +1,8 @@
-:warning: Obtained via:  
+:information_source: Obtained via:  
 $ cat METplus/parm/metplus_config/*.conf METplus/parm/use_cases/*/*.conf METplus/parm/use_cases/*/*/*.conf > allopts.conf  
 $ grep = allopts.conf | grep -v # | sort | uniq > uniqueopts.conf
 
-General format (can copy this Markdown to add a new config when in "Markdown" Edit mode):  
+:information_source: General format (can copy this Markdown to add a new config when in "Markdown" Edit mode):  
 **CONFIG_NAME_HERE**   
 Some description here.  
 
