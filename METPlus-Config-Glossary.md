@@ -2,6 +2,16 @@
 $ cat METplus/parm/metplus_config/*.conf METplus/parm/use_cases/*/*.conf METplus/parm/use_cases/*/*/*.conf > allopts.conf  
 $ grep = allopts.conf | grep -v # | sort | uniq > uniqueopts.conf
 
+General format:
+***
+**CONFIG_NAME_HERE**   
+Some description here.  
+
+_**Used by:**_  Somehow describe to the user where in MET+ or MET this is used.  
+_**Family:**_  Which family? [dir], [config], [filename_templates], etc...  
+_**Default:**_  If it makes sense to include a default value, do it here
+***
+
 #### Table of Contents
 [A](#a)
 [B](#b)
@@ -31,35 +41,27 @@ $ grep = allopts.conf | grep -v # | sort | uniq > uniqueopts.conf
 [Z](#z)
 
 # A
-**ADECK_FILE_PREFIX**
-   
-_Long name:_  
-ADECK file prefix
+**ADECK_FILE_PREFIX**   
+Used in XXX to control XXX  
 
-_Description:_  
-This variable is used in XXX to control XXX
-
-_Used by:_  
-MET only
-
-_Family:_  
-[dir]
-
-_Default:_  
-amlq
-
-**ANLY_ASCII_REGEX_INIT**  
-Long name: ASCII Regex Used for Analysis Init time
-
-Description: This variable controls the regular expression used to parse the analysis initialization times
-
-Used by: MET GridStat
-
-Family: [dir]
-
-Default: ANLY_ASCII_FILE.*
+_**Used by:**_ MET only  
+_**Family:**_ [dir]  
+_**Default:**_ amlq  
 ***
-ANLY_ASCII_REGEX_LEAD  
+**ANLY_ASCII_REGEX_INIT**  
+Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
+ 
+_**Used by:**_ MET GridStat  
+_**Family:**_ [dir]  
+_**Default:**_ ANLY_ASCII_FILE.*
+***
+**ANLY_ASCII_REGEX_LEAD**   
+Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
+   
+_**Used by:**_ MET GridStat  
+_**Family:**_ [dir]  
+_**Default:**_ ANLY_ASCII_FILE.*
+***
 ANLY_NC_TILE_REGEX  
 ANLY_TILE_PREFIX  
 ANLY_TILE_REGEX
