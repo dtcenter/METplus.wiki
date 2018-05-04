@@ -6,7 +6,7 @@ General format (can copy this Markdown to add a new config when in "Markdown" Ed
 **CONFIG_NAME_HERE**   
 Some description here.  
 
-_**Used by:**_  Somehow describe to the user where in MET+ or MET this is used.  
+_**Used by:**_  Is this used by MET only, MET+ only, or both?    
 _**Family:**_  Which family? [dir], [config], [filename_templates], etc...  
 _**Default:**_  If it makes sense to include a default value (or value shipped in a release), do it here
 ***
@@ -50,14 +50,14 @@ _**Default:**_ amlq
 **ANLY_ASCII_REGEX_INIT**  
 Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
  
-_**Used by:**_ MET GridStat  
+_**Used by:**_ MET+ only 
 _**Family:**_ [dir]  
 _**Default:**_ ANLY_ASCII_FILE.*
 ***
 **ANLY_ASCII_REGEX_LEAD**   
 Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
    
-_**Used by:**_ MET GridStat  
+_**Used by:**_ MET only  
 _**Family:**_ [dir]  
 _**Default:**_ ANLY_ASCII_FILE.*
 ***
