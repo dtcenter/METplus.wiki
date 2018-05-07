@@ -43,42 +43,42 @@ _**Default:**_  If it makes sense to include a default value (or value shipped i
 **ADECK_FILE_PREFIX**   
 Used in XXX to control XXX  
 
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [config]  
 _**Default:**_ amlq  
 ***
 **ANLY_ASCII_REGEX_INIT**  
 Used in XXX to control XXX
  
-_**Used by:**_ MET+ only   
+_**Used by:**_   
 _**Family:**_ [regex_pattern]  
 _**Default:**_ ANLY_ASCII_FILE.\*  
 ***
 **ANLY_ASCII_REGEX_LEAD**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [regex_pattern]  
 _**Default:**_ ANLY_FILE_F.\*  
 ***
 **ANLY_NC_TILE_REGEX**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [regex_pattern]  
 _**Default:**_ ANLY_TILE_F.\*.nc  
 ***
 **ANLY_TILE_PREFIX**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [regex_pattern]  
 _**Default:**_ ANLY_TILE_F  
 ***
 **ANLY_TILE_REGEX**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [regex_pattern]  
 _**Default:**_ .\*ANLY_TILE_F.\*.grb2  
 ***
@@ -86,21 +86,21 @@ _**Default:**_ .\*ANLY_TILE_F.\*.grb2
 **BACKGROUND_MAP**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [config]  
 _**Default:**_ no  
 ***
 **BDECK_FILE_PREFIX**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [config]  
 _**Default:**_ bmlq  
 ***
 **BEG_TIME**   
 Used in XXX to control XXX
    
-_**Used by:**_ MET only  
+_**Used by:**_  
 _**Family:**_ [config]  
 _**Default:**_   
 ***
@@ -108,9 +108,37 @@ _**Default:**_
 **CIRCLE_MARKER_SIZE**   
 Used in XXX to control XXX  
 
-_**Used by:**_  MET Only  
-_**Family:**_  [config]  
-_**Default:**_  41
+_**Used by:**_   
+_**Family:**_ [config]  
+_**Default:**_ 41
+***
+**CONFIG_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_ MET+ Only  
+_**Family:**_ [config]  
+_**Default:**_ \{[METPLUS_BASE](#m)\}/parm/met_config
+***
+**CONFIG_FILE**   
+Used in XXX to control XXX  
+
+_**Used by:**_ MET+ Only  
+_**Family:**_ [config]  
+_**Default:**_  
+***
+**CONVERT_EXE**   
+Path the the executable for the convert command  
+
+_**Used by:**_    
+_**Family:**_ [exe]  
+_**Default:**_  
+***
+**CROSS_MARKER_SIZE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 51
 ***
 # D
 # E
@@ -122,6 +150,13 @@ _**Default:**_  41
 # K
 # L
 # M
+**METPLUS_BASE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  MET+ Only  
+_**Family:**_  [config]  
+_**Default:**_  
+***
 # N
 # O
 # P
