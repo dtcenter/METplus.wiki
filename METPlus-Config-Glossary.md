@@ -127,7 +127,7 @@ _**Family:**_ [config]
 _**Default:**_  
 ***
 **CONVERT_EXE**   
-Path the the executable for the convert command  
+Path the the executable for the convert command.  
 
 _**Used by:**_    
 _**Family:**_ [exe]  
@@ -139,6 +139,48 @@ Used in XXX to control XXX
 _**Used by:**_  
 _**Family:**_ [config]  
 _**Default:**_ 51
+***
+**CUT_EXE**   
+Path to the executable for the Linux cut command.  
+
+_**Used by:**_  
+_**Family:**_ [exe]  
+_**Default:**_
+***
+**CYCLONE_INIT_DATE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_
+***
+**CYCLONE_INIT_HR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_
+***
+**CYCLONE_INPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [dir]  
+_**Default:**_
+***
+**CYCLONE_LLCRNRLAT**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ -90
+***
+**CYCLONE_LLCRNRLON**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 0
 ***
 # D
 # E
