@@ -44,30 +44,72 @@ _**Default:**_  If it makes sense to include a default value (or value shipped i
 Used in XXX to control XXX  
 
 _**Used by:**_ MET only  
-_**Family:**_ [dir]  
+_**Family:**_ [config]  
 _**Default:**_ amlq  
 ***
 **ANLY_ASCII_REGEX_INIT**  
-Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
+Used in XXX to control XXX
  
 _**Used by:**_ MET+ only   
-_**Family:**_ [dir]  
-_**Default:**_ ANLY_ASCII_FILE.*
+_**Family:**_ [regex_pattern]  
+_**Default:**_ ANLY_ASCII_FILE.\*  
 ***
 **ANLY_ASCII_REGEX_LEAD**   
-Controls the regular expression used to parse the analysis initialization times . I am making this really long description to see what happens when we have multiple lines of text. It should wrap automatically, but by making this so long we should be able to tell.  
+Used in XXX to control XXX
    
 _**Used by:**_ MET only  
-_**Family:**_ [dir]  
-_**Default:**_ ANLY_ASCII_FILE.*
+_**Family:**_ [regex_pattern]  
+_**Default:**_ ANLY_FILE_F.\*  
+***
+**ANLY_NC_TILE_REGEX**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [regex_pattern]  
+_**Default:**_ ANLY_TILE_F.\*.nc  
+***
+**ANLY_TILE_PREFIX**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [regex_pattern]  
+_**Default:**_ ANLY_TILE_F  
+***
+**ANLY_TILE_REGEX**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [regex_pattern]  
+_**Default:**_ .\*ANLY_TILE_F.\*.grb2  
 ***
 # B
+**BACKGROUND_MAP**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [config]  
+_**Default:**_ no  
+***
+**BDECK_FILE_PREFIX**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [config]  
+_**Default:**_ bmlq  
+***
+**BEG_TIME**   
+Used in XXX to control XXX
+   
+_**Used by:**_ MET only  
+_**Family:**_ [config]  
+_**Default:**_   
+***
 # C
 **CIRCLE_MARKER_SIZE**   
-Some description here.  
+Used in XXX to control XXX  
 
-_**Used by:**_  Is this used by MET only, MET+ only, or both?    
-_**Family:**_  Which family? [dir], [config], [filename_templates], etc...  
+_**Used by:**_  MET Only  
+_**Family:**_  [config]  
 _**Default:**_  41
 ***
 # D
