@@ -166,7 +166,7 @@ Used in XXX to control XXX
 
 _**Used by:**_  
 _**Family:**_ [dir]  
-_**Default:**_
+_**Default:**_ \{[OUTPUT_BASE](#o)\}/tc_pairs
 ***
 **CYCLONE_LLCRNRLAT**   
 Used in XXX to control XXX  
