@@ -182,6 +182,62 @@ _**Used by:**_
 _**Family:**_ [config]  
 _**Default:**_ 0
 ***
+**CYCLONE_MODEL**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ GFSO
+***
+**CYCLONE_OUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [dir]  
+_**Default:**_ \{[OUTPUT_BASE](#o)\}/cyclone
+***
+**CYCLONE_PLOT_TITLE**   
+Used in XXX to control XXX  
+
+_**Used by:**_ 
+_**Family:**_ [config]  
+_**Default:**_
+***
+**CYCLONE_PROJECTION**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ cyl
+***
+**CYCLONE_REGION_OF_INTEREST**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ GLOBAL
+***
+**CYCLONE_RESOLUTION**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ c
+***
+**CYCLONE_URCRNRLAT**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 90
+***
+**CYCLONE_URCRNRLON**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 360  
+***
 # D
 # E
 # F
