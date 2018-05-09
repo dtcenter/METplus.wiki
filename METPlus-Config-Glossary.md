@@ -239,6 +239,34 @@ _**Family:**_ [config]
 _**Default:**_ 360  
 ***
 # D
+**DEMO_YR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_  
+***
+**DEP_VARS**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_  
+***
+**DLAT**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 0.5  
+***
+**DLON**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_ 0.5  
+***
 # E
 # F
 # G
