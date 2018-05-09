@@ -1707,6 +1707,181 @@ _**Family:**_  [config]
 _**Default:**_  
 ***
 # P
+**PARM_BASE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**PB2NC_CONFIG_FILE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PB2NC_GRID**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PB2NC_MESSAGE_TYPE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PB2NC_OUTPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**PB2NC_POLY**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PB2NC_STATION_ID**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PCP_COMBINE_METHOD**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PLOT_CONFIG_OPTS**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PLOT_STATS_LIST**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PLOTTING_OUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**PLOTTING_SCRIPTS_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**PLOT_TYPES**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**POINT_STAT_CONFIG_FILE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**POINT_STAT_GRID**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**POINT_STAT_MESSAGE_TYPE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**POINT_STAT_OUTPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**POINT_STAT_POLY**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**POINT_STAT_STATION_ID**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PREFIX**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PREPBUFR_DATA_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**PREPBUFR_DIR_REGEX**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [regex_pattern]  
+_**Default:**_  
+***
+**PREPBUFR_FILE_REGEX**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [regex_pattern]  
+_**Default:**_  
+***
+**PREPBUFR_MODEL_DIR_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**PROCESS_LIST**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
 **PROJ_DIR**   
 Used in XXX to control XXX  
 
