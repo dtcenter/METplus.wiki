@@ -329,15 +329,43 @@ _**Default:**_
 Used in XXX to control XXX  
 
 _**Used by:**_  
-_**Family:**_  
+_**Family:**_ [config]  
 _**Default:**_    
 ***
 **FCST_6_FIELD_NAME**   
 Used in XXX to control XXX  
 
 _**Used by:**_  
-_**Family:**_  
+_**Family:**_ [config]  
 _**Default:**_    
+***
+**FCST_APCP_01_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]    
+_**Default:**_    
+***
+**FCST_APCP_03_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]  
+_**Default:**_    
+***
+**FCST_APCP_06_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [config]    
+_**Default:**_    
+***
+**FCST_ASCII_REGEX_INIT**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [regex_pattern]  
+_**Default:**_ FCST_ASCII_FILE.\*    
 ***
 # G
 # H
