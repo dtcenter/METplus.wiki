@@ -1573,7 +1573,7 @@ _**Used by:**_
 _**Family:**_  [config]  
 _**Default:**_  
 ***
-**OBS_NergedReflectivityQCComposite_500_THRESH**   
+**OBS_MergedReflectivityQCComposite_500_THRESH**   
 Used in XXX to control XXX  
 
 _**Used by:**_  
