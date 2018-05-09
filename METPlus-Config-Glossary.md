@@ -1362,6 +1362,55 @@ _**Family:**_  [config]
 _**Default:**_  
 ***
 # N
+**NCAP2_EXE**   
+Path the the Linux command ncap2
+
+_**Used by:**_  
+_**Family:**_  [exe]  
+_**Default:**_  
+***
+**NCDUMP_EXE**   
+Path the the Linux command ncdump
+
+_**Used by:**_  
+_**Family:**_  [exe]  
+_**Default:**_  
+***
+**NC_FILE_TMPL**   
+Used in XXX to control XXX
+
+_**Used by:**_  
+_**Family:**_  [filename_templates]  
+_**Default:**_  
+***
+**NLAT**   
+Path the the Linux command ncap2
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**NLON**   
+Path the the Linux command ncap2
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**NO_EE**   
+Path the the Linux command ncap2
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**NO_LOG**   
+Path the the Linux command ncap2
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
 # O
 # P
 **PROJ_DIR**   
