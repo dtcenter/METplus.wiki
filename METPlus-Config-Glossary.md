@@ -1384,34 +1384,195 @@ _**Family:**_  [filename_templates]
 _**Default:**_  
 ***
 **NLAT**   
-Path the the Linux command ncap2
+Used in XXX to control XXX  
 
 _**Used by:**_  
 _**Family:**_  [config]  
 _**Default:**_  
 ***
 **NLON**   
-Path the the Linux command ncap2
+Used in XXX to control XXX  
 
 _**Used by:**_  
 _**Family:**_  [config]  
 _**Default:**_  
 ***
 **NO_EE**   
-Path the the Linux command ncap2
+Used in XXX to control XXX  
 
 _**Used by:**_  
 _**Family:**_  [config]  
 _**Default:**_  
 ***
 **NO_LOG**   
-Path the the Linux command ncap2
+Used in XXX to control XXX  
 
 _**Used by:**_  
 _**Family:**_  [config]  
 _**Default:**_  
 ***
 # O
+**OBS_12_FIELD_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_1_FIELD_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_24_FIELD_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_3_FIELD_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_6_FIELD_NAME**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_APCP_01_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_APCP_03_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_APCP_06_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_ASNOW_01_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_ASNOW_06_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_BUFR_VAR_LIST**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_DATA_INTERVAL**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_GEMPAK_INPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**OBS_GEMPAK_TEMPLATE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [filename_templates]  
+_**Default:**_  
+***
+**OBS_GRID_STAT_INPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**OBS_GRID_STAT_INPUT_TEMPLATE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [filename_templates]  
+_**Default:**_  
+***
+**OBS_HGT_01_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_03_HGT_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_06_HGT_THRESH**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_INPUT_DIR**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [dir]  
+_**Default:**_  
+***
+**OBS_INPUT_FILE_REGEX**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [regex_pattern]  
+_**Default:**_  
+***
+**OBS_IS_DAILY_FILE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
+**OBS_LEVEL**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [config]  
+_**Default:**_  
+***
 # P
 **PROJ_DIR**   
 Used in XXX to control XXX  
