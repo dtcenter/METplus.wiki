@@ -570,6 +570,13 @@ _**Used by:**_
 _**Family:**_ [filename_templates]  
 _**Default:**_  
 ***
+**FCST_PCP_COMBINE_RUN**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_ [filename_templates]  
+_**Default:**_  
+***
 **FCST_REFC_0_THRESH**   
 Used in XXX to control XXX  
 
@@ -1623,6 +1630,13 @@ _**Family:**_  [dir]
 _**Default:**_  
 ***
 **OBS_PCP_COMBINE_OUTPUT_TEMPLATE**   
+Used in XXX to control XXX  
+
+_**Used by:**_  
+_**Family:**_  [filename_templates]  
+_**Default:**_  
+***
+**OBS_PCP_COMBINE_RUN**   
 Used in XXX to control XXX  
 
 _**Used by:**_  
