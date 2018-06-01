@@ -416,20 +416,6 @@ _**Used by:**_
 _**Family:**_ [filename_templates]  
 _**Default:**_  
 ***
-**FCST_GRID_STAT_MODEL_INPUT_DIR**   
-Used in XXX to control XXX  
-
-_**Used by:**_  
-_**Family:**_ [dir]  
-_**Default:**_  
-***
-**FCST_GRID_STAT_MODEL_TEMPLATE**   
-Used in XXX to control XXX  
-
-_**Used by:**_  
-_**Family:**_ [filename_templates]  
-_**Default:**_  
-***
 **FCST_HGT_01_THRESH**   
 Used in XXX to control XXX  
 
