@@ -1,5 +1,5 @@
 ## Original Implementation:
-Provided support for the SBU GFS extra tropical cyclone data, which was not in ATCF format.
+Provided support for the SBU GFS extra tropical cyclone data, which is not in ATCF format.
 
 ## Latest Implementation:
 Still provides support for the SBU GFS data, but also supports ATCF formatted data, by indicating the TRACK_TYPE under the [config] header in the use case configuration file (or the user's custom configuration file).
