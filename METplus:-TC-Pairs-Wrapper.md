@@ -27,59 +27,59 @@ Use case configuration files are located in METplus/parm/use_cases/track_and_int
 
 For the SBU GFS extra tropical cyclone data (non-ATCF):
 
-python master_metplus -c ../parm/use_cases/track_and_intensity/track_and_intensity.conf 
+    python master_metplus -c ../parm/use_cases/track_and_intensity/track_and_intensity.conf 
 
 where you replace the /path/to with the appropriate location for
 
 in the directory section, with the header _[dir]_, set the following:
 
-PROJ_DIR  directory where you project will reside
+* PROJ_DIR  directory where you project will reside
 
-OUTPUT_BASE directory where you want your output files to be saved
+* OUTPUT_BASE directory where you want your output files to be saved
 
-MET_INSTALL_DIR  directory where MET has been installed 
+* MET_INSTALL_DIR  directory where MET has been installed 
 
-METPLUS_BASE  base directory where MET+ source code is located
+* METPLUS_BASE  base directory where MET+ source code is located
 
-ADECK_TRACK_DATA_DIR  - the directory where ADECK input data is located
+* ADECK_TRACK_DATA_DIR  - the directory where ADECK input data is located
 
-BDECK_TRACK_DATA_DIR  - verify that this is set to ADECK_TRACK_DATA_DIR since the SBU B-deck data is located in the same directory as the A-deck data.
+* BDECK_TRACK_DATA_DIR  - verify that this is set to ADECK_TRACK_DATA_DIR since the SBU B-deck data is located in the same directory as the A-deck data.
 
-in the config section, with the header _[config]_, set the following:
+* in the config section, with the header _[config]_, set the following:
 
-INIT_BEG    the initialization start time in YYYYMMDD format
+* INIT_BEG    the initialization start time in YYYYMMDD format
 
-INIT_END    the initialization end time in YYYYMMDD format
+* INIT_END    the initialization end time in YYYYMMDD format
 
-INIT_INCREMENT  the increment time in seconds (21600 is 6 hours)
+* INIT_INCREMENT  the increment time in seconds (21600 is 6 hours)
 
-INIT_HOUR_END  the last hour you want to include in your time window
+* INIT_HOUR_END  the last hour you want to include in your time window
 
-INIT_INCLUDE   a list of times in YYYYMMDD format you want to explicitly include from your evaluation
+* INIT_INCLUDE   a list of times in YYYYMMDD format you want to explicitly include from your evaluation
 
-INIT_EXCLUDE   a list of times in YYYYMMDD format you want to explicitly exclude from your evaluation
+* INIT_EXCLUDE   a list of times in YYYYMMDD format you want to explicitly exclude from your evaluation
 
-TRACK_TYPE     verify that this is set to 'extra_tropical_cyclone'
+* TRACK_TYPE     verify that this is set to 'extra_tropical_cyclone'
 
-ADECK_FILE_PREFIX  verify that this is set to 'amlq'
+* ADECK_FILE_PREFIX  verify that this is set to 'amlq'
 
-BDECK_FILE_PREFIX   verify that this is set to 'bmlq'
+* BDECK_FILE_PREFIX   verify that this is set to 'bmlq'
 
-OVERWRITE_TRACK     set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
+* OVERWRITE_TRACK     set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
-TRACK_DATA_MOD_FORCE_OVERWRITE  set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
+* TRACK_DATA_MOD_FORCE_OVERWRITE  set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
-TC_PAIRS_FORCE_OVERWRITE  set to 'yes' if you wish to have the output overwritten upon subsequent runs, 'no' otherwise
+* TC_PAIRS_FORCE_OVERWRITE  set to 'yes' if you wish to have the output overwritten upon subsequent runs, 'no' otherwise
 
-MODEL  set to any models of interest
+* MODEL  set to any models of interest
 
-STORM_ID  provide a list of storm ids of interest, separated by commas or whitespace
+* STORM_ID  provide a list of storm ids of interest, separated by commas or whitespace
 
-BASIN     provide a list of basins (aka regions).  ATCF regions are two-letter designations: AL, WP, CP, EP, SH, IO, LS
+* BASIN     provide a list of basins (aka regions).  ATCF regions are two-letter designations: AL, WP, CP, EP, SH, IO, LS
 
-CYCLONE   provide a list of annual cyclone numbers (typically 01-99 but three-digit numbers are also observed)
+* CYCLONE   provide a list of annual cyclone numbers (typically 01-99 but three-digit numbers are also observed)
 
-DLAND_FILE  provide the path to the dland file you wish to use, the default value is the default set in the MET config file
+* DLAND_FILE  provide the path to the dland file you wish to use, the default value is the default set in the MET config file
 
 
 
