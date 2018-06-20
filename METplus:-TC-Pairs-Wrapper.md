@@ -65,8 +65,6 @@ where you replace the /path/to with the appropriate location for
 
 * BDECK_FILE_PREFIX   verify that this is set to 'bmlq'
 
-* OVERWRITE_TRACK     set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
-
 * TRACK_DATA_MOD_FORCE_OVERWRITE  set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
 * TC_PAIRS_FORCE_OVERWRITE  set to 'yes' if you wish to have the output overwritten upon subsequent runs, 'no' otherwise
@@ -103,8 +101,6 @@ where you replace the /path/to with the appropriate location for
 * INIT_EXCLUDE   a list of times in YYYYMMDD format you want to explicitly exclude from your evaluation
 
 * TRACK_TYPE     verify that this is NOT set to 'extra_tropical_cyclone'
-
-* OVERWRITE_TRACK     set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
 * TRACK_DATA_MOD_FORCE_OVERWRITE  set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
