@@ -102,7 +102,7 @@ where you replace the /path/to with the appropriate location for
 
 * INIT_EXCLUDE   a list of times in YYYYMMDD format you want to explicitly exclude from your evaluation
 
-* TRACK_TYPE     verify that this is set to 'extra_tropical_cyclone'
+* TRACK_TYPE     verify that this is NOT set to 'extra_tropical_cyclone'
 
 * OVERWRITE_TRACK     set to 'yes' if you wish to have this overwritten upon subsequent runs, 'no' otherwise
 
