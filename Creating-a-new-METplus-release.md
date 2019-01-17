@@ -8,6 +8,7 @@ These are instructions to create a new release of METplus.
 
 ### Update version number
 For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3)
+
 We need to update the instructions here to have a set process for updating the version number.
 Maybe develop branch will have 2.0.2-dev until we create a release, then the code tagged in the release has 2.0.3 and we update develop branch to have 2.0.3-dev so we can discern a stable release version from code that is under development. We should also have bugfix releases documented this way. 
 
@@ -18,6 +19,7 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 ### Merge develop branch into master branch and reconcile any conflicts
 git clone http://github.com/NCAR/METplus
+
 git merge origin/develop
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
