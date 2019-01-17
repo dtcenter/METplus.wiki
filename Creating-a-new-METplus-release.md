@@ -36,9 +36,10 @@ git merge master
 git push origin develop
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
-* Choose release name (i.e. METplus-2.0.3)
+* Go to Releases on GitHub and click 'Draft a new release'
+* Set tag based on version (i.e. v2.0.3)
 * Set branch name to master
-* Name tag based on version (i.e. v2.0.3)
+* Choose release name (i.e. METplus-2.0.3)
+* Add release notes from METplus User's Guide to notes section
 * Attach METplus User's Guide PDF
 * Attach sample data tarballs
-* Add release notes from METplus User's Guide to notes section
