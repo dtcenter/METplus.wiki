@@ -20,20 +20,22 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 ### Merge develop branch into master branch and reconcile any conflicts
 * Get the repository and merge develop into master
 
+`git clone http://github.com/NCAR/METplus METplus-2.0.3`
 
-    git clone http://github.com/NCAR/METplus METplus_v2.0.3
+`cd METplus-2.0.3`
 
-    cd METplus-v2.0.3
-
-    git merge origin/develop
+`git merge origin/develop`
 
 * You will need to resolve any conflicts that arise and commit the changes.
 * Run tests to ensure merge didn't break any functionality (We need to refine this process so everyone can run all of the tests.)
 * Publish master to GitHub by running git push origin master
 * Bring develop branch up to date
-git checkout develop
-git merge master
-git push origin develop
+
+`git checkout develop`
+
+`git merge master`
+
+`git push origin develop`
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
