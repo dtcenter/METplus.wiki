@@ -18,12 +18,27 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 * For a major release, remove previous version's release notes, i.e. for 3.0 release, remove all 2.0 notes and start 3.0 section
 
 ### Merge develop branch into master branch and reconcile any conflicts
-git clone http://github.com/NCAR/METplus
+* Get the repository and merge develop into master
+
+
+    git clone http://github.com/NCAR/METplus METplus_v2.0.3
+
+    cd METplus-v2.0.3
+
+    git merge origin/develop
+
+* You will need to resolve any conflicts that arise and commit the changes.
+* Run tests to ensure merge didn't break any functionality (We need to refine this process so everyone can run all of the tests.)
+* Publish master to GitHub by running git push origin master
+* Bring develop branch up to date
 git checkout develop
-git checkout master
-git merge develop
+git merge master
+git push origin develop
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
+* Choose release name (i.e. METplus-2.0.3)
+* Set branch name to master
+* Name tag based on version (i.e. v2.0.3)
 * Attach METplus User's Guide PDF
 * Attach sample data tarballs
 * Add release notes from METplus User's Guide to notes section
