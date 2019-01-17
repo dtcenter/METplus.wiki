@@ -19,8 +19,9 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 ### Merge develop branch into master branch and reconcile any conflicts
 git clone http://github.com/NCAR/METplus
-
-git merge origin/develop
+git checkout develop
+git checkout master
+git merge develop
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Attach METplus User's Guide PDF
