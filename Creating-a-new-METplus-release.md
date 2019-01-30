@@ -29,6 +29,9 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 * You will need to resolve any conflicts that arise and commit the changes.
 * Run tests to ensure merge didn't break any functionality (We need to refine this process so everyone can run all of the tests.)
 * Publish master to GitHub by running git push origin master
+
+`git push origin master`
+
 * Bring develop branch up to date
 
 `git checkout develop`
