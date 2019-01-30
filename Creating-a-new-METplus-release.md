@@ -35,7 +35,10 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 `git merge master`
 
+* Update doc/version to be 2.0.3-dev do distinguish released version from develop
+
 `git push origin develop`
+
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
