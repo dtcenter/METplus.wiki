@@ -40,6 +40,10 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 * Update doc/version to be 2.0.3-dev do distinguish released version from develop
 
+`emacs doc/version`
+
+* Push changes to develop branch
+
 `git push origin develop`
 
 
