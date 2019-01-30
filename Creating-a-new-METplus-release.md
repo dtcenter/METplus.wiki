@@ -42,6 +42,10 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 `emacs doc/version`
 
+`git add doc/version`
+
+`git commit -m "Update version to 2.0.4-dev to distinguish release from version with new development"`
+
 * Push changes to develop branch
 
 `git push origin develop`
