@@ -4,6 +4,7 @@ These are instructions to create a new release of METplus.
 * Update version number
 * Update METplus User's Guide
 * Merge develop branch into master branch and reconcile any conflicts
+* Regenerate sample data tarballs
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 
 ### Update version number
@@ -50,6 +51,9 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 `git push origin develop`
 
+
+### Regenerate sample data tarballs
+Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. Before a release, remove the sample data tarballs and regenerate them from the directories to ensure all new data files make it into the release.
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
