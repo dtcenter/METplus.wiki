@@ -2,6 +2,7 @@ These are instructions to create a new release of METplus.
 
 ### Steps:
 * Update version number
+* Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * Run internal_tests/METplus_conf_util.py to see if any new conf items have been added
 * Update METplus User's Guide
 * Merge develop branch into master branch and reconcile any conflicts
