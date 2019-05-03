@@ -3,7 +3,7 @@ These are instructions to create a new release of METplus.
 ### Steps:
 * Update version number
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
-* Run internal_tests/METplus_conf_util.py to see if any new conf items have been added
+* Update METplus config files
 * Update METplus User's Guide
 * Merge develop branch into master branch and reconcile any conflicts
 * Regenerate sample data tarballs
@@ -21,6 +21,15 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 * Compare each MET config file in the repository (in parm/use_cases/<use_case>/met_config) to the default shared configs
 * Add any default values from the shared config that are not listed in the config files in the repository
 * Update the commented-out version number at the bottom of the file to reflect the version of MET you used
+
+### Update METplus config files
+#### Review wrappers to make sure all configs read are documented
+* Most wrappers have a create_c_dict function towards the top of the class that reads from the config and populates a dictionary to be used in the wrapper. This is a good reference to see which config variables are being used.
+* All wrappers now name the config object 'config' so searching for 'self.config' or 'config.get' is a good way to see other instances in the wrappers where config variables are used.
+#### Run internal_tests/METplus_conf_util.py to see if any new conf items have been added
+* Run 'python internal_tests/METplus_conf_util.py check' to see differences
+* Run 'python internal_tests/METplus_conf_util.py update' to update static file with changes
+* Note this utility parses the parm directory to see which config variables are current being used. This is useful to see which deprecated config variables need to be removed from the parm directory and which new configs should be added as defaults.
 
 ### Update METplus User's Guide
 * Update top level file to show latest release number and date of the release
@@ -72,3 +81,5 @@ Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each 
 * Add release notes from METplus User's Guide to notes section
 * Attach METplus User's Guide PDF
 * Attach sample data tarballs
+
+### Add latest release notes to wiki page that contains all release notes history
