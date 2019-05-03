@@ -18,13 +18,13 @@ This page contains all of the release notes for METplus Wrappers.
 
 * MET configuration files updated to contain new default values that were recently added
 
-* Current time environment variables set to be used in MET or METplus config files if needed (See section describing Timing Control [sec:SC_Timing_Control]).
+* Current time environment variables set to be used in MET or METplus config files if needed (See section describing Timing Control).
 
 * Added INIT_SEQ for looping by valid time to calculate forecast lead list (instead of specifying with LEAD_SEQ)
 
-* Adding window begin and end variables for individual wrappers instead of having the same window for every wrapper (See OBS_WINDOW_BEGIN and OBS_WINDOW_END in section describing A-Z Config Glossary[sec:SC_AZ_Config_Glossary])
+* Adding window begin and end variables for individual wrappers instead of having the same window for every wrapper (See OBS_WINDOW_BEGIN and OBS_WINDOW_END in section describing A-Z Config Glossary)
 
-* Added option to skip processing of a file in some wrappers (i.e. pb2nc or regrid_data_plane) if the output file already exists (See PB2NC_SKIP_IF_OUTPUT_EXISTS in section describing A-Z Config Glossary [sec:SC_AZ_Config_Glossary])
+* Added option to skip processing of a file in some wrappers (i.e. pb2nc or regrid_data_plane) if the output file already exists (See PB2NC_SKIP_IF_OUTPUT_EXISTS in section describing A-Z Config Glossary)
 
 ## Wrapper specific:
 
@@ -62,15 +62,15 @@ This page contains all of the release notes for METplus Wrappers.
 
 * SeriesByLead
 
-    * Changed configuration names for forecast hour to more closely match other wrappers (See LEAD_SEQ_[N], LEAD_SEQ_[N]_LABEL, SERIES_BY_LEAD_GROUP_FCSTS, and LEAD_SEQ in section describing A-Z Config Glossary [sec:SC_AZ_Config_Glossary])
+    * Changed configuration names for forecast hour to more closely match other wrappers (See LEAD_SEQ_[N], LEAD_SEQ_[N]_LABEL, SERIES_BY_LEAD_GROUP_FCSTS, and LEAD_SEQ in section describing A-Z Config Glossary)
 
 ## General:
 
-* Improved string template substitution and extraction functionality to be more flexible and to allow time shifting/truncating (See section describing Directory and Filename Template Info [sec:SC_Directory_and_Filename_Template_Info])
+* Improved string template substitution and extraction functionality to be more flexible and to allow time shifting/truncating (See section describing Directory and Filename Template Info)
 
 • Improve timed handling so filename templates can be more flexible
 
-• Added 'now' time item to allow start and end time of run to be defined relative to the current time at execution (See section describing Timing Control [sec:SC_Timing_Control])
+• Added 'now' time item to allow start and end time of run to be defined relative to the current time at execution (See section describing Timing Control)
 
 • Logfiles now contains METplus version number and start/end logs to easily discern multiple runs within a single log file
 
