@@ -16,6 +16,12 @@ For now, I created a text file in doc directory called 'version' that contains t
 We need to update the instructions here to have a set process for updating the version number.
 Maybe develop branch will have 2.0.2-dev until we create a release, then the code tagged in the release has 2.0.3 and we update develop branch to have 2.0.3-dev so we can discern a stable release version from code that is under development. We should also have bugfix releases documented this way. 
 
+### Update MET config files in the METplus repository (met_config directories) to match next release of MET
+* Refer to the latest MET release shared config directory i.e. met-8.0/share/met/config
+* Compare each MET config file in the repository (in parm/use_cases/<use_case>/met_config) to the default shared configs
+* Add any default values from the shared config that are not listed in the config files in the repository
+* Update the commented-out version number at the bottom of the file to reflect the version of MET you used
+
 ### Update METplus User's Guide
 * Update top level file to show latest release number and date of the release
 * Update Foreword file with release notes (change list)
