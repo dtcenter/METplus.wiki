@@ -83,3 +83,4 @@ Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each 
 * Attach sample data tarballs
 
 ### Add latest release notes to wiki page that contains all release notes history
+https://github.com/NCAR/METplus/wiki/Release-Notes
