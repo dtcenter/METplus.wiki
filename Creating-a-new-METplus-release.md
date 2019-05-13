@@ -10,6 +10,7 @@ These are instructions to create a new release of METplus.
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
 * Change version number for develop branch to release-dev (i.e. dev = 2.0.3-dev if released 2.0.3)
+* Clean up old branches and tags that are no longer needed
 
 ### Update version number
 For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3)
