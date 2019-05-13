@@ -5,7 +5,7 @@ These are instructions to create a new release of METplus.
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * Update METplus config files
 * Update METplus User's Guide
-* Merge develop branch into master branch and reconcile any conflicts
+* Merge develop branch into master_vX.Y branch and reconcile any conflicts
 * Regenerate sample data tarballs
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
@@ -37,8 +37,9 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 * Update Foreword file with release notes (change list)
 * For a major release, remove previous version's release notes, i.e. for 3.0 release, remove all 2.0 notes and start 3.0 section
 
-### Merge develop branch into master branch and reconcile any conflicts
-* Get the repository and merge develop into master
+### Merge develop branch into master_v.X.Y branch and reconcile any conflicts
+NOTE: Instructions must be changed to use master_vX.Y branch instead of master. Review these steps carefully as they have not been executed before!
+* Get the repository and merge develop into master_vX.Y
 
 `git clone http://github.com/NCAR/METplus METplus-2.0.3`
 
@@ -48,15 +49,15 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 * You will need to resolve any conflicts that arise and commit the changes.
 * Run tests to ensure merge didn't break any functionality (We need to refine this process so everyone can run all of the tests.)
-* Publish master to GitHub by running git push origin master
+* Publish master to GitHub by running git push origin master_v2.0
 
-`git push origin master`
+`git push origin master_v2.0`
 
 * Bring develop branch up to date
 
 `git checkout develop`
 
-`git merge master`
+`git merge master_v2.0`
 
 * Update doc/version to be 2.0.3-dev do distinguish released version from develop
 
@@ -77,7 +78,7 @@ Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
 * Set tag based on version (i.e. v2.0.3)
-* Set branch name to master
+* Set branch name to master_vX.Y
 * Choose release name (i.e. METplus-2.0.3)
 * Add release notes from METplus User's Guide to notes section
 * Attach METplus User's Guide PDF
