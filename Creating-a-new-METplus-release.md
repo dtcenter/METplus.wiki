@@ -1,6 +1,6 @@
 These are instructions to create a new release of METplus.
 
-### Steps:
+### Scheduled Release Steps:
 * Update version number
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * Update METplus config files
@@ -11,6 +11,13 @@ These are instructions to create a new release of METplus.
 * Add latest release notes to wiki page that contains all release notes history
 * Change version number for develop branch to release-dev (i.e. dev = 2.0.3-dev if released 2.0.3)
 * Change the default branch to the new master_vX.Y branch
+* Clean up old branches and tags that are no longer needed
+
+### Bugfix Release Steps:
+* Update version number
+* Merge bugfix branch into master_vX.Y branch and reconcile any conflicts
+* Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
+* Add latest release notes to wiki page that contains all release notes history
 * Clean up old branches and tags that are no longer needed
 
 ### Update version number
