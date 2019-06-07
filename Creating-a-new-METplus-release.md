@@ -90,7 +90,7 @@ Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each 
 * Set tag based on version (i.e. v2.0.3)
 * Set branch name to master_vX.Y
 * Choose release name (i.e. METplus-2.0.3)
-* Add release notes from METplus User's Guide to notes section
+* Add release notes from METplus User's Guide to notes section (export as PDF (pdflatex)
 * Attach METplus User's Guide PDF
 * Attach sample data tarballs
 
