@@ -5,7 +5,8 @@ These are instructions to create a new release of METplus.
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * Update METplus config files
 * Update METplus User's Guide
-* Merge develop branch into master_vX.Y branch and reconcile any conflicts
+* ~~Merge develop branch into master_vX.Y branch and reconcile any conflicts~~
+* Duplicate develop branch into master_vX.Y branch
 * Regenerate sample data tarballs
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
@@ -49,6 +50,11 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 
 ### Merge develop branch into master_v.X.Y branch and reconcile any conflicts
 NOTE: Instructions must be changed to use master_vX.Y branch instead of master. Review these steps carefully as they have not been executed before!
+* **For a non bug fix release**
+* change branch to develop  - `git checkout -b develop`
+* create new master branch - `git checkout -b master_vX.Y`
+* push to github - `git push origin master_vX.Y`
+* **For a bug fix or other release**
 * Get the repository and merge develop into master_vX.Y
 
 `git clone http://github.com/NCAR/METplus METplus-2.0.3`
@@ -93,6 +99,10 @@ Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each 
 * Add release notes from METplus User's Guide to notes section (export as PDF (pdflatex)
 * Attach METplus User's Guide PDF
 * Attach sample data tarballs
+* Change default branch on github to the new master_vX.Y branch
+`https://github.com/NCAR/METplus` ->
+`Settings` -> `Branches` tab on left -> change the drop down to new branch
+
 
 ### Add latest release notes to wiki page that contains all release notes history
 https://github.com/NCAR/METplus/wiki/Release-Notes
