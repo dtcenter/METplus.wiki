@@ -89,7 +89,7 @@ NOTE: Instructions must be changed to use master_vX.Y branch instead of master. 
 
 
 ### Regenerate sample data tarballs
-Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. Before a release, remove the sample data tarballs and regenerate them from the directories to ensure all new data files make it into the release.
+Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. Before a release, remove the sample data tarballs and regenerate them from the directories to ensure all new data files make it into the release. We should include the version number of the new release in the tarball name for clarity, i.e. sample_data-grid_to_grid-2.2.tgz. If including met_data (only needed for an in-person tutorial as of now), include the version of MET that corresponds to the data, i.e. sample_data-met_data-8.1.tgz.
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
