@@ -46,13 +46,6 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 ## Instructions/How-To's
 [Adding New Wrappers](https://github.com/NCAR/METplus/wiki/Adding-New-Wrappers-to-MET-)
 
-
-Filtering data via MET tc_stat:
-* [run_tc_stat.py](https://github.com/NCAR/METplus/wiki/Initial-How-to-for-run_tc_stat.py)
-
-Initial test for Alpha METplus
-* [Initial Test Documentation](https://github.com/NCAR/METplus/wiki/Documentation-for-Initial-Test)
-
 ## Design Docs
 * [Original code layout](https://github.com/NCAR/METplus/wiki/Original-Code-Layout)
 * [Python Code Layout for Alpha version](https://github.com/NCAR/METplus/wiki/Python-Code-Layout)
