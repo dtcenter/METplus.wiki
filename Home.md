@@ -58,10 +58,6 @@ Initial test for Alpha METplus
 * [Python Code Layout for Alpha version](https://github.com/NCAR/METplus/wiki/Python-Code-Layout)
 * [Activity and Sequence Diagrams](https://github.com/NCAR/METplus/wiki/Activity-and-Sequence-Diagrams)
 
-## Notes
-* [Refined requirements and tasks from Meeting with Tara on November 29, 2016](https://github.com/NCAR/METplus/wiki/Refined-requirements-and-tasks-from-Meeting-with-Tara-on-November-29,-2016)
-* [Requirements from Meeting with Brian Colle on October 12, 2016](https://github.com/NCAR/METplus/wiki/Requirements-from-Meeting-with-Brian-Colle-on-October-12,-2016)
-* [Initial logging](https://github.com/NCAR/METplus/wiki/Initial-Logging-Design)
 
 ## GitHub Repository 
 [GitHub Repo Information](https://github.com/NCAR/METplus/wiki/GitHub-Repo-Information)
