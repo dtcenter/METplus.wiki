@@ -7,6 +7,8 @@ https://portingguide.readthedocs.io/en/latest/index.html <br>
 https://python-future.org <br>
 http://python3porting.com/2to3.html
 
+[Python 2 to Python 3 Cheat Sheet](http://python-future.org/compatible_idioms.html)
+
 TESTED Python 3.6.0, METplus 2.2, MET 8.1
 
 -----------------------
