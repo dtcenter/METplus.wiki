@@ -123,6 +123,17 @@ If you run pytest again ... there are no warnings.
 /home/jfrimel/METplus/ush/met_util.py:563
   /home/jfrimel/METplus/ush/met_util.py:563: DeprecationWarning: invalid escape sequence \A
     if not re.match('(?i)\A(?:(%+[a-z])+)\Z', log_timestamp_template):
+
+'\\nRevision: (\d+)\\n'
+Python 3 interprets string literals as Unicode strings, and therefore your \d is treated as an escaped Unicode character.
+
+Declare your RegEx pattern as a raw string instead by prepending r, as below:
+
+This also means you can drop the escapes for \n , like so, 
+since these will just be parsed as newline characters by re.
+
+r'\nRevision: (\d+)\n'
+
 </pre>
 
 ------------------------
