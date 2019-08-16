@@ -7,6 +7,7 @@
 
 # References
 ## Python
+* [Replicating Python 3.6.3 environment for METplus]
 * [METplus python 2 to 3 porting](https://github.com/NCAR/METplus/wiki/METplus-Python-2-to-3-porting)
 * [Python 2 to Python 3 Cheat Sheet](http://python-future.org/compatible_idioms.html)
 * [Conda + Python + Jupyter Notebook Instructions](https://github.com/NCAR/METPlus/wiki/Conda%20+%20Python%20+%20Jupyter%20Notebook%20Instructions)  
