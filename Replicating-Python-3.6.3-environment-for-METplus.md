@@ -12,12 +12,16 @@ Replicating a Python 3.x environment using miniconda3 (instructions for bash she
 
     
     You will see something like this (base)username@host:  
-    where the (base) indicates you are at the base conda environment
+    where the (base) indicates you are at the base conda environment that contains the basic packages for your version of Python.
+
+    **Note**
+    
+     your prompt may look different, based on how you or your system administrator set up your .bashrc
+     
 
 
-4.  From the base conda environment, you can create new environments using the create -n <your env name> [packages] [-c <conda channel>]
 
-    or use the environment.yml file found in the repository under the METplus directory:
+4.  From the base conda environment, you can create the Python 3.x environment used by METplus via the environment.yml file found in the repository (under the METplus directory):
 
 
     _conda env create -f environment.yml_
