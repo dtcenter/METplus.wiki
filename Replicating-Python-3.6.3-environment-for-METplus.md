@@ -14,9 +14,7 @@ Replicating a Python 3.x environment using miniconda3 (instructions for bash she
     You will see something like this (base)username@host:  
     where the (base) indicates you are at the base conda environment that contains the basic packages for your version of Python.
 
-    **Note**
-
-***
+    **Note**:
 
     
      your prompt may look different, based on how you or your system administrator set up your .bashrc
