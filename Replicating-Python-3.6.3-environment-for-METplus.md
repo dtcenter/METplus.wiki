@@ -25,13 +25,13 @@ Replicating a Python 3.x environment using miniconda3 (instructions for bash she
 
    This may take a few minutes to install all the packages specified in the environment.yml file.
 
-5.  To activate the environment (i.e. start working in a Python 3.6.3 environment for METplus), enter the following from the (base) prompt:
+5.  To activate the environment (i.e. start working in a Python 3 environment for METplus), enter the following from the (base) prompt:
 
-      _conda activate <name of env>_
+      _conda activate **name-of-env**_
 
-      Where <name of env> is found at the top of the environment.yml file:
+      Where **name-of-env** is found at the top of the environment.yml file:
           e.g.
-          name: py3.6.3
+          _name: py3.6.3_
       
 
 
