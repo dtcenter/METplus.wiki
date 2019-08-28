@@ -32,6 +32,6 @@
 
 *  _pylint_ is run on contributed code to ensure "clean coding" practices are followed 
 
-* create and commit relevant tests using _pytest_
+* create and commit relevant tests using _pytest_: https://pytest.org
 
  
