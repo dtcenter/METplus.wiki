@@ -4,6 +4,8 @@
 
     * based on Google Python coding standards
 
+        * Google Python Style Guide:  https://google.github.io/styleguide/pyguide.html
+
     * version 2016a found in METplus Github repository:
 
         * clone the repository at https://github.com/NCAR/METplus
