@@ -8,7 +8,7 @@
 
         * clone the repository at https://github.com/NCAR/METplus
 
-        * found at METplus/doc/NCEP_Coding_Standards.pdf
+        * NCEP_Coding_Standards.pdf is found under the METplus/doc directory
 
 * NCO WCOSS Implementation Standards for directory structure:
 
@@ -23,5 +23,13 @@
     * use _pycodestyle_ to verify 
 
 *  Document code with docstrings
+
+## Best Practices:
+
+* If developing without using an IDE (ie you are using a text editor), run _pycodestyle_ to ensure PEP8 is being followed
+
+*  _pylint_ is run on contributed code to ensure "clean coding" practices are followed 
+
+* create and commit relevant tests using _pytest_
 
  
