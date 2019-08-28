@@ -6,7 +6,9 @@
 
     * version 2016a found in METplus Github repository:
 
-        * https://github.com/NCAR/METplus/doc/NCEP_Coding_Standards.pdf
+        * clone the repository at https://github.com/NCAR/METplus
+
+        * found at METplus/doc/NCEP_Coding_Standards.pdf
 
 * NCO WCOSS Implementation Standards for directory structure:
 
