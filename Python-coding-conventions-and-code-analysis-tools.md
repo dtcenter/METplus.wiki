@@ -32,6 +32,8 @@
 
 *  _pylint_ is run on contributed code to ensure "clean coding" practices are followed 
 
-* create and commit relevant tests using _pytest_ framework: https://pytest.org
+* create relevant tests using _pytest_ framework: https://pytest.org
+
+* commit any tests to the METplus repository
 
  
