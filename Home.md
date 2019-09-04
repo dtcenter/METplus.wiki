@@ -48,11 +48,5 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 ## Instructions/How-To's
 [Adding New Wrappers](https://github.com/NCAR/METplus/wiki/Adding-New-Wrappers-to-MET-)
 
-## Design Docs
-* [Original code layout](https://github.com/NCAR/METplus/wiki/Original-Code-Layout)
-* [Python Code Layout for Alpha version](https://github.com/NCAR/METplus/wiki/Python-Code-Layout)
-* [Activity and Sequence Diagrams](https://github.com/NCAR/METplus/wiki/Activity-and-Sequence-Diagrams)
-
-
 ## GitHub Repository 
 [GitHub Repo Information](https://github.com/NCAR/METplus/wiki/GitHub-Repo-Information)
