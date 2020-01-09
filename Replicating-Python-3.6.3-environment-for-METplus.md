@@ -38,7 +38,7 @@ Replicating a Python 3.x environment using miniconda3 (instructions for bash she
 
       Where **name-of-env** is found at the top of the environment.yml file:
           e.g.
-          _name: py3.6.3_
+          _name: mini3.6.3_
       
 
 
