@@ -83,8 +83,8 @@ Diagram outlining GitHub process for developers:
  
 
    * perform _**git remote -v**_ again, now you should see something like the following:  
-      origin  https://github.com/bikegeek/METplus.git (fetch)  
-      origin  https://github.com/bikegeek/METplus.git (push)  
+      origin  https://github.com/your-user-name/METplus.git (fetch)  
+      origin  https://github.com/your-user-name/METplus.git (push)  
       upstream        https://github.com/NCAR/METplus.git (fetch)  
       upstream        https://github.com/NCAR/METplus.git (push)  
 
