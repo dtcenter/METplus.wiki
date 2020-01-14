@@ -38,7 +38,7 @@
     git pull
 
 
-### For Developers
+### For Contributors
 1. Fork a copy of the NCAR/METplus code into your own GitHub repo, then clone from your GitHub repo to your local machine and make any changes. 
 
 2. When you want to save your work in progress, you can check into your GitHub repo.
