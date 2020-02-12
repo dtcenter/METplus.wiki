@@ -31,7 +31,6 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 
 (NOTE: use the cname for eyewall when creating an ssh tunnel)
 
-* [Conda Cheetsheet](http://conda.pydata.org/docs/_downloads/conda-cheatsheet.pdf)
 
 ## HWRF Python Scripting documentation:
 
