@@ -51,7 +51,7 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 ### Merge develop branch into master_v.X.Y branch and reconcile any conflicts
 NOTE: Instructions must be changed to use master_vX.Y branch instead of master. Review these steps carefully as they have not been executed before!
 * **For a non bug fix release**
-* change branch to develop  - `git checkout -b develop`
+* change branch to develop  - `git checkout develop`
 * create new master branch - `git checkout -b master_vX.Y`
 * push to github - `git push origin master_vX.Y`
 * **For a bug fix or other release**
