@@ -11,6 +11,10 @@ This page contains all of the release notes for METplus Wrappers.
     * <APP>_OUTPUT_PREFIX for GridStat, PointStat, …
 
 
+## Wrapper specific
+* New wrapper: ASCII2NC (#263)
+* CustomIngester wrapper added to allow python embedding for multiple data sources (#281)
+* New wrapper: SeriesAnalysis (#381)
 
 
 
