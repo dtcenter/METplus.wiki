@@ -1,5 +1,8 @@
 This page contains all of the release notes for METplus Wrappers.
 
+# METplus Wrappers v3.0 Release Notes:
+## Configuration:
+* Configuration Name Changes: Many configuration variable names have changed to conform to naming conventions (#306, #312, ...). If a deprecated configuration variable is passed into METplus, an error report with a list of variables that need to change will be output. Most of these changes can be remedied with a simple find and replace command. When this is the case, a file named 'sed_commands.txt' will be created in the location defined by OUTPUT_BASE that can be used to help determine what needs to change. A utility script called validate_config.py was also added to help with this transition. The script can be run in place of master_metplus.py (using -c <config_file> format). The script will prompt the user asking to approve running a command to replace a variable name one-by-one. There may be other configuration changes that are not as simple as a find and replace commands. See the METplus User's Guide for more information regarding these changes.
 
 
 # METplus Wrappers v2.2 Release Notes:
