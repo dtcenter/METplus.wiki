@@ -20,8 +20,7 @@ This page contains all of the release notes for METplus Wrappers.
 
 * Python Embedding
     * Support python embedding in SeriesAnalysis, EnsembleStat,and MTD (multiple input files)
-    * Added support for python embedding to supply gridded input data to MET tools (PcpCombine, GridStat,   
-      PointStat (gridded data only), RegridDataPlane…
+    * Added support for python embedding to supply gridded input data to MET tools (PcpCombine, GridStat,  PointStat (gridded data only), RegridDataPlane…
 
 
 
