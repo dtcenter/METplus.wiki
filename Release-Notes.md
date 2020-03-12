@@ -12,9 +12,10 @@ This page contains all of the release notes for METplus Wrappers.
 
 
 ## Wrapper specific
-* New wrapper: ASCII2NC (#263)
+* New wrapper: 
+    * ASCII2NC (#263)
+    * SeriesAnalysis (#381)
 * CustomIngester wrapper added to allow python embedding for multiple data sources (#281)
-* New wrapper: SeriesAnalysis (#381)
 
 ## General
 
