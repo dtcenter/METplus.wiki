@@ -16,7 +16,12 @@ This page contains all of the release notes for METplus Wrappers.
 * CustomIngester wrapper added to allow python embedding for multiple data sources (#281)
 * New wrapper: SeriesAnalysis (#381)
 
+## General
 
+* Python Embedding
+    * Support python embedding in SeriesAnalysis, EnsembleStat,and MTD (multiple input files)
+    * Added support for python embedding to supply gridded input data to MET tools (PcpCombine, GridStat,   
+      PointStat (gridded data only), RegridDataPlane…
 
 
 
