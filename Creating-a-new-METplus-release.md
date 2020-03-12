@@ -1,7 +1,10 @@
 These are instructions to create a new release of METplus.
 
 ### Scheduled Release Steps:
-* Update version number
+* Update version number in the file named 'version'
+    * This file's purpose is to help identify the version of the release 
+    * In earlier releases, this is located in the doc directory
+    * As of MET v3.0, the file is located in the docs directory
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * Update METplus config files
 * Update METplus User's Guide
@@ -30,7 +33,10 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 ### Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * This is only done if there is also a new version of MET that corresponds to this release
 * Refer to the latest MET release shared config directory i.e. met-8.0/share/met/config
-* Compare each MET config file in the repository (in parm/use_cases/<use_case>/met_config) to the default shared configs
+* Compare each MET config file in the repository (in parm/use_cases/model_applications and parm/use_cases/met_tool_wrapper) to the default shared configs
+    * If you are migrating to met-v9.0 and met-v8.1 was the previous version:
+        * running _grep -ir V8.1 * _ will indicate which MET config files are still set to the previous MET release.
+        * replace with the appropriate version:  e.g. _version = "V9.0";_
 * Add any default values from the shared config that are not listed in the config files in the repository
 * Update the commented-out version number at the bottom of the file to reflect the version of MET you used
 
