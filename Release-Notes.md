@@ -26,6 +26,36 @@ This page contains all of the release notes for METplus Wrappers.
         * PointStat (gridded data only)
         * RegridDataPlane…
 
+* Logging:
+    * Enhanced log output to include MET command and required environment variables in the MET tool log file. (#374)
+
+    * Improved logging to help debugging by listing expected file path, reporting error count for each wrapper, ... (#289)
+
+* Documentation:
+    * Documentation moved online using GitHub Pages and completely renamed, no PDF option (to be addressed in future release)
+    * Addition of contributor/developer guide as part of documentation
+
+* Refactor:
+    * Reorganization of use case directory structure
+    * Support wrapper specific field info lists (#378)
+* User environment variables ([user_env_vars]) and [FCST/OBS]_VAR<n>_[NAME/LEVEL/OPTIONS] now support filename template syntax, i.e. {valid?fmt=%Y%m%d%H} (#267)
+* PCPCombine now supports bucket dumping (#305)
+* Added support for month, year, and sub-hourly intervals for [INIT/VALID]_INCREMENT and LEAD_SEQ (#292, #298)
+* Support gaussian command line arguments through RegridDataPlane wrapper (#367)
+* Allow user defined string list to call tools multiple times per run time (#383)
+* PcpCombine now supports custom user-defined commands to build atypical use case calls (#212)
+
+## Bugfixes:
+* Bugfix: ExtractTiles wrapper now checks for empty file list rather than an empty directory,  (#277)
+* Bugfix: PcpCombine subtract mode will call add method with 1 file if processing accumulation data and the lead time is equal to the desired accumulation
+* Bugfix: PcpCombine add mode forecast GRIB input
+* Bugfix: PcpCombine sum mode no longer fails when input level is not explicitly specified
+* Bugfix: Feature relative config files no longer defines variable names and levels via VAR_LIST. Now employ the same syntax as other wrappers: BOTH_VAR1_NAME, BOTH_VAR1_LEVELS, BOTH_VAR2_NAME, BOTH_VAR2_LEVELS, etc. (#143)
+* Bugfix: SeriesAnalysis wrappers, use the STAGING_DIR rather than the TMP dir for storing intermediate files and remove these files before exiting the wrapper. (#341)
+* Bugfix: SeriesByLead wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#332)
+* Bugfix: SeriesByInit wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#333)
+* Bugfix: PCPCombine - Allow additional field information arguments when running ADD mode (#390)
+
 
 
 
