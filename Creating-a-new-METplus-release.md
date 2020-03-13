@@ -34,11 +34,11 @@ Maybe develop branch will have 2.0.2-dev until we create a release, then the cod
 * This is only done if there is also a new version of MET that corresponds to this release
 * Refer to the latest MET release shared config directory i.e. met-8.0/share/met/config
 * Compare each MET config file in the repository (in parm/use_cases/model_applications and parm/use_cases/met_tool_wrapper) to the default shared configs
-    * If you are migrating to met-v9.0 and met-v8.1 was the previous version:
-        * running `grep -ir V8.1 *` will indicate which MET config files are still set to the previous MET release.
-        * replace with the appropriate version:  e.g. `version = "V9.0";`
 * Add any default values from the shared config that are not listed in the config files in the repository
 * Update the commented-out version number at the bottom of the file to reflect the version of MET you used
+    * If you are migrating to met-v9.0 and met-v8.1 was the previous version:
+        * running `grep -ir V8.1 *` from the parm/use_cases/model_applications and parm/use_cases/met_tool_wrapper directories will indicate which MET config files are still set to the previous MET release.
+        * replace with the appropriate version:  e.g. `version = "V9.0";` would replace `version = "V8.1";` in the MET config files identified by running the grep command
 
 ### Update METplus config files
 #### Review wrappers to make sure all configs read are documented
