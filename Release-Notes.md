@@ -2,63 +2,61 @@ This page contains all of the release notes for METplus Wrappers.
 
 # METplus Wrappers v3.0 Release Notes:
 
-## Configuration:
-
-* Configuration Name Changes: 
-    * Many configuration variable names have changed to conform to naming conventions (#306, #312, ...). If a deprecated configuration variable is passed into METplus, an error report with a list of variables that need to change will be output. Most of these changes can be remedied with a simple find and replace command. When this is the case, a file named 'sed_commands.txt' will be created in the location defined by OUTPUT_BASE that can be used to help determine what needs to change. A utility script called validate_config.py was also added to help with this transition. The script can be run in place of master_metplus.py (using -c <config_file> format). The script will prompt the user asking to approve running a command to replace a variable name one-by-one. There may be other configuration changes that are not as simple as a find and replace commands. See the METplus User's Guide for more information regarding these changes.
-
-* New General configuration options:
-    * <APP>_REGRID_TO_GRID options for GridStat, EnsembleStat, MODE, MTD, SeriesAnalysis (#339)
-    * <APP>_OUTPUT_PREFIX for GridStat, PointStat, …
-
-
-## Wrapper specific
-* New wrapper: 
-    * ASCII2NC (#263)
-    * SeriesAnalysis (#381)
-* CustomIngester wrapper added to allow python embedding for multiple data sources (#281)
-
 ## General
-
-* Python Embedding
-    * Support python embedding in SeriesAnalysis, EnsembleStat,and MTD (multiple input files)
-    * Added support for python embedding to supply gridded input data to MET tools:
-        * PcpCombine
-        * GridStat
-        * PointStat (gridded data only)
-        * RegridDataPlane…
-
+* Moved to using Python 3.6.3 or higher.
+* Reorganization of use case directory structure - see https://ncar.github.io/METplus/Users_Guide/usecases.html
+* Support for Python Embedding:
+    * For supplying gridded input data to MET tools: PCPCombine, RegridDataPlane, PointStat, etc.
+    * For MET tools that accept multiple input files: SeriesAnalysis, EnsembleStat,and MTD
+    * For reading point observations via ASCII2NC
+* Documentation moved online using GitHub Pages: https://ncar.github.io/METplus
+    * Addition of Contributor's Guide
 * Logging:
     * Enhanced log output to include MET command and required environment variables in the MET tool log file. (#374)
+    * Improved logging to help debugging by listing expected file path and reporting error count for each wrapper (#289)
 
-    * Improved logging to help debugging by listing expected file path, reporting error count for each wrapper, ... (#289)
 
-* Documentation:
-    * Documentation moved online using GitHub Pages and completely renamed, no PDF option (to be addressed in future release)
-    * Addition of contributor/developer guide as part of documentation
+## Wrapper Specific
+* ASCII2NC (#263)
+    * New wrapper
+* SeriesAnalysis (#381)
+    * New wrapper
+* PyEmbedIngester (#281)
+    * New wrapper
+    * Added to allow python embedding for multiple data sources
+* PcpCombine
+    * Supports custom user-defined commands to build atypical use case calls (#212)
+    * Supports bucket dumping (#305)
+    * Supports constant initialization time for processing forecast data
+* PB2NC
+    * New configuration variables PB2NC_VALID_[BEG/END] to set -valid_beg and -valid_end command line args (#338)
+* PointStat
+    * New configuration variables POINT_STAT_OBS_VALID_[BEG/END] to set -obs_valid_beg and -obs_valid_end command line arguments.
+* RegridDataPlane
+    * Support gaussian command line arguments via METplus (#367)
 
-* Refactor:
-    * Reorganization of use case directory structure
-    * Support wrapper specific field info lists (#378)
-* User environment variables ([user_env_vars]) and [FCST/OBS]_VAR<n>_[NAME/LEVEL/OPTIONS] now support filename template syntax, i.e. {valid?fmt=%Y%m%d%H} (#267)
-* PCPCombine now supports bucket dumping (#305)
+## Configuration
+* User environment variables ([user_env_vars]) and [FCST/OBS]\_VAR<n>\_[NAME/LEVEL/OPTIONS] now support filename template syntax, i.e. {valid?fmt=%Y%m%d%H} (#267)
 * Added support for month, year, and sub-hourly intervals for [INIT/VALID]_INCREMENT and LEAD_SEQ (#292, #298)
-* Support gaussian command line arguments through RegridDataPlane wrapper (#367)
-* Allow user defined string list to call tools multiple times per run time (#383)
-* PcpCombine now supports custom user-defined commands to build atypical use case calls (#212)
+* Configuration Name Changes:
+    * Many configuration variable names have changed to conform to naming conventions (#306, #312, etc). 
+    * Added utilities and instructions to assist with transitioning old configuration files to run using METplus 3.0: https://ncar.github.io/METplus/Users_Guide/installation.html#updating-configuration-files-handling-deprecated-configuration-variables
+* New General configuration options:
+    * <MET-tool>_REGRID_TO_GRID options for GridStat, EnsembleStat, MODE, MTD, SeriesAnalysis (#339)
+    * <MET-tool>_OUTPUT_PREFIX for GridStat, PointStat, EnsembleStat, MODE, and MTD (#351).
+    * Support wrapper specific field info lists - [FCST/OBS]_<MET-tool>_VAR<n>_[NAME/LEVELS/OPTIONS/THRESH] supported to allow different lists for each wrapper. Applies to GridStat, PointStat, EnsembleStat, MODE, and MTD (#378).
+    * Support for custom string list for each wrapper to allow tool to be called multiple times per run time (#383). See https://ncar.github.io/METplus/Users_Guide/systemconfiguration.html#custom-looping
 
-## Bugfixes:
-* Bugfix: ExtractTiles wrapper now checks for empty file list rather than an empty directory,  (#277)
-* Bugfix: PcpCombine subtract mode will call add method with 1 file if processing accumulation data and the lead time is equal to the desired accumulation
-* Bugfix: PcpCombine add mode forecast GRIB input
-* Bugfix: PcpCombine sum mode no longer fails when input level is not explicitly specified
-* Bugfix: Feature relative config files no longer defines variable names and levels via VAR_LIST. Now employ the same syntax as other wrappers: BOTH_VAR1_NAME, BOTH_VAR1_LEVELS, BOTH_VAR2_NAME, BOTH_VAR2_LEVELS, etc. (#143)
-* Bugfix: SeriesAnalysis wrappers, use the STAGING_DIR rather than the TMP dir for storing intermediate files and remove these files before exiting the wrapper. (#341)
-* Bugfix: SeriesByLead wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#332)
-* Bugfix: SeriesByInit wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#333)
-* Bugfix: PCPCombine - Allow additional field information arguments when running ADD mode (#390)
-
-
+## Bugfixes
+* ExtractTiles wrapper now checks for empty file list rather than an empty directory,  (#277)
+* PCPCombine subtract mode will call add method with 1 file if processing accumulation data and the lead time is equal to the desired accumulation
+* PCPCombine add mode forecast GRIB input
+* PCPCombine sum mode no longer fails when input level is not explicitly specified
+* PCPCombine now sets additional field options in -add mode using [FCST/OBS]_PCP_COMBINE_INPUT_OPTIONS (#390)
+* Feature relative config files no longer defines variable names and levels via VAR_LIST. Now employ the same syntax as other wrappers: BOTH_VAR1_NAME, BOTH_VAR1_LEVELS, BOTH_VAR2_NAME, BOTH_VAR2_LEVELS, etc. (#143)
+* SeriesAnalysis wrappers, use the STAGING_DIR rather than the TMP dir for storing intermediate files and remove these files before exiting the wrapper. (#341)
+* SeriesByLead wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#332)
+* SeriesByInit wrapper no longer creates temporary subdirectories based on the current process id, as this prevented the wrapper from being run stand-alone using pre-existing data (#333)
 
 
 # METplus Wrappers v2.2 Release Notes:
