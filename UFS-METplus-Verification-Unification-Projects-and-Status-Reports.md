@@ -1,24 +1,22 @@
-# Enhancements Currently Being Added
+##  Enhancements Currently Being Added
 
-## DTC Projects
+### DTC Projects
 * General community support
 
-## OSTI/NGGPS Projects
+### OSTI/NGGPS Projects
 * Ensemble measures
 * Integration of EMC marine, waves, and cryosphere verification package
 
-## WPO/JTTI Projects
+### WPO/JTTI Projects
 * TC stats in METviewer/METexpress database
 * Surrogate Severe and Practically Perfect Prognosis Use-cases
 
-
-
-## HSUP Projects
+### HSUP Projects
 * Connection to JEDI IODA and UFO
 * S2S Diagnostics
 * Performance Diagram Summary measure
 
-## Misc. Projects
+### Misc. Projects
 * Fit-to-Obs diagnostics
 * Total Electron Count use-cases
 
