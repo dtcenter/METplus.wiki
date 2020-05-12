@@ -1,5 +1,13 @@
 This page contains all of the release notes for METplus Wrappers.
 
+
+# METplus Wrappers v3.0.1 Release Notes:
+
+## Bugfixes
+* Fixed {now} functionality in [INIT/VALID]_[BEG/END]
+* Fixed formatting for field level in StatAnalysis wrapper
+* Updated MODE Time Domain use cases to produce better results
+
 # METplus Wrappers v3.0 Release Notes:
 
 ## General
