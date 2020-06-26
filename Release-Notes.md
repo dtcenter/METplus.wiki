@@ -1,5 +1,15 @@
 This page contains all of the release notes for METplus Wrappers.
 
+# METplus 3.0.3 Bugfix Release Notes:
+
+## Bugfixes
+* Added variable MET_BIN_DIR to replace {MET_INSTALL_DIR}/bin in the code.  Users can now have their executables in a different directory, such as "exec".
+
+# METplus 3.0.2 Bugfix Release Notes:
+
+## Bugfixes
+* Unset LOG_*_VERBOSITY (i.e. LOG_GRID_STAT_VERBOSITY) in use case files to prevent these values from taking precedence over user setting LOG_MET_VERBOSITY.
+* Added input data needed to run online tutorial content.
 
 # METplus Wrappers v3.0.1 Release Notes:
 
