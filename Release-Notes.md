@@ -10,6 +10,16 @@ This page contains all of the release notes for METplus Wrappers.
 * Add curl possibility to build_components build MET script ([#513](https://github.com/NCAR/METplus/issues/513))
 * Enable METplus to only process certain months of a year ([#512](https://github.com/NCAR/METplus/issues/512))
 * Running EnsembleStat then GridStat fails when PCPCombine is also run ([#509](https://github.com/NCAR/METplus/issues/509))
+* Change the shebang lines from "#!/usr/bin/env python" to "#!/usr/bin/env python3" ([#503](https://github.com/NCAR/METplus/issues/503))
+* Add variable MET_BIN_DIR to replace {MET_INSTALL_DIR}/bin in the code ([#502](https://github.com/NCAR/METplus/issues/502))
+* Enhance StatAnalysis/MakePlots to handle data generated from NetCDF files ([#500](https://github.com/NCAR/METplus/issues/500))
+* Create Docker image for METplus release ([#498](https://github.com/NCAR/METplus/issues/498))
+* Develop a StatAnalysis use-case to demonstrate using Python Embedding ([#492](https://github.com/NCAR/METplus/issues/492))
+* Develop Grid-Diag Wrapper ([#490](https://github.com/NCAR/METplus/issues/490))
+* Setup new location to house INPUT DATA for testing ([#461](https://github.com/NCAR/METplus/issues/461))
+* Split up use case tests so it can be run on Travis ([#460](https://github.com/NCAR/METplus/issues/460))
+* GenVxMask wrapper doesn't handle commas within command line arguments properly ([#454](https://github.com/NCAR/METplus/issues/454))
+* 
 
 # METplus v3.0.3 Bugfix Release Notes:
 
