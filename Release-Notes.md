@@ -1,11 +1,15 @@
 This page contains all of the release notes for METplus Wrappers.
 
 # METplus Wrappers v3.1 Beta 2 Release Notes:
-## General
-* Enhanced METplus to allow for use cases with user defined diagnostics, with a specific focus on tropical cyclone analysis.
-## Wrapper Specific
-## Configuration
+
 ## Bugfixes
+## Enhancements
+* Create a Feature Relative Use Case with User Diagnostics ([#522](https://github.com/NCAR/METplus/issues/522))
+* Renamed POINT_2_GRID conf variables to be POINT2GRID ([#520](https://github.com/NCAR/METplus/issues/520))
+* File window functionality should give useful message and fail gracefully if not enough information provided in filename template ([#517](https://github.com/NCAR/METplus/issues/517))
+* Add curl possibility to build_components build MET script ([#513](https://github.com/NCAR/METplus/issues/513))
+* Enable METplus to only process certain months of a year ([#512](https://github.com/NCAR/METplus/issues/512))
+* Running EnsembleStat then GridStat fails when PCPCombine is also run ([#509](https://github.com/NCAR/METplus/issues/509))
 
 # METplus v3.0.3 Bugfix Release Notes:
 
