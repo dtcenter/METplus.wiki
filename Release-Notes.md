@@ -5,8 +5,8 @@ This page contains all of the release notes for METplus Wrappers.
 ## Bugfixes
 * Running EnsembleStat then GridStat fails when PCPCombine is also run ([#509](https://github.com/NCAR/METplus/issues/509))
 * All changes included in 3.0.1 and 3.0.2 bugfix releases:
-  * https://github.com/ncar/metplus/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed+milestone%3A%22METplus-3.0.1+Bugfix+Release%22
-  * https://github.com/ncar/metplus/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed+milestone%3A%22METplus-3.0.2+Bugfix+Release%22
+    * https://github.com/NCAR/METplus/milestone/11?closed=1
+    * https://github.com/NCAR/METplus/milestone/13?closed=1
 
 ## New Wrappers:
 * TCRMW ([#437](https://github.com/NCAR/METplus/issues/437))
