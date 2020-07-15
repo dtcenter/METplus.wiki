@@ -2,7 +2,6 @@ This page contains all of the release notes for METplus Wrappers.
 
 # METplus Wrappers v3.1 Beta 2 Release Notes:
 
-## Bugfixes
 ## Enhancements
 * Create a Feature Relative Use Case with User Diagnostics ([#522](https://github.com/NCAR/METplus/issues/522))
 * Renamed POINT_2_GRID conf variables to be POINT2GRID ([#520](https://github.com/NCAR/METplus/issues/520))
