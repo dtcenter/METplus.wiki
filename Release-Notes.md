@@ -19,7 +19,17 @@ This page contains all of the release notes for METplus Wrappers.
 * Setup new location to house INPUT DATA for testing ([#461](https://github.com/NCAR/METplus/issues/461))
 * Split up use case tests so it can be run on Travis ([#460](https://github.com/NCAR/METplus/issues/460))
 * GenVxMask wrapper doesn't handle commas within command line arguments properly ([#454](https://github.com/NCAR/METplus/issues/454))
-* 
+* StatAnalysis wrapper silently fails when no field information is provided ([#422](https://github.com/NCAR/METplus/issues/422))
+* Allow regrid_data_plane wrapper to input multiple fields ([#421](https://github.com/NCAR/METplus/issues/421))
+* Reorganize sphinx documentation files ([#418](https://github.com/NCAR/METplus/issues/418))
+* Develop Surrogate Severe Calculation use-case ([#413](https://github.com/NCAR/METplus/issues/413))
+* Develop Point2Grid Wrapper ([#405](https://github.com/NCAR/METplus/issues/405))
+* Expand support for begin_end_incr syntax ([#404](https://github.com/NCAR/METplus/issues/404))
+* Change mouse over text for use cases to include config file name ([#400](https://github.com/NCAR/METplus/issues/400))
+* Create gen_vx_mask wrapper ([#387](https://github.com/NCAR/METplus/issues/387))
+* Clean up StringSub/StringExtract calls ([#343](https://github.com/NCAR/METplus/issues/343))
+* Rearrange ush with subdirs ([#311](https://github.com/NCAR/METplus/issues/311))
+* Setup Initial Integration Test Framework - Travis CI ([#185](https://github.com/NCAR/METplus/issues/185))
 
 # METplus v3.0.3 Bugfix Release Notes:
 
