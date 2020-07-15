@@ -2,6 +2,7 @@ This page contains all of the release notes for METplus Wrappers.
 
 # METplus Wrappers v3.1 Beta 2 Release Notes:
 ## General
+* Enhanced METplus to allow for use cases with user defined diagnostics, with a specific focus on tropical cyclone analysis.
 ## Wrapper Specific
 ## Configuration
 ## Bugfixes
