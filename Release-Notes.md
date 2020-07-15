@@ -1,5 +1,11 @@
 This page contains all of the release notes for METplus Wrappers.
 
+# METplus Wrappers v3.1 Beta 2 Release Notes:
+## General
+## Wrapper Specific
+## Configuration
+## Bugfixes
+
 # METplus v3.0.3 Bugfix Release Notes:
 
 ## Bugfixes
