@@ -11,9 +11,10 @@ These are instructions to create a new release of METplus.
 * ~~Merge develop branch into master_vX.Y branch and reconcile any conflicts~~
 * Duplicate develop branch into master_vX.Y branch
 * Regenerate sample data tarballs
+* Update MET_BRANCH in internal_tests/docker/hooks/build to MET release tag (After MET release has been created)
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
-* Change version number for develop branch to release-dev (i.e. dev = 2.0.3-dev if released 2.0.3)
+* Change version number for develop branch to "next release"-beta1-dev (i.e. dev = 2.1-beta1-dev if released 2.0.3)
 * Change the default branch to the new master_vX.Y branch
 * Clean up old branches and tags that are no longer needed
 
@@ -81,13 +82,13 @@ NOTE: Instructions must be changed to use master_vX.Y branch instead of master. 
 
 `git merge master_v2.0`
 
-* Update doc/version to be 2.0.3-dev do distinguish released version from develop
+* Update doc/version to be 2.1-beta1-dev do distinguish released version from develop
 
 `emacs doc/version`
 
 `git add doc/version`
 
-`git commit -m "Update version to 2.0.4-dev to distinguish release from version with new development"`
+`git commit -m "Update version to 2.1-beta1-dev to distinguish release from version with new development"`
 
 * Push changes to develop branch
 
