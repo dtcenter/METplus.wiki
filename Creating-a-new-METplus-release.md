@@ -32,7 +32,7 @@ These are instructions to create a new release of METplus.
 * Clean up old branches and tags that are no longer needed
 
 ### Update version number
-For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3)
+For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3). We should consider moving to setting version number with __version__ to match functionality other python packages (allowing import metplus; metplus.__version__ to get version number).
 
 Starting with 3.1 we have changed the way we update the versions. 
 
