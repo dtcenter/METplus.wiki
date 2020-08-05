@@ -17,7 +17,9 @@ These are instructions to create a new release of METplus.
 * Duplicate develop branch into master_vX.Y branch
 * Update MET_BRANCH in internal_tests/docker/hooks/build to MET release tag (After MET release has been created)
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
+    * Consider modifying latest existing beta release to create stable release (unless new sample data tarballs need to be uploaded).
 * Add latest release notes to wiki page that contains all release notes history
+    * Question: Are we going to change the location of the release notes? Changes were suggested for MET.
 * Change version number for develop branch to "next release"-beta1-dev (i.e. dev = 2.1-beta1-dev if released 2.0.3)
 * Change the default branch to the new master_vX.Y branch
 * Clean up old branches and tags that are no longer needed
