@@ -5,12 +5,16 @@ These are instructions to create a new release of METplus.
     * This file's purpose is to help identify the version of the release 
     * In earlier releases, this is located in the doc directory
     * As of MET v3.0, the file is located in the docs directory
+* Update MET version in Docker build hook file
+* Update .travis.yml to use tag name for the release
+* Regenerate sample data tarballs
+* Update Travis test scripts with new tarball names
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
+    * Question: Do we still want to do this step? The latest few wrappers have adopted a new paradigm where we only set MET config variables if specified in the METplus config. If not, the default value in the MET config file is used. Instead of updating these configs with new defaults, we could add/update a line in the config file to note the location of the default MET config file relative to the MET_INSTALL_DIR?
 * Update METplus config files
 * Update METplus User's Guide
 * ~~Merge develop branch into master_vX.Y branch and reconcile any conflicts~~
 * Duplicate develop branch into master_vX.Y branch
-* Regenerate sample data tarballs
 * Update MET_BRANCH in internal_tests/docker/hooks/build to MET release tag (After MET release has been created)
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
@@ -28,8 +32,42 @@ These are instructions to create a new release of METplus.
 ### Update version number
 For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3)
 
-We need to update the instructions here to have a set process for updating the version number.
-Maybe develop branch will have 2.0.2-dev until we create a release, then the code tagged in the release has 2.0.3 and we update develop branch to have 2.0.3-dev so we can discern a stable release version from code that is under development. We should also have bugfix releases documented this way. 
+Starting with 3.1 we have changed the way we update the versions. 
+
+Previously we added -dev to the end of the version in the develop branch after we create a new release, signifying that there is new development since that release.
+
+Now after cutting a release, the version in develop will reflect the beta version of the next release. After creating 3.1, the version number for develop should be changed to 4.0-beta1-dev, unless it is known that we will be releasing 3.2. In that case, we will update the version to 3.2-beta1-dev. 4.0-beta1-dev means we are developing (-dev) towards the 4.0-beta1 release.
+
+If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
+
+### Update MET version in Docker build hook file
+
+Currently at internal_tests/docker/hooks/build (will eventually move into ci directory)
+Update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=9.1
+
+### Update .travis.yml to use tag name for the release
+
+Need to change:
+* DOCKERHUB_USER_TAGNAME=**version** where **version** is METplus version, i.e. **v3.1**
+* Change DOCKERHUB_USE_DEFAULT=false to use user repo and tagname (check that this works!)
+
+### Regenerate sample data tarballs
+Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. There is a README file in this directory that lists changes to the files in these directories. Review this list to make sure tarballs corresponding to all added/changed files have been re-created and uploaded to the [METplus Releases](https://github.com/NCAR/METplus/releases) page. If needed, create new tarballs and update the README file with the changes.
+
+1. Ensure all new tarballs are attached to the release if needed:
+
+* Before a beta release, i.e. 3.1-beta2, check if there are any new tarballs associated with that release are available or need to be generated. If there are any, attach them as assets to the release.
+
+* Before a minor release, i.e. 3.1, check if any tarballs have -betaX in the name. If so, create a minor release versions (if it doesn't already exist) and attach them to the release.
+
+* Before a major release, i.e. 4.0, regenerate all tarballs and attach them to the release.
+
+1. Update the Sample Input Data section of the release notes with any paths to the tarballs that should be changed to the new path.
+
+1. Remove old sample data tarballs that are no longer relevant (they should be attached to some release and still available).
+
+### Update Travis test scripts with new tarball names
+ Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
 
 ### Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * This is only done if there is also a new version of MET that corresponds to this release
@@ -93,10 +131,6 @@ NOTE: Instructions must be changed to use master_vX.Y branch instead of master. 
 * Push changes to develop branch
 
 `git push origin develop`
-
-
-### Regenerate sample data tarballs
-Currently we keep all sample data tarballs on eyewall in /d1/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. Before a release, remove the sample data tarballs and regenerate them from the directories to ensure all new data files make it into the release. We should include the version number of the new release in the tarball name for clarity, i.e. sample_data-grid_to_grid-2.2.tgz. If including met_data (only needed for an in-person tutorial as of now), include the version of MET that corresponds to the data, i.e. sample_data-met_data-8.1.tgz.
 
 ### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
