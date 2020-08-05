@@ -64,9 +64,9 @@ Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METp
 
 * Before a major release, i.e. 4.0, regenerate all tarballs and attach them to the release.
 
-1. Update the Sample Input Data section of the release notes with any paths to the tarballs that should be changed to the new path.
+2. Update the Sample Input Data section of the release notes with any paths to the tarballs that should be changed to the new path.
 
-1. Remove old sample data tarballs that are no longer relevant (they should be attached to some release and still available).
+3. Remove old sample data tarballs that are no longer relevant (they should be attached to some release and still available).
 
 ### Update Travis test scripts with new tarball names
  Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
