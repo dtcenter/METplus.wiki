@@ -50,7 +50,7 @@ Update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for 
 ### Update .travis.yml to use tag name for the release
 
 Need to change:
-* DOCKERHUB_USER_TAGNAME=**version** where **version** is METplus version, i.e. **v3.1**
+* DOCKERHUB_USER_TAGNAME=**version** where **version** is METplus version, i.e. **3.1**
 * Change DOCKERHUB_USE_DEFAULT=false to use user repo and tagname (check that this works!)
 
 ### Regenerate sample data tarballs
