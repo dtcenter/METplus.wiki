@@ -19,8 +19,8 @@ Below are some links to help new users become oriented with METplus.
 * METplus: [Download and Release Notes](https://github.com/dtcenter/METplus/releases)
 * MET: [Download](https://github.com/dtcenter/MET/releases) and [Release Notes](https://dtcenter.github.io/MET/Users_Guide/release-notes.html)
 * METviewer: [Download](https://github.com/dtcenter/METviewer/releases) and [Release Notes](http://dtcenter.ucar.edu/met/metviewer/doc/versions.html)
-* METplotpy: [Download](https://github.com/dtcenter/METplotpy/releases) and Release Notes
-* METcalcpy: [Download](https://github.com/dtcenter/METcalcpy/releases) and Release Notes
+* METplotpy: [Download](https://github.com/dtcenter/METplotpy/releases) and Release Notes (alpha releases only)
+* METcalcpy: [Download](https://github.com/dtcenter/METcalcpy/releases) and Release Notes (alpha releases only)
 * METdatadb: [Download](https://github.com/dtcenter/METdatadb/releases) and Release Notes (no releases yet)
 * METexpress: [Download](https://github.com/dtcenter/METexpress/releases) and Release Notes (no releases yet)
 
