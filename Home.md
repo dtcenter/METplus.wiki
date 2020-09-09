@@ -5,7 +5,7 @@ METplus is the overarching, or umbrella, repository and hence framework for the 
 Below are some links to help new users become oriented with METplus.
  
 # General Information and Documentation
-* [METplus project website](https://dtcenter.org/community-code/metplus) at [DTCenter](https://dtcenter.org/): The main users page for the enhanced Model Evaluation Tools (METplus) verification system and its components.
+* [METplus project website](https://dtcenter.org/community-code/metplus) at [DTCenter](https://dtcenter.org/): The main user's page for the enhanced Model Evaluation Tools (METplus) verification system and its components.
 * [METplus User's Guide](https://dtcenter.github.io/METplus/Users_Guide/): Provided as an aid to users of the Model Evaluation Tools (MET) and it’s companion package METplus Wrappers
 * [MET User’s Guide](https://dtcenter.github.io/MET/Users_Guide/index.html): Provided as an aid to users of the Model Evaluation Tools (MET). MET is a set of verification tools developed by the Developmental Testbed Center (DTC) for use by the numerical weather prediction community to help them assess and evaluate the performance of numerical weather predictions. It is also the core component of the unified METplus verification framework.
 * Other components User’s Guide coming soon!
