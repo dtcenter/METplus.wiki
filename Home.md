@@ -11,7 +11,7 @@ Below are some links to help new users become oriented with METplus.
 * Other components User’s Guide coming soon!
 
 # METplus Training Resources and Support
-* [METplus Online Training Videos](https://www.youtube.com/playlist?list=PLFqIc1m9FLQxhXulpHJ2YchunengIoFpR): The GitHub [repository](https://github.com/dtcenter/METplus-Training) and [documentation](https://dtcenter.github.io/METplus-Training/) for the online training videos, which describe the use of the METplus Software and its components.
+* [METplus Online Training Videos](https://www.youtube.com/playlist?list=PLFqIc1m9FLQxhXulpHJ2YchunengIoFpR): The GitHub [repository](https://github.com/dtcenter/METplus-Training) and [documentation](https://dtcenter.github.io/METplus-Training/) for the online training videos, which describe the use of the METplus Software and its components. 
 * [METplus online tutorial](https://dtcenter.org/community-code/metplus/online-tutorial): Practical sessions designed to help you learn how to use METplus
 * Questions about METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support for forum support.
 
