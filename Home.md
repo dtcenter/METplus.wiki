@@ -13,7 +13,7 @@ Below are some links to help new users become oriented with METplus.
 # METplus Training Resources and Support
 * [METplus Training Videos](https://dtcenter.github.io/METplus-Training/): The GitHub [repository](https://github.com/dtcenter/METplus-Training) and [video playlist](https://www.youtube.com/playlist?list=PLFqIc1m9FLQxhXulpHJ2YchunengIoFpR) for the online training videos, which describe the use of the METplus Software and its components.
 * [METplus online tutorial](https://dtcenter.org/community-code/metplus/online-tutorial): Practical sessions designed to help you learn how to use METplus
-* Questions about METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support for forum support.
+* Questions about METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support to forum support.
 
 # METplus Components Download and Release Pages
 * METplus: [Download and Release Notes](https://github.com/dtcenter/METplus/releases)
@@ -36,4 +36,4 @@ Below are some links to help new users become oriented with METplus.
 # METplus Components Contributor Support
 * [METplus Contributor's Guide](https://dtcenter.github.io/METplus/Contributors_Guide/index.html): The provides information including coding standards, basic components of Python wrappers, how to create your own wrapper, conda environment information, GitHub Workflow, testing, adding use cases, and documentation.
 * Other METplus components Contributor’s Guides - coming soon!
-* Questions about contributing to METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support for forum support.
+* Questions about contributing to METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support to forum support.
