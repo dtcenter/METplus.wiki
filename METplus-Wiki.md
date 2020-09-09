@@ -15,7 +15,7 @@ Below are some links to help new users become oriented with METplus.
 * [METplus online tutorial](https://dtcenter.org/community-code/metplus/online-tutorial): Practical sessions designed to help you learn how to use METplus
 * Questions about METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support for forum support.
 
-# METplus Component Download and Release Pages
+# METplus Components Download and Release Pages
 * METplus: [Download and Release Notes](https://github.com/dtcenter/METplus/releases)
 * MET: [Download](https://github.com/dtcenter/MET/releases) and [Release Notes](https://dtcenter.github.io/MET/Users_Guide/release-notes.html)
 * METviewer: [Download](https://github.com/dtcenter/METviewer/releases) and [Release Notes](http://dtcenter.ucar.edu/met/metviewer/doc/versions.html)
@@ -24,7 +24,7 @@ Below are some links to help new users become oriented with METplus.
 * METdatadb: [Download](https://github.com/dtcenter/METdatadb/releases) and Release Notes (no releases yet)
 * METexpress: [Download](https://github.com/dtcenter/METexpress/releases) and Release Notes (no releases yet)
 
-# METplus Component GitHub Repositories
+# METplus Components GitHub Repositories
 * [METplus](https://github.com/dtcenter/METplus): Components of METplus can be checked out here with checkout_externals.   METplus wrappers is a Python scripting infrastructure around the MET verification tools (and eventually METViewer, a tool used for plotting MET output verification statistics) and this repository contains the Python scripting wrappers.
 * [MET](https://github.com/dtcenter/MET):This repository contains the source code for the Model Evaluation Tools package (met), unit test code (test), and scripts used to build and test the code (scripts).
 * [METviewer](https://github.com/dtcenter/METviewer): This repository contains the code for the METviewer tool, which reads MET verification statistics output from a database and creates plots using the R statistical package.
@@ -33,7 +33,7 @@ Below are some links to help new users become oriented with METplus.
 * [METdatadb](https://github.com/dtcenter/METdatadb): This repository contains the script for the Python rewrite of capabilities in METviewer.
 * [METexpress](https://github.com/dtcenter/METexpress): The repository contains [METexpress](https://metexpress.nws.noaa.gov/) app source code. A METexpress app is a [Meteor](https://www.meteor.com/) app that is based on the [MATS Model Analysis Tool Suite](https://www.esrl.noaa.gov/gsd/mats/) application framework.  These apps are specifically designed to be used to visualize MET data that has been loaded into a METviewer database.
 
-# METplus Component Contributor Support
+# METplus Components Contributor Support
 * [METplus Contributor's Guide](https://dtcenter.github.io/METplus/Contributors_Guide/index.html): The provides information including coding standards, basic components of Python wrappers, how to create your own wrapper, conda environment information, GitHub Workflow, testing, adding use cases, and documentation.
 * Other METplus components Contributor’s Guides - coming soon!
 * Questions about contributing to METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support for forum support.
