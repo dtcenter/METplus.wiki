@@ -3,10 +3,9 @@ These are instructions to create a new release of METplus.
 ### Scheduled Release Steps:
 * [Update version number to match this release](#Update-version-number)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
-* Regenerate sample data tarballs
-* Update Travis test scripts with new tarball names
-* Update MET config files in the METplus repository (met_config directories) to match next release of MET
-    * Question: Do we still want to do this step? The latest few wrappers have adopted a new paradigm where we only set MET config variables if specified in the METplus config. If not, the default value in the MET config file is used. Instead of updating these configs with new defaults, we could add/update a line in the config file to note the location of the default MET config file relative to the MET_INSTALL_DIR?
+* ~~[Regenerate sample data tarballs](#Regenerate-sample-data-tarballs)~~
+* ~~[Update Travis test scripts with new tarball names](#Update-Travis-test-scripts-with-new-tarball-names)~~
+* ~~[Update MET config files](#Update-MET-config-files)~~
 * Update METplus config files
 * Update METplus User's Guide
 * ~~Merge develop branch into master_vX.Y branch and reconcile any conflicts~~
@@ -47,7 +46,10 @@ If creating a beta release, i.e. 4.0-beta1, we will change the develop version t
 * If this is a major release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=9.1
 * If not a major release, ensure that MET_BRANCH is set to develop.
 
-### Regenerate sample data tarballs
+### ~~Regenerate sample data tarballs~~
+We have a new method of adding new sample data for new use cases, so we don't need to do anything for this step anymore. More information on adding new data can be found [here](https://dtcenter.github.io/METplus/Contributors_Guide/add_use_case.html).
+
+#### Old information:
 Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. There is a README file in this directory that lists changes to the files in these directories. Review this list to make sure tarballs corresponding to all added/changed files have been re-created and uploaded to the [METplus Releases](https://github.com/NCAR/METplus/releases) page. If needed, create new tarballs and update the README file with the changes.
 
 1. Ensure all new tarballs are attached to the release if needed:
@@ -62,8 +64,14 @@ Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METp
 
 3. Remove old sample data tarballs that are no longer relevant (they should be attached to some release and still available).
 
-### Update Travis test scripts with new tarball names
- Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
+### ~~Update MET config files~~
+Previously we would update the MET config files in the METplus repository (parm/met_config directory) to match the default values of the next release of MET. However, we have changed how we handle default values in MET config files. The latest few wrappers have adopted a new paradigm where we only set MET config variables if specified in the METplus config. If not, the default value in the MET config file is used.
+
+### ~~Update Travis test scripts with new tarball names~~
+No longer needed.
+
+#### Old information:
+Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
 
 ### Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * This is only done if there is also a new version of MET that corresponds to this release
