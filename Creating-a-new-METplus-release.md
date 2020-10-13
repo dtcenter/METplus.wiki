@@ -1,10 +1,7 @@
 These are instructions to create a new release of METplus.
 
 ### Scheduled Release Steps:
-* Update version number in the file named 'version'
-    * This file's purpose is to help identify the version of the release 
-    * In earlier releases, this is located in the doc directory
-    * As of MET v3.0, the file is located in the docs directory
+* [Update version number to match this release](#Update-version-number)
 * Update MET version in Docker build hook file
 * Update .travis.yml to use tag name for the release
 * Regenerate sample data tarballs
@@ -32,8 +29,12 @@ These are instructions to create a new release of METplus.
 * Clean up old branches and tags that are no longer needed
 
 ### Update version number
-For now, I created a text file in doc directory called 'version' that contains the version number (i.e. 2.0.3). We should consider moving to setting version number with __version__ to match functionality other python packages (allowing import metplus; metplus.__version__ to get version number).
+* This file's purpose is to help identify the version of the release
+* As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
+* The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
+* Remove -dev from the end
 
+#### Additional information:
 Starting with 3.1 we have changed the way we update the versions. 
 
 Previously we added -dev to the end of the version in the develop branch after we create a new release, signifying that there is new development since that release.
