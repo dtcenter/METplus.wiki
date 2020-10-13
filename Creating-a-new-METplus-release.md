@@ -1,6 +1,7 @@
 These are instructions to create a new release of METplus.
 
 # Scheduled Release Steps:
+* [Update web documentation](#Update-web-documentation)
 * [Update version number to match this release](#Update-version-number-to-match-this-release)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
 * ~~[Regenerate sample data tarballs](#Regenerate-sample-data-tarballs)~~
@@ -17,10 +18,28 @@ If creating major/minor release (not beta or rc):
 * [Change the default branch](#Change-the-default-branch)
 
 # Bugfix Release Steps:
+* [Update web documentation](#Update-web-documentation) (If applicable)
 * [Update version number to match this release](#Update-version-number)
 * [Create release on GitHub](#Create-release-on-GitHub)
 * [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * [Clean up old branches and tags](#Clean-up-old-branches-and-tags)
+
+## Update web documentation
+* Build the documentation with the correct conda environment by running **docs/build_docs.py**
+* Checkout gh-pages branch of repository
+
+If major/minor release (not beta or rc):
+* Create a new directory for the release, i.e. X.Y
+* Put all contents of docs/_build/html into the directory
+* Update versions.json to add the new directory name
+* Update symbolic link for 'latest' to point to new version
+* Commit changes and push to GitHub
+* Verify that documentation appears in the pull-down and latest points to the new version on the web: [https://dtcenter.github.io/METplus](https://dtcenter.github.io/METplus)
+
+If beta or rc release:
+* Remove all contents of develop directory
+* Put all contents of docs/_build/html into the develop directory
+* Commit changes and push to GitHub
 
 ## Update version number to match this release
 * As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
