@@ -2,8 +2,7 @@ These are instructions to create a new release of METplus.
 
 ### Scheduled Release Steps:
 * [Update version number to match this release](#Update-version-number)
-* Update MET version in Docker build hook file
-* Update .travis.yml to use tag name for the release
+* [Update Docker build hook file](#Update-docker-build-hook-file)
 * Regenerate sample data tarballs
 * Update Travis test scripts with new tarball names
 * Update MET config files in the METplus repository (met_config directories) to match next release of MET
@@ -43,16 +42,10 @@ Now after cutting a release, the version in develop will reflect the beta versio
 
 If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
-### Update MET version in Docker build hook file
-
-Currently at internal_tests/docker/hooks/build (will eventually move into ci directory)
-Update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=9.1
-
-### Update .travis.yml to use tag name for the release
-
-Need to change:
-* DOCKERHUB_USER_TAGNAME=**version** where **version** is METplus version, i.e. **3.1**
-* Change DOCKERHUB_USE_DEFAULT=false to use user repo and tagname (check that this works!)
+### Update Docker Build Hook File
+* File is found at ci/docker/hooks/build as of METplus 4.0 (previously found at internal_tests/docker/hooks/build)
+* If this is a major release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=9.1
+* If not a major release, ensure that MET_BRANCH is set to develop.
 
 ### Regenerate sample data tarballs
 Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. There is a README file in this directory that lists changes to the files in these directories. Review this list to make sure tarballs corresponding to all added/changed files have been re-created and uploaded to the [METplus Releases](https://github.com/NCAR/METplus/releases) page. If needed, create new tarballs and update the README file with the changes.
