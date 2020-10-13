@@ -1,6 +1,6 @@
 These are instructions to create a new release of METplus.
 
-### Scheduled Release Steps:
+# Scheduled Release Steps:
 * [Update version number to match this release](#Update-version-number)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
 * ~~[Regenerate sample data tarballs](#Regenerate-sample-data-tarballs)~~
@@ -8,7 +8,7 @@ These are instructions to create a new release of METplus.
 * ~~[Update MET config files](#Update-MET-config-files)~~
 * Update METplus config files
 * Update METplus User's Guide
-* ~~Merge develop branch into master_vX.Y branch and reconcile any conflicts~~
+* [Create release branch](#Create-release-branch)
 * Duplicate develop branch into master_vX.Y branch
 * Update MET_BRANCH in internal_tests/docker/hooks/build to MET release tag (After MET release has been created)
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
@@ -19,20 +19,19 @@ These are instructions to create a new release of METplus.
 * Change the default branch to the new master_vX.Y branch
 * Clean up old branches and tags that are no longer needed
 
-### Bugfix Release Steps:
+# Bugfix Release Steps:
 * Update version number
-* Merge bugfix branch into master_vX.Y branch and reconcile any conflicts
 * Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Add latest release notes to wiki page that contains all release notes history
 * Clean up old branches and tags that are no longer needed
 
-### Update version number
+## Update version number
 * This file's purpose is to help identify the version of the release
 * As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
 * The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
 * Remove -dev from the end
 
-#### Additional information:
+### Additional information:
 Starting with 3.1 we have changed the way we update the versions. 
 
 Previously we added -dev to the end of the version in the develop branch after we create a new release, signifying that there is new development since that release.
@@ -41,15 +40,15 @@ Now after cutting a release, the version in develop will reflect the beta versio
 
 If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
-### Update Docker Build Hook File
+## Update Docker Build Hook File
 * File is found at ci/docker/hooks/build as of METplus 4.0 (previously found at internal_tests/docker/hooks/build)
 * If this is a major release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=9.1
 * If not a major release, ensure that MET_BRANCH is set to develop.
 
-### ~~Regenerate sample data tarballs~~
+## ~~Regenerate sample data tarballs~~
 We have a new method of adding new sample data for new use cases, so we don't need to do anything for this step anymore. More information on adding new data can be found [here](https://dtcenter.github.io/METplus/Contributors_Guide/add_use_case.html).
 
-#### Old information:
+### Old information:
 Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METplus_Data. Each tarball is extracted into this directory. Each use case directory corresponds to a directory with the same name and a tarball. New sample input data will be put into the directories. There is a README file in this directory that lists changes to the files in these directories. Review this list to make sure tarballs corresponding to all added/changed files have been re-created and uploaded to the [METplus Releases](https://github.com/NCAR/METplus/releases) page. If needed, create new tarballs and update the README file with the changes.
 
 1. Ensure all new tarballs are attached to the release if needed:
@@ -64,16 +63,11 @@ Currently we keep all sample data tarballs on kiowa in /d1/projects/METplus/METp
 
 3. Remove old sample data tarballs that are no longer relevant (they should be attached to some release and still available).
 
-### ~~Update MET config files~~
+## ~~Update MET config files~~
 Previously we would update the MET config files in the METplus repository (parm/met_config directory) to match the default values of the next release of MET. However, we have changed how we handle default values in MET config files. The latest few wrappers have adopted a new paradigm where we only set MET config variables if specified in the METplus config. If not, the default value in the MET config file is used.
 
-### ~~Update Travis test scripts with new tarball names~~
-No longer needed.
-
-#### Old information:
-Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
-
-### Update MET config files in the METplus repository (met_config directories) to match next release of MET
+### Old information:
+Update MET config files in the METplus repository (met_config directories) to match next release of MET
 * This is only done if there is also a new version of MET that corresponds to this release
 * Refer to the latest MET release shared config directory i.e. met-8.0/share/met/config
 * Compare each MET config file in the repository (in parm/use_cases/model_applications and parm/use_cases/met_tool_wrapper) to the default shared configs
@@ -83,60 +77,41 @@ Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_u
         * running `grep -ir V8.1 *` from the parm/use_cases/model_applications and parm/use_cases/met_tool_wrapper directories will indicate which MET config files are still set to the previous MET release.
         * replace with the appropriate version:  e.g. `version = "V9.0";` would replace `version = "V8.1";` in the MET config files identified by running the grep command
 
-### Update METplus config files
-#### Review wrappers to make sure all configs read are documented
+## ~~Update Travis test scripts with new tarball names~~
+No longer needed.
+
+### Old information:
+Files under ci/travis_jobs, i.e. test_use_cases_model_applications.sh and test_use_cases_met_tool_wrapper.sh, contain variables to define the location of the sample data tarballs. Any tarball that contains -betaX should be updated to reflect a stable version (check both directory and filename!). These are currently in each script but will likely be moved into a common file.
+
+## Update METplus config files
+### Review wrappers to make sure all configs read are documented
 * Most wrappers have a create_c_dict function towards the top of the class that reads from the config and populates a dictionary to be used in the wrapper. This is a good reference to see which config variables are being used.
 * All wrappers now name the config object 'config' so searching for 'self.config' or 'config.get' is a good way to see other instances in the wrappers where config variables are used.
-#### Run internal_tests/METplus_conf_util.py to see if any new conf items have been added
+### Run internal_tests/METplus_conf_util.py to see if any new conf items have been added
 * Run 'python internal_tests/METplus_conf_util.py check' to see differences
 * Run 'python internal_tests/METplus_conf_util.py update' to update static file with changes
 * Note this utility parses the parm directory to see which config variables are current being used. This is useful to see which deprecated config variables need to be removed from the parm directory and which new configs should be added as defaults.
 
-### Update METplus User's Guide
+## Update METplus User's Guide
 * Update top level file to show latest release number and date of the release
 * Update Foreword file with release notes (change list)
 * For a major release, remove previous version's release notes, i.e. for 3.0 release, remove all 2.0 notes and start 3.0 section
 
-### Merge develop branch into master_v.X.Y branch and reconcile any conflicts
-NOTE: Instructions must be changed to use master_vX.Y branch instead of master. Review these steps carefully as they have not been executed before!
-* **For a non bug fix release**
-* change branch to develop  - `git checkout develop`
-* create new master branch - `git checkout -b master_vX.Y`
-* push to github - `git push origin master_vX.Y`
-* **For a bug fix or other release**
-* Get the repository and merge develop into master_vX.Y
+## Create release branch
+* Create a branch from the develop branch that corresponds to the release and push the branch to GitHub.
+For release X.Y-betaZ, run the following commands:
 
-`git clone http://github.com/NCAR/METplus METplus-2.0.3`
+```
+release_branch=main_X.Y-betaZ
 
-`cd METplus-2.0.3`
+cd METplus
+git checkout develop
+git pull
+git checkout -b $release_branch
+git push origin $release_branch
+```
 
-`git merge origin/develop`
-
-* You will need to resolve any conflicts that arise and commit the changes.
-* Run tests to ensure merge didn't break any functionality (We need to refine this process so everyone can run all of the tests.)
-* Publish master to GitHub by running git push origin master_v2.0
-
-`git push origin master_v2.0`
-
-* Bring develop branch up to date
-
-`git checkout develop`
-
-`git merge master_v2.0`
-
-* Update doc/version to be 2.1-beta1-dev do distinguish released version from develop
-
-`emacs doc/version`
-
-`git add doc/version`
-
-`git commit -m "Update version to 2.1-beta1-dev to distinguish release from version with new development"`
-
-* Push changes to develop branch
-
-`git push origin develop`
-
-### Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
+## Create release on GitHub with tag that corresponds to the release (i.e. 2.0.3)
 * Go to Releases on GitHub and click 'Draft a new release'
 * Set tag based on version (i.e. v2.0.3)
 * Set branch name to master_vX.Y
@@ -149,5 +124,5 @@ NOTE: Instructions must be changed to use master_vX.Y branch instead of master. 
 `Settings` -> `Branches` tab on left -> change the drop down to new branch
 
 
-### Add latest release notes to wiki page that contains all release notes history
+## Add latest release notes to wiki page that contains all release notes history
 https://github.com/NCAR/METplus/wiki/Release-Notes
