@@ -9,19 +9,19 @@ These are instructions to create a new release of METplus.
 * ~~[Update METplus config files](#Update-METplus-config-files)~~
 * [Update Release Notes](#Update-Release-Notes)
 * [Create release branch](#Create-release-branch)
-* [Create release on GitHub](#Create release on GitHub)
-* [Change version number in develop branch}(#Change-version-number-in-develop-branch)
+* [Create release on GitHub](#Create-release-on-GitHub)
+* [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * Clean up old branches and tags that are no longer needed
 If creating major/minor release (not beta or rc):
 * [Change the default branch](#Change-the-default-branch)
 
 # Bugfix Release Steps:
 * [Update version number to match this release](#Update-version-number)
-* [Create release on GitHub](#Create release on GitHub)
+* [Create release on GitHub](#Create-release-on-GitHub)
+* [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * Clean up old branches and tags that are no longer needed
 
 ## Update version number
-* This file's purpose is to help identify the version of the release
 * As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
 * The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
 * Remove -dev from the end
@@ -125,6 +125,15 @@ Do this for a major/minor release only (not beta or rc releases).
 `Settings` -> `Branches` tab on left -> change the drop down to new branch
 
 ## Change version number in develop branch
+Change **docs/version** value to the next release after this one with _-dev_ added to the end.
+Releases will loosely following these names, but are subject to change:
 
-## Add latest release notes to wiki page that contains all release notes history
-https://github.com/NCAR/METplus/wiki/Release-Notes
+```
+Release Version => New Develop Version
+--------------------------------------
+X.Y-beta1       => X.Y-beta2-dev
+X.Y-beta2       => X.Y-beta3-dev
+X.Y-beta3       => X.Y-rc1-dev
+X.Y-rc1         => X.Y-dev
+X.Y             => (X+1).0-beta1-dev
+```
