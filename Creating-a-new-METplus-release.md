@@ -12,6 +12,7 @@ These are instructions to create a new release of METplus.
 * [Create release on GitHub](#Create-release-on-GitHub)
 * [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * [Clean up old branches and tags](#Clean-up-old-branches-and-tags)
+
 If creating major/minor release (not beta or rc):
 * [Change the default branch](#Change-the-default-branch)
 
@@ -36,6 +37,7 @@ Now after cutting a release, the version in develop will reflect the beta versio
 If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
 ## Update Docker Build Hook File
+Note: This step will eventually be automated. These steps can be deprecated after that happens.
 * File is found at **ci/docker/hooks/build** as of METplus 4.0 (previously found at internal_tests/docker/hooks/build)
 * If this is a major/minor release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=**9.1**
 * If not a major/minor release, ensure that MET_BRANCH is set to develop.
