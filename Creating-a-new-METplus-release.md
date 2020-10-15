@@ -1,8 +1,8 @@
 These are instructions to create a new release of METplus.
 
 # Scheduled Release Steps:
-* [Update web documentation](#Update-web-documentation)
 * [Update version number to match this release](#Update-version-number-to-match-this-release)
+* [Update web documentation](#Update-web-documentation)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
 * ~~[Regenerate sample data tarballs](#Regenerate-sample-data-tarballs)~~
 * ~~[Update Travis test scripts with new tarball names](#Update-Travis-test-scripts-with-new-tarball-names)~~
@@ -10,6 +10,8 @@ These are instructions to create a new release of METplus.
 * ~~[Update METplus config files](#Update-METplus-config-files)~~
 * [Update Release Notes](#Update-Release-Notes)
 * [Create release branch](#Create-release-branch)
+* [Update README](#Update-README)
+* [Push release branch](#Push-release-branch)
 * [Create release on GitHub](#Create-release-on-GitHub)
 * [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * [Clean up old branches and tags](#Clean-up-old-branches-and-tags)
@@ -18,11 +20,25 @@ If creating major/minor release (not beta or rc):
 * [Change the default branch](#Change-the-default-branch)
 
 # Bugfix Release Steps:
-* [Update web documentation](#Update-web-documentation) (If applicable)
 * [Update version number to match this release](#Update-version-number)
+* [Update web documentation](#Update-web-documentation) (If applicable)
 * [Create release on GitHub](#Create-release-on-GitHub)
 * [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * [Clean up old branches and tags](#Clean-up-old-branches-and-tags)
+
+## Update version number to match this release
+* As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
+* The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
+* Remove -dev from the end
+
+### Additional information:
+Starting with 3.1 we have changed the way we update the versions. 
+
+Previously we added -dev to the end of the version in the develop branch after we create a new release, signifying that there is new development since that release.
+
+Now after cutting a release, the version in develop will reflect the beta version of the next release. After creating 3.1, the version number for develop should be changed to 4.0-beta1-dev, unless it is known that we will be releasing 3.2. In that case, we will update the version to 3.2-beta1-dev. 4.0-beta1-dev means we are developing (-dev) towards the 4.0-beta1 release.
+
+If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
 ## Update web documentation
 * Build the documentation with the correct conda environment by running **docs/build_docs.py**
@@ -41,19 +57,6 @@ If beta or rc release:
 * Put all contents of docs/_build/html into the develop directory
 * Commit changes and push to GitHub
 
-## Update version number to match this release
-* As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
-* The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
-* Remove -dev from the end
-
-### Additional information:
-Starting with 3.1 we have changed the way we update the versions. 
-
-Previously we added -dev to the end of the version in the develop branch after we create a new release, signifying that there is new development since that release.
-
-Now after cutting a release, the version in develop will reflect the beta version of the next release. After creating 3.1, the version number for develop should be changed to 4.0-beta1-dev, unless it is known that we will be releasing 3.2. In that case, we will update the version to 3.2-beta1-dev. 4.0-beta1-dev means we are developing (-dev) towards the 4.0-beta1 release.
-
-If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
 ## Update Docker Build Hook File
 Note: This step will eventually be automated. These steps can be deprecated after that happens.
@@ -79,13 +82,27 @@ cd METplus
 git checkout develop
 git pull
 git checkout -b $release_branch
+```
+
+## Update README
+If cutting a major/minor release (not beta or rc) update the README.md file in the top level of the repository.
+* Change 'METplus_develop' to replace develop with the release branch name, i.e. 'METplus_main_v4.0'
+* Change 'METplus-develop' to replace develop with the release branch name, i.e. 'METplus-main_v4.0'
+* Change 'branch=develop' to replace develop with the release branch name, i.e. 'branch=main_v4.0'
+
+## Push release branch
+Push the release branch to GitHub:
+
+```
+release_branch=main_X.Y-betaZ
+
 git push origin $release_branch
 ```
 
 ## Create release on GitHub
 * Go to Releases on GitHub and click 'Draft a new release'
 * Set tag based on version starting with '**v**', i.e. vX.Y, vX.Y-betaZ or v.X.Y.Z (bugfix)
-* Set branch name to **main_**vX.Y-betaZ
+* Set branch name to main_vX.Y-betaZ
 * Choose release name (i.e. METplus-X.Y, METplus-X.Y-betaZ or METplus-X.Y.Z)
 * Add release notes from METplus User's Guide to notes section
 * **(Skip until PDF of User's Guide is ready)** Attach METplus User's Guide PDF
