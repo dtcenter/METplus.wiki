@@ -45,7 +45,7 @@ If creating a beta release, i.e. 4.0-beta1, we will change the develop version t
 * Checkout gh-pages branch of repository
 
 If major/minor release (not beta or rc):
-* Create a new directory for the release, i.e. X.Y
+* Create a new directory for the release appending a "v" to the front, i.e. vX.Y
 * Put all contents of docs/_build/html into the directory
 * Update versions.json to add the new directory name
 * Update symbolic link for 'latest' to point to new version
