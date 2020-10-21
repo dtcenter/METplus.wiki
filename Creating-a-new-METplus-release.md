@@ -1,5 +1,10 @@
 These are instructions to create a new release of METplus.
 
+Pre-conditions:
+* Host on which you are creating a release must have doxygen installed
+* Your conda environment has sphinx, sphinx-rtd-themes, and sphinx-gallery
+* You are working in the 'develop' branch (except when building docs)
+
 # Scheduled Release Steps:
 * [Update version number to match this release](#Update-version-number-to-match-this-release)
 * [Update web documentation](#Update-web-documentation)
