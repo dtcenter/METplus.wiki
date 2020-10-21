@@ -111,7 +111,7 @@ git push origin $release_branch
 * Choose release name (i.e. METplus-X.Y, METplus-X.Y-betaZ or METplus-X.Y.Z)
 * Add release notes from METplus User's Guide to notes section
 * **(Skip until PDF of User's Guide is ready)** Attach METplus User's Guide PDF
-* Add link to https://dtcenter.ucar.edu/dfiles/code/METplus/METplus_Data and add a note to instruction users to use sub-directory corresponding to this release, i.e. v4.0)
+* Add link to https://dtcenter.ucar.edu/dfiles/code/METplus/METplus_Data and add a note to instruct users to use sub-directory corresponding to this release, i.e. v4.0)
 
 ## Change default branch on GitHub 
 **Do this for a major/minor release only (not beta or rc releases)**
