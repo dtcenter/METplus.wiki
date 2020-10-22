@@ -68,6 +68,7 @@ Note: This step will eventually be automated. These steps can be deprecated afte
 * File is found at **ci/docker/hooks/build** as of METplus 4.0 (previously found at internal_tests/docker/hooks/build)
 * If this is a major/minor release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=**9.1**
 * If not a major/minor release, ensure that MET_BRANCH is set to develop.
+**Where do we commit these changes????**
 
 
 ## Update Release Notes
