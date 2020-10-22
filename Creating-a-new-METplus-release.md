@@ -107,7 +107,13 @@ git push origin $release_branch
 ## Create release on GitHub
 * Go to Releases on GitHub and click 'Draft a new release'
 * Set tag based on version starting with '**v**', i.e. vX.Y, vX.Y-betaZ or v.X.Y.Z (bugfix)
+
+_**Q: What do you do if someone has already created a tag with the name you want to use???_**
+
 * Set branch name to main_vX.Y-betaZ
+
+**_Q: There is already a Target: main_v4.0_beta1, will this cause a problem???_**
+
 * Choose release name (i.e. METplus-X.Y, METplus-X.Y-betaZ or METplus-X.Y.Z)
 * Add release notes from METplus User's Guide to notes section
 * **(Skip until PDF of User's Guide is ready)** Attach METplus User's Guide PDF
