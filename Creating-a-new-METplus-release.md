@@ -108,7 +108,7 @@ git push origin $release_branch
 * Go to Releases on GitHub and click 'Draft a new release'
 * Set tag based on version starting with '**v**', i.e. vX.Y, vX.Y-betaZ or v.X.Y.Z (bugfix)
 
-_**Q: What do you do if someone has already created a tag with the name you want to use???_**
+**_Q: What do you do if someone has already created a tag with the name you want to use???_**
 
 * Set branch name to main_vX.Y-betaZ
 
