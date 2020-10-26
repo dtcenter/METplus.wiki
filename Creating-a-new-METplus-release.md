@@ -105,7 +105,7 @@ Note: This step will eventually be automated. These steps can be deprecated afte
 For release X.Y-betaZ, run the following commands (for bash, use setenv for first command if using csh):
 
 ```
-release_branch=main_X.Y-betaZ
+release_branch=main_vX.Y-betaZ
 
 cd METplus
 git checkout develop
@@ -123,7 +123,7 @@ If cutting a major/minor release (not beta or rc) update the README.md file in t
 Push the release branch to GitHub:
 
 ```
-release_branch=main_X.Y-betaZ
+release_branch=main_vX.Y-betaZ
 
 git push origin $release_branch
 ```
