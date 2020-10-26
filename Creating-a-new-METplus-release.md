@@ -8,13 +8,13 @@ Pre-conditions:
 # Scheduled Release Steps:
 * [Checkout develop branch](#Checkout-develop-branch)
 * [Update version number to match this release](#Update-version-number-to-match-this-release)
+* [Update Release Notes](#Update-Release-Notes)
 * [Update web documentation](#Update-web-documentation)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
 * ~~[Regenerate sample data tarballs](#Regenerate-sample-data-tarballs)~~
 * ~~[Update Travis test scripts with new tarball names](#Update-Travis-test-scripts-with-new-tarball-names)~~
 * ~~[Update MET config files](#Update-MET-config-files)~~
 * ~~[Update METplus config files](#Update-METplus-config-files)~~
-* [Update Release Notes](#Update-Release-Notes)
 * [Create release branch](#Create-release-branch)
 * [Update README](#Update-README)
 * [Push release branch](#Push-release-branch)
@@ -57,7 +57,7 @@ git pull
 ## Update version number to match this release
 * As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
 * The version should currently match the upcoming release with _-dev_ added to the end like X.Y-betaZ-dev, i.e. 4.0-beta1-dev
-* Remove -dev from the end
+* **Remove -dev from the end**
 
 ### Additional information:
 Starting with 3.1 we have changed the way we update the versions. 
@@ -66,7 +66,13 @@ Previously we added -dev to the end of the version in the develop branch after w
 
 Now after cutting a release, the version in develop will reflect the beta version of the next release. After creating 3.1, the version number for develop should be changed to 4.0-beta1-dev, unless it is known that we will be releasing 3.2. In that case, we will update the version to 3.2-beta1-dev. 4.0-beta1-dev means we are developing (-dev) towards the 4.0-beta1 release.
 
-If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
+If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev.
+
+## Update Release Notes
+* You can refer to the GitHub Issues page to see what has changed for this release. Sort by Project, i.e. METplus-X.Y-beta1
+* Update **docs/Users_Guide/release-notes.rst**
+* For a major release (X.0), remove previous version's release notes, i.e. for 3.0 release, remove all 2.Y notes and start 3.0 section
+
 
 ## Update web documentation
 * Refer to the Contributor's Guide for instructions on how to build the documentation: https://dtcenter.github.io/METplus/develop/Contributors_Guide/add_use_case.html#build-the-documentation
@@ -92,12 +98,6 @@ Note: This step will eventually be automated. These steps can be deprecated afte
 * File is found at **ci/docker/hooks/build** as of METplus 4.0 (previously found at internal_tests/docker/hooks/build)
 * If this is a major/minor release (X.Y without beta, rc, etc.) then update the MET_BRANCH value to the corresponding MET Docker image tag, i.e. for METplus 3.1 release, MET_BRANCH=**9.1**
 * If not a major/minor release, ensure that MET_BRANCH is set to develop.
-
-
-## Update Release Notes
-* You can refer to the GitHub Issues page to see what has changed for this release. Sort by Project, i.e. METplus-X.Y-beta1
-* Update **docs/Users_Guide/release-notes.rst**
-* For a major release (X.0), remove previous version's release notes, i.e. for 3.0 release, remove all 2.Y notes and start 3.0 section
 
 
 ## Create release branch
