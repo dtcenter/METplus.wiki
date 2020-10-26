@@ -6,6 +6,7 @@ Pre-conditions:
 * You are working in the 'develop' branch (except when building docs)
 
 # Scheduled Release Steps:
+* [Checkout develop branch](#Checkout-develop-branch)
 * [Update version number to match this release](#Update-version-number-to-match-this-release)
 * [Update web documentation](#Update-web-documentation)
 * [Update Docker build hook file](#Update-docker-build-hook-file)
@@ -25,11 +26,33 @@ If creating major/minor release (not beta or rc):
 * [Change the default branch](#Change-the-default-branch)
 
 # Bugfix Release Steps:
+* [Checkout develop branch](#Checkout-develop-branch)
 * [Update version number to match this release](#Update-version-number)
 * [Update web documentation](#Update-web-documentation) (If applicable)
 * [Create release on GitHub](#Create-release-on-GitHub)
 * [Change version number in develop branch](#Change-version-number-in-develop-branch)
 * [Clean up old branches and tags](#Clean-up-old-branches-and-tags)
+
+## Checkout develop branch
+These instructions assume you are starting from the develop branch of the METplus repository. Clone the repository and switch to the develop branch.
+
+Using SSH:
+```
+git clone --branch develop git@github.com:dtcenter/METplus
+```
+
+Using HTTP:
+```
+git clone --branch develop https://github.com/dtcenter/METplus
+```
+
+If you have already cloned the repository locally, switch to the develop branch and run a git pull command to ensure that you have all of the latest changes for the branch:
+
+```
+cd METplus
+git checkout develop
+git pull
+```
 
 ## Update version number to match this release
 * As of MET v3.0, the file is located at **docs/version** (in earlier releases, the file was located at doc/version)
@@ -46,6 +69,7 @@ Now after cutting a release, the version in develop will reflect the beta versio
 If creating a beta release, i.e. 4.0-beta1, we will change the develop version to 4.0-beta2-dev. 
 
 ## Update web documentation
+* Refer to the Contributor's Guide for instructions on how to build the documentation: https://dtcenter.github.io/METplus/develop/Contributors_Guide/add_use_case.html#build-the-documentation
 * Build the documentation with the correct conda environment by running **docs/build_docs.py**
 * Checkout gh-pages branch of repository
 
