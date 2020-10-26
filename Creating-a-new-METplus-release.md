@@ -77,10 +77,10 @@ If creating a beta release, i.e. 4.0-beta1, we will change the develop version t
 ## Update web documentation
 * Refer to the Contributor's Guide for instructions on how to build the documentation: https://dtcenter.github.io/METplus/develop/Contributors_Guide/add_use_case.html#build-the-documentation
 * Build the documentation with the correct conda environment by entering the docs directory and running **./build_docs.py**
-* Checkout gh-pages branch of repository
+* In another directory, checkout the gh-pages branch of repository
 
 If major/minor release (not beta or rc):
-* Create a new directory for the release appending a "v" to the front, i.e. vX.Y
+* Create a new directory in the gh-pages branch for the release appending a "v" to the front, i.e. vX.Y
 * Put all contents of docs/_build/html into the directory
 * Update versions.json to add the new directory name
 * Update symbolic link for 'latest' to point to new version
@@ -88,7 +88,7 @@ If major/minor release (not beta or rc):
 * Verify that documentation appears in the pull-down and latest points to the new version on the web: [https://dtcenter.github.io/METplus](https://dtcenter.github.io/METplus)
 
 If beta or rc release:
-* Remove all contents of develop directory
+* On the gh-pages branch, remove all contents of develop directory
 * Put all contents of docs/_build/html into the develop directory
 * Commit changes and push to GitHub
 
