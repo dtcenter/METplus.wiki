@@ -70,7 +70,7 @@ If creating a beta release, i.e. 4.0-beta1, we will change the develop version t
 
 ## Update web documentation
 * Refer to the Contributor's Guide for instructions on how to build the documentation: https://dtcenter.github.io/METplus/develop/Contributors_Guide/add_use_case.html#build-the-documentation
-* Build the documentation with the correct conda environment by running **docs/build_docs.py**
+* Build the documentation with the correct conda environment by entering the docs directory and running **./build_docs.py**
 * Checkout gh-pages branch of repository
 
 If major/minor release (not beta or rc):
