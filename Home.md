@@ -34,6 +34,6 @@ Below are some links to help new users become oriented with METplus.
 * [METexpress](https://github.com/dtcenter/METexpress): The repository contains [METexpress](https://metexpress.nws.noaa.gov/) app source code. A METexpress app is a [Meteor](https://www.meteor.com/) app that is based on the [MATS Model Analysis Tool Suite](https://www.esrl.noaa.gov/gsd/mats/) application framework.  These apps are specifically designed to be used to visualize MET data that has been loaded into a METviewer database.
 
 # METplus Components Contributor Support
-* [METplus Contributor's Guide](https://dtcenter.github.io/METplus/Contributors_Guide/index.html): The provides information including coding standards, basic components of Python wrappers, how to create your own wrapper, conda environment information, GitHub Workflow, testing, adding use cases, and documentation.
+* [METplus Contributor's Guide](https://metplus.readthedocs.io/en/develop/Contributors_Guide/index.html): The provides information including coding standards, basic components of Python wrappers, how to create your own wrapper, conda environment information, GitHub Workflow, testing, adding use cases, and documentation.
 * Other METplus components Contributor’s Guides - coming soon!
 * Questions about contributing to METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support to forum support.
