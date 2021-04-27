@@ -12,10 +12,10 @@ Add comments, generate the website, see what it looks like.
   http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#pythonblocks
 * Generate the website
 
-        git clone https://www.github.com/NCAR/METplus
-        cd METplus/sorc/
+        git clone https://www.github.com/dtcenter/METplus
+        cd METplus/docs/doxygen/run
         make doc
-        cd ../doc
+        cd ../../_build/html/doxygen
 
 * ReView the html/ directory in your browser
 
