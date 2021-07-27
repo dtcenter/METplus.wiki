@@ -15,14 +15,8 @@ Below are some links to help new users become oriented with METplus.
 * [METplus online tutorial](https://dtcenter.org/community-code/metplus/online-tutorial): Practical sessions designed to help you learn how to use METplus
 * Questions about METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support to forum support.
 
-# METplus Components Download and Release Pages
-* METplus: [Download and Release Notes](https://github.com/dtcenter/METplus/releases)
-* MET: [Download](https://github.com/dtcenter/MET/releases) and [Release Notes](https://dtcenter.github.io/MET/Users_Guide/release-notes.html)
-* METviewer: [Download](https://github.com/dtcenter/METviewer/releases) and [Release Notes](http://dtcenter.ucar.edu/met/metviewer/doc/versions.html)
-* METplotpy: [Download](https://github.com/dtcenter/METplotpy/releases) and Release Notes (alpha releases only)
-* METcalcpy: [Download](https://github.com/dtcenter/METcalcpy/releases) and Release Notes (alpha releases only)
-* METdatadb: [Download](https://github.com/dtcenter/METdatadb/releases) and Release Notes (no releases yet)
-* METexpress: [Download](https://github.com/dtcenter/METexpress/releases) and Release Notes (no releases yet)
+# METplus Components Download and Release Page
+https://dtcenter.org/community-code/metplus/download
 
 # METplus Components GitHub Repositories
 * [METplus](https://github.com/dtcenter/METplus): Components of METplus can be checked out here with checkout_externals.   METplus wrappers is a Python scripting infrastructure around the MET verification tools (and eventually METViewer, a tool used for plotting MET output verification statistics) and this repository contains the Python scripting wrappers.
@@ -36,4 +30,4 @@ Below are some links to help new users become oriented with METplus.
 # METplus Components Contributor Support
 * [METplus Contributor's Guide](https://metplus.readthedocs.io/en/develop/Contributors_Guide/index.html): The provides information including coding standards, basic components of Python wrappers, how to create your own wrapper, conda environment information, GitHub Workflow, testing, adding use cases, and documentation.
 * Other METplus components Contributor’s Guides - coming soon!
-* Questions about contributing to METplus and its components can be submitted to met_help@ucar.edu.  In late 2020 or early 2021, support will be moving from email support to forum support.
+* Questions about contributing to METplus and its components can be submitted to the [METplus Discussions](https://github.com/dtcenter/METplus/discussions) page. A free GitHub account is required to post a question. To post a new question, click on the green button in the upper right corner of the page labeled "New discussion" and select "Incoming" as the category.
