@@ -8,7 +8,7 @@
 
     * version 2016a found in METplus Github repository:
 
-        * clone the repository at https://github.com/NCAR/METplus
+        * clone the repository at https://github.com/dtcenter/METplus
 
         * NCEP_Coding_Standards.pdf is found under the METplus/doc directory
 
