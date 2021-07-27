@@ -20,10 +20,7 @@ Add comments, generate the website, see what it looks like.
 * ReView the html/ directory in your browser
 
 Look Here for some examples
-* master_met_plus.py
-* run_tc_pairs.py
-* TCMPRPlotter.py
-* extract_tiles.py
+* run_metplus.py
 * All produtil package files
 
 [PEP 257](https://www.python.org/dev/peps/pep-0257/) indicates """ for doc strings
